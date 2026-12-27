@@ -23,7 +23,7 @@ function show() {
   clear.hidden = !words.length && !chosen.length;
 
   const query = new URLSearchParams(fields.filter(f => f.value).map(f => [f.name, f.value])).toString();
-  history.replaceState(null, '', query ? `?${query}` : location.pathname);
+  try { history.replaceState(null, '', query ? `?${query}` : location.pathname); } catch { /* some previews block this */ }
 }
 
 const given = new URLSearchParams(location.search);
