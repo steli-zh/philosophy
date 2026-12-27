@@ -245,15 +245,67 @@ stage.addEventListener('click', e => {
 
 /* ---------- question of the day, changing at the visitor's own midnight ---------- */
 
-const questions = [...document.querySelectorAll('.question')];
-function showQuestion() {
+const daily = document.getElementById('daily');
+const answers = [...daily.querySelectorAll('.answer')];
+const selects = answers.map(a => a.querySelector('select'));
+let speakers = selects.map(s => s.querySelector('[selected]').value);
+let today = null, shownDay = 0;
+
+// The visitor's choice of who answers is kept only in their own browser.
+try {
+  const saved = JSON.parse(localStorage.getItem('speakers'));
+  const known = id => cards.some(c => c.dataset.id === id);
+  if (Array.isArray(saved) && saved.length === answers.length && new Set(saved).size === saved.length && saved.every(known)) speakers = saved;
+} catch { /* nothing saved, or storage is blocked */ }
+
+function showAnswers() {
+  answers.forEach((answer, i) => {
+    const id = speakers[i], link = answer.querySelector('a');
+    if (link.getAttribute('href') !== `${id}.html`) {
+      const card = cards.find(c => c.dataset.id === id);
+      const pictures = [...card.querySelectorAll('.art img')].map(img => img.cloneNode());
+      pictures.forEach(img => { img.loading = 'lazy'; });
+      answer.querySelector('.mini').replaceChildren(...pictures);
+      link.href = `${id}.html`;
+      link.textContent = card.dataset.name;
+    }
+    answer.querySelector('p').textContent = today.answers[id];
+    selects[i].value = id;
+    // Two places can't be given to the same philosophy.
+    for (const option of selects[i].options) option.disabled = option.value !== id && speakers.includes(option.value);
+  });
+}
+
+async function showQuestion() {
   const now = new Date();
   const day = Math.round(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 864e5);
-  questions.forEach((q, i) => { q.hidden = i !== day % questions.length; });
+  if (day === shownDay) return;
+  shownDay = day;
+  try {
+    const response = await fetch(`questions/${day % daily.dataset.questions + 1}.json`);
+    if (!response.ok) throw new Error(response.status);
+    const question = await response.json();
+    if (day !== shownDay) return;
+    today = question;
+    daily.querySelector('h2').textContent = today.question;
+    showAnswers();
+    daily.classList.remove('offline');
+  } catch {
+    shownDay = 0; // tried again within a minute
+    if (!today) daily.classList.add('offline'); // the question written in the page stays
+  }
+  daily.classList.add('ready');
 }
 showQuestion();
 setInterval(showQuestion, 60000);
 document.addEventListener('visibilitychange', showQuestion);
+
+selects.forEach((select, i) => select.addEventListener('change', () => {
+  speakers[i] = select.value;
+  try { localStorage.setItem('speakers', JSON.stringify(speakers)); } catch { /* the choice lasts for this visit */ }
+  showAnswers();
+  status.textContent = `${select.selectedOptions[0].text}: ${today.answers[select.value]}`;
+}));
 
 /* ---------- live 3D on the front card; every other card shows a still ---------- */
 

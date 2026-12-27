@@ -634,147 +634,28 @@
     <p class="visually-hidden" id="status" aria-live="polite"></p>
   </section>
 
-  <section class="daily" aria-label="Question of the day">
-    <article class="question">
-      <h2>What is happiness?</h2>
-      <div class="answers">
-        <div>
-          <div class="mini"><img class="fuller" src="img/objects/stoicism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/1.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
-          <h3><a href="stoicism.html">Stoicism</a></h3>
-          <p>Good character. If you act well, luck can’t give you happiness or take it away.</p>
-        </div>
-        <div>
-          <div class="mini"><img class="fuller" src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
-          <h3><a href="zen.html">Zen</a></h3>
-          <p>Look for it and it moves away. Drink your tea, and there it may be.</p>
-        </div>
-        <div>
-          <div class="mini"><img class="fuller" src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
-          <h3><a href="nahua-philosophy.html">Nahua philosophy</a></h3>
-          <p>A poor goal for life on a slippery earth. Aim for a life that is worthwhile.</p>
-        </div>
+  <section class="daily" id="daily" data-questions="30" aria-label="Question of the day">
+    <h2>What is happiness?</h2>
+    <div class="answers">
+      <div class="answer">
+        <div class="mini"><img class="fuller" src="img/objects/stoicism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/1.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+        <h3><a href="stoicism.html">Stoicism</a></h3>
+        <p>Good character. If you act well, luck can’t give you happiness or take it away.</p>
+        <label class="swap"><span aria-hidden="true">Ask another</span><select aria-label="Who gives answer 1" autocomplete="off"><option value="stoicism" selected>Stoicism</option><option value="epicureanism">Epicureanism</option><option value="cynicism">Cynicism</option><option value="platonism">Platonism</option><option value="aristotelianism">Aristotelianism</option><option value="pyrrhonism">Pyrrhonism</option><option value="confucianism">Confucianism</option><option value="daoism">Daoism</option><option value="buddhist-philosophy">Buddhist philosophy</option><option value="zen">Zen</option><option value="advaita-vedanta">Advaita Vedanta</option><option value="yoga">Yoga</option><option value="jain-philosophy">Jain philosophy</option><option value="islamic-philosophy">Islamic philosophy</option><option value="sufism">Sufism</option><option value="jewish-philosophy">Jewish philosophy</option><option value="scholasticism">Scholasticism</option><option value="rationalism">Rationalism</option><option value="empiricism">Empiricism</option><option value="utilitarianism">Utilitarianism</option><option value="existentialism">Existentialism</option><option value="pragmatism">Pragmatism</option><option value="ubuntu">Ubuntu</option><option value="nahua-philosophy">Nahua philosophy</option></select></label>
       </div>
-    </article>
-    <article class="question" hidden>
-      <h2>What makes a life meaningful?</h2>
-      <div class="answers">
-        <div>
-          <div class="mini"><img class="fuller" src="img/objects/stoicism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/1.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
-          <h3><a href="stoicism.html">Stoicism</a></h3>
-          <p>Playing your part well, as one citizen of a shared world.</p>
-        </div>
-        <div>
-          <div class="mini"><img class="fuller" src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
-          <h3><a href="zen.html">Zen</a></h3>
-          <p>Nothing extra is needed. This moment, fully lived, isn’t missing a meaning.</p>
-        </div>
-        <div>
-          <div class="mini"><img class="fuller" src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
-          <h3><a href="nahua-philosophy.html">Nahua philosophy</a></h3>
-          <p>Being rooted, like a tree, in your body, your heart and your community.</p>
-        </div>
+      <div class="answer">
+        <div class="mini"><img class="fuller" src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+        <h3><a href="zen.html">Zen</a></h3>
+        <p>Look for it and it moves away. Drink your tea, and there it may be.</p>
+        <label class="swap"><span aria-hidden="true">Ask another</span><select aria-label="Who gives answer 2" autocomplete="off"><option value="stoicism">Stoicism</option><option value="epicureanism">Epicureanism</option><option value="cynicism">Cynicism</option><option value="platonism">Platonism</option><option value="aristotelianism">Aristotelianism</option><option value="pyrrhonism">Pyrrhonism</option><option value="confucianism">Confucianism</option><option value="daoism">Daoism</option><option value="buddhist-philosophy">Buddhist philosophy</option><option value="zen" selected>Zen</option><option value="advaita-vedanta">Advaita Vedanta</option><option value="yoga">Yoga</option><option value="jain-philosophy">Jain philosophy</option><option value="islamic-philosophy">Islamic philosophy</option><option value="sufism">Sufism</option><option value="jewish-philosophy">Jewish philosophy</option><option value="scholasticism">Scholasticism</option><option value="rationalism">Rationalism</option><option value="empiricism">Empiricism</option><option value="utilitarianism">Utilitarianism</option><option value="existentialism">Existentialism</option><option value="pragmatism">Pragmatism</option><option value="ubuntu">Ubuntu</option><option value="nahua-philosophy">Nahua philosophy</option></select></label>
       </div>
-    </article>
-    <article class="question" hidden>
-      <h2>What should I do with anger?</h2>
-      <div class="answers">
-        <div>
-          <div class="mini"><img class="fuller" src="img/objects/stoicism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/1.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
-          <h3><a href="stoicism.html">Stoicism</a></h3>
-          <p>Wait. Anger rests on a judgement, and a judgement can be checked.</p>
-        </div>
-        <div>
-          <div class="mini"><img class="fuller" src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
-          <h3><a href="zen.html">Zen</a></h3>
-          <p>Feel it rise and pass. You don’t have to follow it or fight it.</p>
-        </div>
-        <div>
-          <div class="mini"><img class="fuller" src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
-          <h3><a href="nahua-philosophy.html">Nahua philosophy</a></h3>
-          <p>Treat it as a loss of balance, and steer back to the middle.</p>
-        </div>
+      <div class="answer">
+        <div class="mini"><img class="fuller" src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+        <h3><a href="nahua-philosophy.html">Nahua philosophy</a></h3>
+        <p>A poor goal for life on a slippery earth. Aim for a life that is worthwhile.</p>
+        <label class="swap"><span aria-hidden="true">Ask another</span><select aria-label="Who gives answer 3" autocomplete="off"><option value="stoicism">Stoicism</option><option value="epicureanism">Epicureanism</option><option value="cynicism">Cynicism</option><option value="platonism">Platonism</option><option value="aristotelianism">Aristotelianism</option><option value="pyrrhonism">Pyrrhonism</option><option value="confucianism">Confucianism</option><option value="daoism">Daoism</option><option value="buddhist-philosophy">Buddhist philosophy</option><option value="zen">Zen</option><option value="advaita-vedanta">Advaita Vedanta</option><option value="yoga">Yoga</option><option value="jain-philosophy">Jain philosophy</option><option value="islamic-philosophy">Islamic philosophy</option><option value="sufism">Sufism</option><option value="jewish-philosophy">Jewish philosophy</option><option value="scholasticism">Scholasticism</option><option value="rationalism">Rationalism</option><option value="empiricism">Empiricism</option><option value="utilitarianism">Utilitarianism</option><option value="existentialism">Existentialism</option><option value="pragmatism">Pragmatism</option><option value="ubuntu">Ubuntu</option><option value="nahua-philosophy" selected>Nahua philosophy</option></select></label>
       </div>
-    </article>
-    <article class="question" hidden>
-      <h2>How do I live with loss?</h2>
-      <div class="answers">
-        <div>
-          <div class="mini"><img class="fuller" src="img/objects/stoicism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/1.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
-          <h3><a href="stoicism.html">Stoicism</a></h3>
-          <p>Grieve, and be grateful. What you loved was on loan from the start.</p>
-        </div>
-        <div>
-          <div class="mini"><img class="fuller" src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
-          <h3><a href="zen.html">Zen</a></h3>
-          <p>Everything changes, and this is part of why it is precious.</p>
-        </div>
-        <div>
-          <div class="mini"><img class="fuller" src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
-          <h3><a href="nahua-philosophy.html">Nahua philosophy</a></h3>
-          <p>Even jade breaks. We are here briefly, so make something beautiful and share it.</p>
-        </div>
-      </div>
-    </article>
-    <article class="question" hidden>
-      <h2>How much is enough?</h2>
-      <div class="answers">
-        <div>
-          <div class="mini"><img class="fuller" src="img/objects/stoicism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/1.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
-          <h3><a href="stoicism.html">Stoicism</a></h3>
-          <p>Money and comfort are fine to have, but you can be whole without them.</p>
-        </div>
-        <div>
-          <div class="mini"><img class="fuller" src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
-          <h3><a href="zen.html">Zen</a></h3>
-          <p>When you let go of wanting more, what is here is already plenty.</p>
-        </div>
-        <div>
-          <div class="mini"><img class="fuller" src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
-          <h3><a href="nahua-philosophy.html">Nahua philosophy</a></h3>
-          <p>The middle amount. Too much and too little both make you slip.</p>
-        </div>
-      </div>
-    </article>
-    <article class="question" hidden>
-      <h2>What do I owe other people?</h2>
-      <div class="answers">
-        <div>
-          <div class="mini"><img class="fuller" src="img/objects/stoicism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/1.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
-          <h3><a href="stoicism.html">Stoicism</a></h3>
-          <p>Fairness and goodwill. We are made to work together, like two hands.</p>
-        </div>
-        <div>
-          <div class="mini"><img class="fuller" src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
-          <h3><a href="zen.html">Zen</a></h3>
-          <p>Care, because the line between you and them is thinner than it looks.</p>
-        </div>
-        <div>
-          <div class="mini"><img class="fuller" src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
-          <h3><a href="nahua-philosophy.html">Nahua philosophy</a></h3>
-          <p>A great deal. Nobody becomes a full person alone.</p>
-        </div>
-      </div>
-    </article>
-    <article class="question" hidden>
-      <h2>What if I fail?</h2>
-      <div class="answers">
-        <div>
-          <div class="mini"><img class="fuller" src="img/objects/stoicism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/1.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
-          <h3><a href="stoicism.html">Stoicism</a></h3>
-          <p>The effort was yours and the result never fully was. Begin again.</p>
-        </div>
-        <div>
-          <div class="mini"><img class="fuller" src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
-          <h3><a href="zen.html">Zen</a></h3>
-          <p>Come back to this breath. Starting over is the practice.</p>
-        </div>
-        <div>
-          <div class="mini"><img class="fuller" src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
-          <h3><a href="nahua-philosophy.html">Nahua philosophy</a></h3>
-          <p>Of course you will. The earth is slippery, so let others help you up.</p>
-        </div>
-      </div>
-    </article>
+    </div>
     <p class="tomorrow">This is today’s question. A new one arrives tomorrow.</p>
   </section>
 </main>

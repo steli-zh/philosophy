@@ -1,6 +1,6 @@
 // Builds the home page and one page per philosophy from content/ and templates/: `npm run build`
 import { existsSync } from 'node:fs';
-import { readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 
 const url = p => new URL(`../${p}`, import.meta.url);
 const json = async p => JSON.parse(await readFile(url(p), 'utf8'));
@@ -29,6 +29,7 @@ for (const p of philosophies) {
 }
 for (const q of questions) {
   for (const id of Object.keys(q.answers)) if (!byId.has(id)) throw new Error(`Unknown philosophy "${id}" in "${q.question}"`);
+  for (const p of philosophies) if (!q.answers[p.id]) throw new Error(`"${p.name}" has no answer to "${q.question}"`);
 }
 
 // Every object has two pictures: a plain shape (cleaner version) and its own object (fuller version).
@@ -66,21 +67,28 @@ const card = (p, i) => `      <li class="card" data-id="${p.id}" data-name="${es
         </div>
       </li>`;
 
-const question = (q, i) => `    <article class="question"${i ? ' hidden' : ''}>
-      <h2>${esc(q.question)}</h2>
-      <div class="answers">
-${Object.entries(q.answers).map(([id, text]) => `        <div>
-          <div class="mini">${picture(id)}</div>
-          <h3><a href="${id}.html">${esc(byId.get(id).name)}</a></h3>
-          <p>${esc(text)}</p>
-        </div>`).join('\n')}
-      </div>
-    </article>`;
+// The page itself holds the first question. The others are small files, and the script loads only today's.
+const speakers = ['stoicism', 'zen', 'nahua-philosophy']; // who answers until the visitor chooses
+const choices = chosen => philosophies.map(p => `<option value="${p.id}"${p.id === chosen ? ' selected' : ''}>${esc(p.name)}</option>`).join('');
+const answer = (id, i) => `      <div class="answer">
+        <div class="mini">${picture(id)}</div>
+        <h3><a href="${id}.html">${esc(byId.get(id).name)}</a></h3>
+        <p>${esc(questions[0].answers[id])}</p>
+        <label class="swap"><span aria-hidden="true">Ask another</span><select aria-label="Who gives answer ${i + 1}" autocomplete="off">${choices(id)}</select></label>
+      </div>`;
+
+await mkdir(url('docs/questions'), { recursive: true });
+for (const [i, q] of questions.entries()) {
+  const answers = Object.fromEntries(philosophies.map(p => [p.id, curl(q.answers[p.id])]));
+  await writeFile(url(`docs/questions/${i + 1}.json`), JSON.stringify({ question: curl(q.question), answers }));
+}
 
 const parts = {
   count: philosophies.length,
   cards: philosophies.map(card).join('\n'),
-  questions: questions.map(question).join('\n'),
+  questions: questions.length,
+  question: esc(questions[0].question),
+  answers: speakers.map(answer).join('\n'),
 };
 const fill = (template, values) => template.replace(/{{(\w+)}}/g, (_, k) => {
   if (values[k] === undefined) throw new Error(`The template asks for "${k}", which doesn't exist`);
@@ -115,4 +123,4 @@ for (const [i, p] of philosophies.entries()) {
     next: `<a href="${after.id}.html" rel="next"><span><span class="visually-hidden">Next: </span>${esc(after.name)}</span>${right}</a>`,
   }));
 }
-console.log(`Built the home page and ${philosophies.length} philosophy pages.`);
+console.log(`Built the home page, ${philosophies.length} philosophy pages and ${questions.length} questions.`);

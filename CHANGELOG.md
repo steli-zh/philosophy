@@ -1,5 +1,21 @@
 # Changelog
 
+## Step 4: question of the day
+
+**What changed**
+- 30 questions instead of 7, and all 24 philosophies answer every one of them.
+- Under each answer, "Ask another" opens a list of the philosophies. The choice is remembered only in the visitor's own browser.
+- Each question is its own small file in `docs/questions/`, and the page loads only today's. Without JavaScript, or if the file can't be loaded, the first question stays on the page.
+- `npm run build` stops with a message if a philosophy has no answer to a question.
+
+**Why:** a new question every day, answered by the philosophies you care about, is the reason to come back.
+
+**How to test**
+1. Run `npm run serve`, open http://localhost:8080/philosophy/ and scroll below the ring.
+2. Choose "Ask another" under an answer and pick a philosophy. The picture, name and answer change.
+3. Reload the page. Your choice is still there.
+4. Change your device's date to tomorrow and reload to see another question.
+
 ## Step 3, batch 3: the last seven objects
 
 **What changed**
