@@ -7,6 +7,11 @@
 - Keep replies short: what changed and how to test it.
 - If a fix fails twice, stop and explain the cause.
 
+When you finish a step, end your reply with these 3 lines (skip them for quick questions):
+- Next: the exact prompt I should send next
+- Model: Opus for planning, tricky bugs or security; Sonnet for clear, small steps. Include effort: low, medium or high
+- Clear: yes or no, with a short reason. Say yes only when the step is tested and committed, and PLAN.md is up to date
+
 Version control:
 - Start each step on a new branch from main, like `step-2-pages`.
 - Make small commits with clear messages.
