@@ -19,6 +19,7 @@
 4. **Question of the day** (done, approved): 30 questions, all answered by all 24 philosophies. Visitors choose which three answer. The choice stays in their own browser.
 5. **Explore** (done, approved): grid with search and filters for region, when it began, theme and view of the divine.
 6. **Finish** (done, approved): About with sources and privacy, 404 page, link preview image, sitemap and full test. GitHub Pages already publishes `main`, so this step is online.
+7. **Check of the daily answers** (waiting for approval): all 720 read again, 15 corrected. The reasons are in `CHANGELOG.md`.
 
 ## Open
 - A knowledgeable reader for the pages on living traditions. Facts were checked against encyclopedias, but nobody from those traditions has read them yet.
