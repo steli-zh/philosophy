@@ -32,7 +32,7 @@ export function fbm(x, y, z = 0, octaves = 5, wrap = 0) {
 // The same noise as fbm on a flat plane, but fast enough to paint a whole texture:
 // the random values are worked out once and then looked up. `z` must be a whole number.
 // With `wrap` the pattern repeats. Without it, x and y must stay between 0 and `reach`.
-function plane(z, { octaves = 5, wrap = 0, reach = 0 }) {
+export function plane(z, { octaves = 5, wrap = 0, reach = 0 }) {
   const layers = [];
   for (let i = 0; i < octaves; i++) {
     const n = wrap ? wrap * 2 ** i : Math.ceil(reach) * 2 ** i + 2;

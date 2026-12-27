@@ -1,5 +1,25 @@
 # Changelog
 
+## Step 3, batch 3: the last seven objects
+
+**What changed**
+- Finished 3D objects, with new still images. All 24 philosophies now have their own.
+  - Scholasticism: a stone arch that holds because its stones press against each other.
+  - Rationalism: a compass drawing the first proof in Euclid's Elements.
+  - Empiricism: a microscope with a leaf to look at.
+  - Utilitarianism: an abacus where every bead is the same size.
+  - Existentialism: a signpost with nothing written on it.
+  - Pragmatism: a box of well-used tools.
+  - Ubuntu: a woven basket, where each strand is held by the others.
+- `objects.js` no longer needs a list of finished objects.
+
+**Why:** every philosophy should have an object that says something about it.
+
+**How to test**
+1. Run `npm run serve` and open http://localhost:8080/philosophy/
+2. Turn the ring from Scholasticism to Ubuntu. Wait a second on each card, and the object starts to turn slowly.
+3. Try "Cleaner version" and check that the plain shapes still appear.
+
 ## Step 3, batch 2: seven more objects
 
 **What changed**

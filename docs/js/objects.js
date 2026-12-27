@@ -1,18 +1,12 @@
 // Loads the 3D objects and holds the studio they are shown in.
 // Each object has its own file in objects/, named after the philosophy's id. It returns a THREE.Group
-// standing on y = 0, roughly 2 units tall. To add one: write the file, add its id to `finished`,
-// then run `npm run stills -- its-id` to make its still image.
+// standing on y = 0, roughly 2 units tall. After changing one, run `npm run stills -- its-id`
+// to make its still image again.
 import * as T from '../vendor/three.min.js';
-
-const finished = new Set([
-  'stoicism', 'epicureanism', 'cynicism', 'platonism', 'aristotelianism', 'pyrrhonism', 'confucianism', 'daoism',
-  'buddhist-philosophy', 'zen', 'advaita-vedanta', 'yoga', 'jain-philosophy', 'islamic-philosophy', 'sufism', 'jewish-philosophy',
-  'nahua-philosophy',
-]);
 
 // `plain` asks for the simple shape, for visitors who choose the cleaner version.
 export async function buildObject(id, index = 0, full = true, plain = false) {
-  if (finished.has(id) && !plain) return (await import(`./objects/${id}.js`)).default(full);
+  if (!plain) return (await import(`./objects/${id}.js`)).default(full);
   return (await import('./objects/stand-in.js')).default(index);
 }
 
