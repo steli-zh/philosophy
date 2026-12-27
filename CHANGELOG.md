@@ -1,5 +1,26 @@
 # Changelog
 
+## Check of the daily answers
+
+**What changed**
+- All 720 question-of-the-day answers were read again, living traditions first. Answers that name a thinker, retell a story or sound like a known saying were compared with sources where one could be opened.
+- 15 answers were corrected:
+  - **Daoism** (5): on other people's opinions, regret, worry, loss and nature. The regret answer used an image from the Greek thinker Heraclitus, the worry answer used a story from the Confucian book Mencius, and the opinions answer followed a loose modern translation of the Daodejing.
+  - **Sufism** (2): on disagreeing, and on looking after yourself. "Good manners are half the path" is now "the whole path", as the early Sufi Abu Hafs said.
+  - **Jewish philosophy** (2): on speaking up and beauty. The Bible describes prophets as called by God, and some hesitated, so "didn't wait to be asked" was wrong.
+  - **Yoga** (1): on love. Classical yoga speaks of many separate selves, not one shared self.
+  - **Jain philosophy** (1): on beauty. It suggested that Jains don't pick flowers, but some offer them in worship.
+  - **Buddhist philosophy** (1): on beauty. The falling blossom is a Japanese image, not a general Buddhist one.
+  - **Islamic philosophy** (1): on fear. The old answer was closer to the Stoic Seneca.
+  - **Scholasticism** (1): on disagreeing. The old answer was a modern debating rule.
+  - **Aristotelianism** (1): on who you are. "What you repeatedly do" is a modern writer's summary, not Aristotle.
+
+**Why:** the answers were first written from general knowledge, and wrong claims about living traditions could mislead or offend.
+
+**How to test**
+1. Run `npm run serve`, open http://localhost:8080/philosophy/ and scroll to the question of the day.
+2. Read the corrected answers in `content/questions.json`. Every other answer is unchanged.
+
 ## Step 6: finish
 
 **What changed**
