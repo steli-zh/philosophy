@@ -1,0 +1,170 @@
+[
+  {
+    "id": "stoicism", "name": "Stoicism", "region": "Greece and Rome", "era": "From about 300 BCE",
+    "summary": "Stoicism separates what is up to you from what isn't. Your choices are yours, and almost everything else is weather.",
+    "happiness": "A steady life lived with good character, whatever luck brings.",
+    "meaning": "Being wise, fair, brave and moderate in the role you have.",
+    "hardship": "Question the judgement behind the pain, then do the next right thing."
+  },
+  {
+    "id": "epicureanism", "name": "Epicureanism", "region": "Greece and Rome", "era": "From about 307 BCE",
+    "summary": "Epicurus thought pleasure is the goal, but the best kind is quiet. Good friends, simple food and a calm mind are nearly enough.",
+    "happiness": "Freedom from bodily pain and from worry.",
+    "meaning": "Enjoying a simple life among friends you trust.",
+    "hardship": "Drop desires that have no limit, and remember good days."
+  },
+  {
+    "id": "cynicism", "name": "Cynicism", "region": "Greece", "era": "From the 4th century BCE",
+    "summary": "The Cynics lived with almost nothing to show how little we need. They mocked status, money and good manners in public.",
+    "happiness": "Needing very little, so that nobody can own you.",
+    "meaning": "Living honestly by nature and not by reputation.",
+    "hardship": "Train for it: practise discomfort until it loses its grip."
+  },
+  {
+    "id": "platonism", "name": "Platonism", "region": "Greece", "era": "From the 4th century BCE",
+    "summary": "For Plato, the changing world we see points to something lasting behind it. Philosophy is the slow work of turning to look.",
+    "happiness": "A soul in harmony, with reason leading desire and spirit.",
+    "meaning": "Moving closer to what is truly good and beautiful.",
+    "hardship": "Remember that the things we lose were never the whole picture."
+  },
+  {
+    "id": "aristotelianism", "name": "Aristotelianism", "region": "Greece", "era": "From the 4th century BCE",
+    "summary": "Aristotle asked what a human life looks like when it goes well. His answer is good habits, practised until they become who you are.",
+    "happiness": "Flourishing: using your abilities well over a whole life.",
+    "meaning": "Growing into the best version of what a human can be.",
+    "hardship": "Bear it with character, and lean on good friends."
+  },
+  {
+    "id": "pyrrhonism", "name": "Pyrrhonism", "region": "Greece", "era": "From the 4th century BCE",
+    "summary": "Pyrrhonists noticed that for every argument there is an equal one against it. So they stopped insisting, and found that calm followed.",
+    "happiness": "The peace that arrives when you stop forcing an answer.",
+    "meaning": "Left open: they keep looking without claiming to know.",
+    "hardship": "Feel the pain, but don't add the belief that it is terrible."
+  },
+  {
+    "id": "confucianism", "name": "Confucianism", "region": "China", "era": "From about 500 BCE",
+    "summary": "Confucius believed we become good through other people. Everyday respect, done with care, holds a family and a country together.",
+    "happiness": "The quiet joy of learning, friendship and doing right.",
+    "meaning": "Becoming humane through your relationships.",
+    "hardship": "Look at your own conduct first, then keep improving it."
+  },
+  {
+    "id": "daoism", "name": "Daoism", "region": "China", "era": "From about the 4th century BCE",
+    "summary": "Daoism says life has its own current, called the Dao. Much of our trouble comes from swimming against it.",
+    "happiness": "Ease: wanting less and moving with things as they are.",
+    "meaning": "Living naturally, without forcing or showing off.",
+    "hardship": "Yield like water, because what bends rarely breaks."
+  },
+  {
+    "id": "buddhist-philosophy", "name": "Buddhist philosophy", "region": "India", "era": "From about the 5th century BCE",
+    "summary": "Buddhist thinkers looked closely at why we suffer. They traced it to clinging to things, and to a self, that keep changing.",
+    "happiness": "The freedom that comes when craving lets go.",
+    "meaning": "Waking up to how things are, and easing suffering.",
+    "hardship": "See its causes clearly, and practise the path that ends them."
+  },
+  {
+    "id": "zen", "name": "Zen", "region": "China and Japan", "era": "From about the 6th century",
+    "summary": "Zen distrusts big explanations and points back to this moment. Washing a bowl with full attention can teach as much as a book.",
+    "happiness": "Not something to chase. It shows when the chasing stops.",
+    "meaning": "Found in ordinary things, done with your whole attention.",
+    "hardship": "Meet it directly, without the story you tell about it."
+  },
+  {
+    "id": "advaita-vedanta", "name": "Advaita Vedanta", "region": "India", "era": "From about the 8th century",
+    "summary": "Advaita means \"not two\". It teaches that your deepest self and the ground of all reality are one and the same.",
+    "happiness": "Your own nature, once confusion about who you are clears.",
+    "meaning": "Knowing the self that was never separate.",
+    "hardship": "Notice the awareness that stays while troubles come and go."
+  },
+  {
+    "id": "yoga", "name": "Yoga", "region": "India", "era": "Yoga Sutras, about 400 CE",
+    "summary": "Classical yoga is a training of the mind, with posture as one small part. Its aim is a mind still enough to see clearly.",
+    "happiness": "A deep contentment that doesn't depend on getting things.",
+    "meaning": "Freeing awareness from the noise of the mind.",
+    "hardship": "Steady practice, and a looser hold on results."
+  },
+  {
+    "id": "jain-philosophy", "name": "Jain philosophy", "region": "India", "era": "From about the 6th century BCE",
+    "summary": "Jain thinkers put non-harm at the centre of everything. They also hold that every viewpoint catches only part of the truth.",
+    "happiness": "The soul's own bliss, uncovered as attachments fall away.",
+    "meaning": "Living so gently that no being is hurt.",
+    "hardship": "Meet it with restraint, patience and care for all life."
+  },
+  {
+    "id": "islamic-philosophy", "name": "Islamic philosophy", "region": "Middle East, North Africa, Spain", "era": "From the 9th century",
+    "summary": "Thinkers such as al-Farabi, Ibn Sina and Ibn Rushd joined Greek reasoning with Islamic thought. They asked how reason and revelation fit together.",
+    "happiness": "For many of them, the perfecting of mind and character.",
+    "meaning": "Understanding the world and its source, and living justly.",
+    "hardship": "Use reason to see which losses touch what matters most."
+  },
+  {
+    "id": "sufism", "name": "Sufism", "region": "Middle East, Asia, Africa", "era": "From about the 8th century",
+    "summary": "Sufism is the inward, mystical side of Islam. Its poets and teachers describe a heart being polished until it reflects the divine.",
+    "happiness": "Closeness to God, often described as love.",
+    "meaning": "Moving from self-importance toward love.",
+    "hardship": "Let longing and loss soften the heart, not close it."
+  },
+  {
+    "id": "jewish-philosophy", "name": "Jewish philosophy", "region": "Middle East and Europe", "era": "From the 1st century",
+    "summary": "From Philo to Maimonides to Buber, Jewish thinkers have brought tradition and reason into conversation. Arguing well is part of the practice.",
+    "happiness": "Often found in a life of learning, duty and community.",
+    "meaning": "Answering what others, and God, ask of you.",
+    "hardship": "Keep asking hard questions, and don't face them alone."
+  },
+  {
+    "id": "scholasticism", "name": "Scholasticism", "region": "Europe", "era": "About 1100 to 1600",
+    "summary": "Medieval scholars tested ideas by stating the best objections first. Aquinas used this method to bring Aristotle and Christian faith together.",
+    "happiness": "Partial in this life, and complete in knowing God.",
+    "meaning": "Using reason and virtue to move toward the highest good.",
+    "hardship": "Practise courage and hope, with reason and faith as guides."
+  },
+  {
+    "id": "rationalism", "name": "Rationalism", "region": "Europe", "era": "17th and 18th centuries",
+    "summary": "Descartes, Spinoza and Leibniz trusted reason to reach truths the senses can't. They wanted knowledge as solid as geometry.",
+    "happiness": "For Spinoza, the joy of understanding things clearly.",
+    "meaning": "Seeing how your life fits into an ordered whole.",
+    "hardship": "Understand a feeling clearly and it loses some of its power."
+  },
+  {
+    "id": "empiricism", "name": "Empiricism", "region": "Britain", "era": "17th and 18th centuries",
+    "summary": "Locke, Berkeley and Hume argued that knowledge begins with experience. If you want to know, go and look.",
+    "happiness": "For Hume, a mix of action, pleasure and rest.",
+    "meaning": "Built from experience, habit and feeling for others.",
+    "hardship": "When thinking makes it worse, go back to daily life."
+  },
+  {
+    "id": "utilitarianism", "name": "Utilitarianism", "region": "Britain", "era": "From the late 18th century",
+    "summary": "Utilitarians judge an action by what it does to everyone's wellbeing. Your own happiness counts, but no more than anyone else's.",
+    "happiness": "Pleasure and the absence of pain, for as many as possible.",
+    "meaning": "Leaving others better off than you found them.",
+    "hardship": "Ask what would reduce the most suffering now, then do it."
+  },
+  {
+    "id": "existentialism", "name": "Existentialism", "region": "Europe", "era": "19th and 20th centuries",
+    "summary": "Existentialists say nobody hands you a ready-made purpose. You make one through what you choose, and you answer for it.",
+    "happiness": "Less the goal than living honestly and by choice.",
+    "meaning": "Not found but made, through what you commit to.",
+    "hardship": "Don't hide from anxiety. It shows that you are free."
+  },
+  {
+    "id": "pragmatism", "name": "Pragmatism", "region": "United States", "era": "From the 1870s",
+    "summary": "Pragmatists ask what difference an idea makes in practice. A belief is a tool, so test it and keep what works.",
+    "happiness": "Growth: solving real problems and learning as you go.",
+    "meaning": "Made in action, by improving life with others.",
+    "hardship": "Treat it as a problem to explore. Try something, then adjust."
+  },
+  {
+    "id": "ubuntu", "name": "Ubuntu", "region": "Southern Africa", "era": "Long oral tradition",
+    "summary": "Ubuntu holds that a person is a person through other people. Your humanity grows as you honour the humanity of others.",
+    "happiness": "Shared: it is hard to be well while your neighbour isn't.",
+    "meaning": "Becoming more fully human through community.",
+    "hardship": "Carry it together, and repair what has been broken."
+  },
+  {
+    "id": "nahua-philosophy", "name": "Nahua philosophy", "region": "Mexico", "era": "Before 1521",
+    "summary": "Nahua thinkers, often called Aztec, saw the earth as a slippery place where everyone stumbles. So they asked how to stay balanced.",
+    "happiness": "Pleasure comes and goes. A rooted, worthwhile life matters more.",
+    "meaning": "Taking root in your body, your heart, your people and the world.",
+    "hardship": "Expect to slip. Return to the middle, with help from others."
+  }
+]

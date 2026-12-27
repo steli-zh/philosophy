@@ -1,0 +1,30 @@
+[
+  { "question": "What is happiness?", "answers": {
+    "stoicism": "Good character. If you act well, luck can't give you happiness or take it away.",
+    "zen": "Look for it and it moves away. Drink your tea, and there it may be.",
+    "nahua-philosophy": "A poor goal for life on a slippery earth. Aim for a life that is worthwhile." } },
+  { "question": "What makes a life meaningful?", "answers": {
+    "stoicism": "Playing your part well, as one citizen of a shared world.",
+    "zen": "Nothing extra is needed. This moment, fully lived, isn't missing a meaning.",
+    "nahua-philosophy": "Being rooted, like a tree, in your body, your heart and your community." } },
+  { "question": "What should I do with anger?", "answers": {
+    "stoicism": "Wait. Anger rests on a judgement, and a judgement can be checked.",
+    "zen": "Feel it rise and pass. You don't have to follow it or fight it.",
+    "nahua-philosophy": "Treat it as a loss of balance, and steer back to the middle." } },
+  { "question": "How do I live with loss?", "answers": {
+    "stoicism": "Grieve, and be grateful. What you loved was on loan from the start.",
+    "zen": "Everything changes, and this is part of why it is precious.",
+    "nahua-philosophy": "Even jade breaks. We are here briefly, so make something beautiful and share it." } },
+  { "question": "How much is enough?", "answers": {
+    "stoicism": "Money and comfort are fine to have, but you can be whole without them.",
+    "zen": "When you let go of wanting more, what is here is already plenty.",
+    "nahua-philosophy": "The middle amount. Too much and too little both make you slip." } },
+  { "question": "What do I owe other people?", "answers": {
+    "stoicism": "Fairness and goodwill. We are made to work together, like two hands.",
+    "zen": "Care, because the line between you and them is thinner than it looks.",
+    "nahua-philosophy": "A great deal. Nobody becomes a full person alone." } },
+  { "question": "What if I fail?", "answers": {
+    "stoicism": "The effort was yours and the result never fully was. Begin again.",
+    "zen": "Come back to this breath. Starting over is the practice.",
+    "nahua-philosophy": "Of course you will. The earth is slippery, so let others help you up." } }
+]

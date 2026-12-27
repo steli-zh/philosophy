@@ -1,0 +1,21 @@
+# Plan
+
+## Decisions
+- No site name yet. The home page heading stands in for it.
+- 7 cards visible on a computer, 5 on a tablet, 3 on a phone, with arrows for the rest.
+- Every card answers the same three questions: happiness, meaning, and what to do when life hurts. This makes philosophies easy to compare.
+- No quotes at launch. A question of the day replaces the daily quote as the reason to come back.
+- Pages are short: about 2 minutes to read.
+- Published from Bulgaria. About says nothing about who is behind the site.
+
+## Steps
+1. **Home page sample** (waiting for approval): ring, flip, question of the day, 3 finished objects, 21 stand-ins.
+2. **Philosophy pages**: a generated page for each of the 24, with a "Read more" button on the cards. Each has a short overview, answers to the big questions, view of the divine, link to psychology, one thing to try today, a common misconception, related philosophies and sources. Facts on every card are checked against sources in this step.
+3. **Objects**: the other 21, in batches of 7.
+4. **Question of the day**: at least 30 questions, and visitors choose which philosophies answer. The choice stays in their own browser.
+5. **Explore**: grid with search and filters for region, era, theme and view of the divine.
+6. **Finish**: About with sources and privacy, 404 page, link preview image, sitemap, full test, publishing on GitHub Pages.
+
+## Open
+- Site name.
+- Testing on a real iPhone. Only Chromium with iPhone sizes was available for automatic tests.

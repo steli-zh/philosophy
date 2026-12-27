@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>World philosophies, explained simply</title>
+<meta name="description" content="Explore 24 of the world's philosophies and see how each one answers the big questions: what happiness is, what gives life meaning, and what to do when life hurts.">
+<meta name="theme-color" content="#0B0910">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/spectral-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<main>
+  <header class="intro">
+    <h1>{{count}} ways to think about life</h1>
+    <p>Turn the ring, then tap a card to flip it.</p>
+  </header>
+
+  <section class="ring" aria-label="Philosophies">
+    <ul class="stage" id="stage">
+{{cards}}
+    </ul>
+    <div class="controls">
+      <button type="button" id="prev" aria-label="Previous philosophy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></button>
+      <button type="button" id="play" aria-label="Pause the ring"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M9 6.5v11M15 6.5v11"/><path class="resume" d="M9 6.5v11l8.5-5.5z"/></svg></button>
+      <button type="button" id="next" aria-label="Next philosophy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg></button>
+    </div>
+    <p class="visually-hidden" id="status" aria-live="polite"></p>
+  </section>
+
+  <section class="daily" aria-label="Question of the day">
+{{questions}}
+    <p class="tomorrow">This is today's question. A new one arrives tomorrow.</p>
+  </section>
+</main>
+
+<footer>
+  <p>These are ideas to think with. They don't replace mental health care, so please reach out to a professional if you're struggling.</p>
+</footer>
+<script type="module" src="js/home.js"></script>
+</body>
+</html>
