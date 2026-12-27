@@ -1,5 +1,21 @@
 # Changelog
 
+## Step 6: finish
+
+**What changed**
+- An About page with the sources for every philosophy, what happens to visitors' data, and credits. Every page links to it from the bottom.
+- A "page isn't here" page for wrong addresses.
+- A picture and short text for when a link to the site is shared.
+- A sitemap, which can be submitted to search engines.
+
+**Why:** to finish the first version.
+
+**How to test**
+1. Run `npm run serve` and open http://localhost:8080/philosophy/about.html
+2. Open a few source lists and links.
+3. Open http://localhost:8080/philosophy/nothing and check that you can get back.
+4. After merging, send the site's address to yourself in a chat app and check the picture.
+
 ## Step 5: Explore
 
 **What changed**

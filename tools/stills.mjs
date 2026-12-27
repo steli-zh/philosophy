@@ -1,7 +1,9 @@
 // Renders a still image of each object into docs/img/objects. Needs Playwright with Chromium.
 // `npm run stills` makes all of them, `npm run stills -- zen` only one, `npm run stills -- plain` the plain shapes.
+// `npm run stills -- share` makes the picture shown when a link to the site is shared.
 import { createRequire } from 'node:module';
 import { readFile, writeFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
 import { serve } from './serve.mjs';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
@@ -36,6 +38,17 @@ for (const [i, { id }] of all.entries()) {
 }
 if (!only.length || only.includes('plain')) {
   for (let i = 0; i < 7; i++) await save(`plain/${i + 1}`, 'plain', i, true);
+}
+if (!only.length || only.includes('share')) {
+  await page.setViewportSize({ width: 1200, height: 630 });
+  await page.goto('http://localhost:8099/philosophy/about.html');
+  await page.setContent(`<link rel="stylesheet" href="/philosophy/css/style.css">
+<body style="height:630px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:40px;overflow:hidden">
+<h1 style="font-size:72px">${all.length} ways to think about life</h1>
+<div style="display:flex">${['epicureanism', 'stoicism', 'daoism'].map(id => `<img src="/philosophy/img/objects/${id}.webp" width="360" height="360" alt="">`).join('')}</div>`, { waitUntil: 'networkidle' });
+  await page.evaluate(() => document.fonts.ready);
+  await page.screenshot({ path: fileURLToPath(url('../docs/img/share.jpg')), type: 'jpeg', quality: 88 });
+  console.log('made share');
 }
 await browser.close();
 server.close();

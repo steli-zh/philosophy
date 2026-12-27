@@ -8,6 +8,9 @@ const json = async p => JSON.parse(await readFile(url(p), 'utf8'));
 const curl = s => s.replace(/(^|[\s(])"/g, '$1“').replace(/"/g, '”').replace(/'/g, '’');
 const esc = s => curl(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
+// Where the site is published. Link previews, the sitemap and the 404 page need full addresses.
+const site = 'https://steli-zh.github.io/philosophy/';
+
 const philosophies = await json('content/philosophies.json');
 const questions = await json('content/questions.json');
 const byId = new Map(philosophies.map(p => [p.id, p]));
@@ -92,6 +95,12 @@ const card = (p, i) => `      <li class="card" data-id="${p.id}" data-name="${es
         </div>
       </li>`;
 
+// What shows when a link to a page is shared.
+const social = (page, title, description) => [
+  ['og:type', 'website'], ['og:title', title], ['og:description', description],
+  ['og:url', site + page], ['og:image', `${site}img/share.jpg`], ['og:image:width', '1200'], ['og:image:height', '630'],
+].map(([k, v]) => `<meta property="${k}" content="${v}">`).concat('<meta name="twitter:card" content="summary_large_image">').join('\n');
+
 // The page itself holds the first question. The others are small files, and the script loads only today's.
 const speakers = ['stoicism', 'zen', 'nahua-philosophy']; // who answers until the visitor chooses
 const choices = chosen => philosophies.map(p => `<option value="${p.id}"${p.id === chosen ? ' selected' : ''}>${esc(p.name)}</option>`).join('');
@@ -109,6 +118,7 @@ for (const [i, q] of questions.entries()) {
 }
 
 const parts = {
+  social: social('', 'World philosophies, explained simply', `Explore ${philosophies.length} of the world’s philosophies and how each answers the big questions.`),
   count: philosophies.length,
   cards: philosophies.map(card).join('\n'),
   questions: questions.length,
@@ -137,6 +147,7 @@ const tile = (p, i) => {
     </li>`;
 };
 await writeFile(url('docs/explore.html'), fill(await readFile(url('templates/explore.html'), 'utf8'), {
+  social: social('explore.html', `Explore ${philosophies.length} world philosophies`, 'Search them, or filter by region, time, theme and view of the divine.'),
   count: philosophies.length,
   back: left,
   filters: Object.entries(filters).map(select).join('\n'),
@@ -153,6 +164,7 @@ for (const [i, p] of philosophies.entries()) {
     ...text,
     divine: text.divine.replace(/^(.+?\.) (.+)$/, '$1</p>\n      <p>$2'), // the first sentence is the short answer
     myth: text.myth.replace(/\.$/, ''),
+    social: social(`${p.id}.html`, `${text.name}, explained simply`, text.summary),
     title: `${text.name}, explained simply`,
     description: `${text.summary} See what it says about happiness, meaning and hard times.`,
     back: left,
@@ -166,4 +178,29 @@ for (const [i, p] of philosophies.entries()) {
     next: `<a href="${after.id}.html" rel="next"><span><span class="visually-hidden">Next: </span>${esc(after.name)}</span>${right}</a>`,
   }));
 }
-console.log(`Built the home page, Explore, ${philosophies.length} philosophy pages and ${questions.length} questions.`);
+/* ---------- about, page not found, sitemap ---------- */
+
+const sources = philosophies.map(p => `  <details>
+    <summary>${esc(p.name)}</summary>
+    <ul>
+${p.sources.map(s => `      <li><a href="${esc(s.url)}">${esc(s.title)}</a></li>`).join('\n')}
+    </ul>
+  </details>`).join('\n');
+await writeFile(url('docs/about.html'), fill(await readFile(url('templates/about.html'), 'utf8'), {
+  social: social('about.html', 'About, sources and privacy', 'How the facts were checked, and what this site does with your data.'),
+  count: philosophies.length,
+  back: left,
+  sources,
+}));
+await writeFile(url('docs/404.html'), fill(await readFile(url('templates/404.html'), 'utf8'), {
+  base: new URL(site).pathname,
+  count: philosophies.length,
+}));
+const pages = ['', 'explore.html', 'about.html', ...philosophies.map(p => `${p.id}.html`)];
+await writeFile(url('docs/sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${pages.map(p => `  <url><loc>${site}${p}</loc></url>`).join('\n')}
+</urlset>
+`);
+
+console.log(`Built About, the 404 page, the sitemap, the home page, Explore, ${philosophies.length} philosophy pages and ${questions.length} questions.`);

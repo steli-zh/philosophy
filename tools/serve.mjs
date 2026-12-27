@@ -21,7 +21,8 @@ export const serve = port => new Promise(resolve => {
       const body = await readFile(file);
       res.writeHead(200, { 'content-type': types[extname(file)] || 'application/octet-stream' }).end(body);
     } catch {
-      res.writeHead(404).end('Not found');
+      const lost = await readFile(join(root, '404.html')); // as GitHub Pages does
+      res.writeHead(404, { 'content-type': types['.html'] }).end(lost);
     }
   }).listen(port, '127.0.0.1', () => resolve(server));
 });
