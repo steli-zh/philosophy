@@ -10,7 +10,7 @@ With [Node.js](https://nodejs.org) installed, run `npm run serve` and open http:
 2. Run `npm run build`.
 
 ## Add a philosophy
-1. Add an entry to `content/philosophies.json`.
+1. Add an entry to `content/philosophies.json`. Its `explore` line places it in the Explore filters, whose choices are listed in `tools/build.mjs`.
 2. Run `npm run stills -- its-id` to make its image. This needs Playwright.
 3. Run `npm run build`.
 
