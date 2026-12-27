@@ -48,10 +48,10 @@
     "practice": "Before you buy something today, ask: will my life be worse without this in a month? If not, call a friend instead.",
     "myth": "Epicureans live for luxury and fine food.",
     "fact": "They ate simply and avoided excess. They thought luxury costs more peace than it gives.",
-    "origin": "Epicurus bought a house with a garden in Athens around 306 BCE and started a school there. Women and enslaved people were among its members.",
+    "origin": "Epicurus bought a house with a garden in Athens around 307 BCE and started a school there. Women and enslaved people were among its members.",
     "thinkers": [
       { "name": "Epicurus", "dates": "341 to 270 BCE", "note": "founded the Garden" },
-      { "name": "Philodemus", "dates": "1st century BCE", "note": "took the ideas to Italy" },
+      { "name": "Philodemus", "dates": "1st century BCE", "note": "taught and wrote in Italy" },
       { "name": "Lucretius", "dates": "1st century BCE", "note": "turned them into a great Latin poem" }
     ],
     "psychology": { "kind": "similar", "text": "A review of 148 studies found that people with stronger social ties tend to live longer. Epicurus also put friends near the top of what we need." },
@@ -98,7 +98,7 @@
     "name": "Platonism",
     "region": "Greece",
     "era": "From the 4th century BCE",
-    "explore": { "region": ["europe"], "began": "ancient", "theme": ["knowledge", "character"], "divine": ["one"] },
+    "explore": { "region": ["europe"], "began": "ancient", "theme": ["knowledge", "character"], "divine": ["one", "reality"] },
     "summary": "For Plato, the changing world we see points to something lasting behind it. Philosophy is the slow work of turning to look.",
     "happiness": "A soul in harmony, with reason leading desire and spirit.",
     "happinessMore": "Plato saw three parts in us: reason, spirit and appetite. A just person is like a healthy body, with each part doing its own job.",
@@ -234,7 +234,7 @@
     "practice": "Find one thing you are forcing today, such as a talk or a plan. Leave it alone for an hour and see what changes.",
     "myth": "Wuwei means doing nothing.",
     "fact": "It means not forcing. A skilled cook or dancer works hard, yet it looks and feels easy.",
-    "origin": "Tradition names Laozi as the author of the Daodejing. Scholars think it grew over time and was mostly complete in the 4th century BCE.",
+    "origin": "Tradition names Laozi as the author of the Daodejing. Scholars think it grew over time and settled into its form by the 3rd century BCE.",
     "thinkers": [
       { "name": "Laozi", "dates": "perhaps legendary", "note": "is the traditional author of the Daodejing" },
       { "name": "Zhuangzi", "dates": "4th century BCE", "note": "taught with funny, strange stories" },
@@ -271,7 +271,7 @@
       { "name": "Nagarjuna", "dates": "about the 2nd century", "note": "argued that nothing exists independently" },
       { "name": "Vasubandhu", "dates": "about the 4th century", "note": "studied how the mind shapes experience" }
     ],
-    "psychology": { "kind": "influence", "text": "In 1979, Jon Kabat-Zinn adapted Buddhist and yogic practices into an eight-week course for stress. It helped bring mindfulness into modern health care." },
+    "psychology": { "kind": "influence", "text": "In 1979, Jon Kabat-Zinn adapted Buddhist and yogic practices into a course for stress, which now usually lasts eight weeks. It helped bring mindfulness into modern health care." },
     "related": ["zen", "jain-philosophy", "advaita-vedanta"],
     "sources": [
       { "title": "Buddha, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/buddha/" },
@@ -300,7 +300,7 @@
     "thinkers": [
       { "name": "Huineng", "dates": "638 to 713", "note": "is honoured as the sixth Chan ancestor in China" },
       { "name": "Linji", "dates": "died 866", "note": "used shocks and humour to wake people up" },
-      { "name": "Dogen", "dates": "1200 to 1254", "note": "founded the Soto school in Japan" },
+      { "name": "Dogen", "dates": "1200 to 1253", "note": "founded the Soto school in Japan" },
       { "name": "Hakuin", "dates": "1685 to 1768", "note": "organised the study of koans, or Zen riddles" }
     ],
     "psychology": { "kind": "influence", "text": "Two therapies were shaped by Zen: dialectical behaviour therapy, and Morita therapy from Japan. Both teach people to accept reality as it is while they act." },
@@ -360,7 +360,7 @@
     "origin": "Yoga has ancient roots in India. Its classic philosophical text, the Yoga Sutras, is credited to Patanjali. Scholars disagree about its date.",
     "thinkers": [
       { "name": "Patanjali", "dates": "between about 100 and 400 CE", "note": "is the traditional author of the Yoga Sutras" },
-      { "name": "Vyasa", "dates": "around the same period", "note": "is the name given to its first commentator" }
+      { "name": "Vyasa", "dates": "perhaps the 4th or 5th century", "note": "is the name given to its first commentator" }
     ],
     "psychology": { "kind": "influence", "text": "Yoga is now studied as a way to ease stress. Reviews of small studies in healthy adults are encouraging, though styles vary too much for firm conclusions." },
     "related": ["advaita-vedanta", "buddhist-philosophy", "jain-philosophy"],
@@ -421,7 +421,7 @@
     "thinkers": [
       { "name": "Al-Kindi", "dates": "about 800 to 870", "note": "is often called the first Islamic philosopher" },
       { "name": "Al-Farabi", "dates": "about 870 to 950", "note": "wrote about the excellent city" },
-      { "name": "Ibn Sina", "dates": "about 980 to 1037", "note": "was a philosopher and a famous doctor" },
+      { "name": "Ibn Sina", "dates": "about 970 to 1037", "note": "was a philosopher and a famous doctor" },
       { "name": "Ibn Rushd", "dates": "1126 to 1198", "note": "defended philosophy in Muslim Spain" }
     ],
     "psychology": { "kind": "similar", "text": "In the 9th century, the scholar Abu Zayd al-Balkhi wrote a book on caring for the soul. He described obsessive thoughts and ways to ease them that modern psychiatrists still find striking." },
@@ -454,7 +454,7 @@
     "thinkers": [
       { "name": "Rabia al-Adawiyya", "dates": "died 801", "note": "is remembered for teaching the love of God" },
       { "name": "Al-Ghazali", "dates": "1058 to 1111", "note": "left a top teaching post to seek God" },
-      { "name": "Ibn Arabi", "dates": "1165 to 1240", "note": "wrote about the unity of being" },
+      { "name": "Ibn Arabi", "dates": "1165 to 1240", "note": "inspired the later teaching called the \"unity of being\"" },
       { "name": "Rumi", "dates": "1207 to 1273", "note": "wrote some of the world's best-loved poetry" }
     ],
     "psychology": { "kind": "similar", "text": "In a set of experiments, feeling awe made people feel smaller in a good way, and more generous. Sufis also link a smaller ego with a bigger heart." },
@@ -500,7 +500,7 @@
     "id": "scholasticism",
     "name": "Scholasticism",
     "region": "Europe",
-    "era": "About 1100 to 1600",
+    "era": "About 1100 to 1700",
     "explore": { "region": ["europe"], "began": "middle", "theme": ["knowledge", "character"], "divine": ["one"] },
     "summary": "Medieval scholars tested ideas by stating the best objections first. Aquinas used this method to bring Aristotle and Christian faith together.",
     "happiness": "Partial in this life, and complete in knowing God.",
@@ -562,7 +562,7 @@
   {
     "id": "empiricism",
     "name": "Empiricism",
-    "region": "Britain",
+    "region": "Britain and Ireland",
     "era": "17th and 18th centuries",
     "explore": { "region": ["europe"], "began": "early", "theme": ["knowledge"], "divine": ["open"] },
     "summary": "Locke, Berkeley and Hume argued that knowledge begins with experience. If you want to know, go and look.",
@@ -579,7 +579,7 @@
     "origin": "It grew in Britain alongside new experimental science. Locke, Berkeley and Hume are the best-known names, though they often disagreed.",
     "thinkers": [
       { "name": "John Locke", "dates": "1632 to 1704", "note": "compared the newborn mind to blank paper" },
-      { "name": "George Berkeley", "dates": "1685 to 1753", "note": "said that to exist is to be perceived" },
+      { "name": "George Berkeley", "dates": "1685 to 1753", "note": "was an Irish bishop who said that to exist is to be perceived" },
       { "name": "David Hume", "dates": "1711 to 1776", "note": "showed how much we rely on habit" }
     ],
     "psychology": { "kind": "influence", "text": "Hume explained how one idea leads to another by association. That line of thought runs on to Pavlov, Thorndike and Skinner, and to the science of learning." },
@@ -599,7 +599,7 @@
     "explore": { "region": ["europe"], "began": "early", "theme": ["care", "community"], "divine": ["open"] },
     "summary": "Utilitarians judge an action by what it does to everyone's wellbeing. Your own happiness counts, but no more than anyone else's.",
     "happiness": "Pleasure and the absence of pain, for as many as possible.",
-    "happinessMore": "Bentham counted all pleasures alike. Mill thought some are better in kind, such as learning, friendship and art.",
+    "happinessMore": "Bentham counted all pleasures alike. Mill thought some are better in kind, such as those of the mind, the feelings and the imagination.",
     "meaning": "Leaving others better off than you found them.",
     "meaningMore": "Everybody counts the same, including people you will never meet. Your choices are measured by what they do for all of them.",
     "hardship": "Ask what would reduce the most suffering now, then do it.",
@@ -704,7 +704,7 @@
     "thinkers": [
       { "name": "Stanlake Samkange", "dates": "1922 to 1988", "note": "co-wrote an early book on hunhu" },
       { "name": "Desmond Tutu", "dates": "1931 to 2021", "note": "brought ubuntu to the world" },
-      { "name": "Mogobe Ramose", "dates": "born 1945", "note": "explored it as a full philosophy" }
+      { "name": "Mogobe Ramose", "dates": "20th and 21st centuries", "note": "explored it as a full philosophy" }
     ],
     "psychology": { "kind": "similar", "text": "Psychologists describe a basic human need to belong. When close bonds are missing, both mind and body can suffer. Ubuntu starts from the same insight." },
     "related": ["confucianism", "nahua-philosophy", "jewish-philosophy"],
@@ -718,7 +718,7 @@
     "name": "Nahua philosophy",
     "region": "Mexico",
     "era": "Before 1521",
-    "explore": { "region": ["americas"], "began": "middle", "theme": ["community", "nature"], "divine": ["reality", "many"] },
+    "explore": { "region": ["americas"], "began": "middle", "theme": ["community", "nature", "character"], "divine": ["reality", "many"] },
     "summary": "Nahua thinkers, often called Aztec, saw the earth as a slippery place where everyone stumbles. So they asked how to stay balanced.",
     "happiness": "Pleasure comes and goes. A rooted, worthwhile life matters more.",
     "happinessMore": "On earth, joy always comes mixed with pain. So they aimed for a life that is worth living, even on hard days.",

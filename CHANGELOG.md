@@ -1,5 +1,31 @@
 # Changelog
 
+## Check of the page facts
+
+**What changed**
+- All 24 pages were read again. Dates, names and claims that looked uncertain were compared with sources, mainly the Stanford and Internet Encyclopedias of Philosophy.
+- 13 details were corrected on 11 pages:
+  - **Zen**: Dogen died in 1253, not 1254.
+  - **Daoism**: the Daodejing settled into its form by the 3rd century BCE, not the 4th.
+  - **Sufism**: Ibn Arabi never used the term "unity of being". Later followers did.
+  - **Buddhist philosophy**: the 1979 mindfulness course was not eight weeks long at first. An early study describes ten.
+  - **Empiricism** (2): Berkeley was Irish, so the region is now "Britain and Ireland".
+  - **Utilitarianism**: Mill's better pleasures are those of the mind, feelings and imagination. He did not list friendship and art.
+  - **Epicureanism** (2): the Garden's date now matches the date on the card, and Philodemus was not the one who brought the school to Italy.
+  - **Scholasticism**: it ran to about 1700, not 1600.
+  - **Islamic philosophy**: Ibn Sina was born around 970, the date the Stanford encyclopedia gives. Many books say 980.
+  - **Yoga**: Vyasa's dates are given as uncertain.
+  - **Ubuntu**: no source could be found for Mogobe Ramose's birth year, so it was removed.
+- Explore: Platonism is also under "A sacred order or reality", and Nahua philosophy is also under "Good character".
+- Daily answers: Aquinas recommended a bath, not a warm one.
+- About no longer suggests that a review by readers from the living traditions is coming.
+
+**Why:** earlier checks covered the main claims, but not every date and small detail.
+
+**How to test**
+1. Run `npm run serve` and open http://localhost:8080/philosophy/zen.html, then a few of the other pages above.
+2. On Explore, choose "A sacred order or reality" and check that Platonism is there.
+
 ## Check of the daily answers
 
 **What changed**
