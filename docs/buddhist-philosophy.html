@@ -9,6 +9,7 @@
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/spectral-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
+<script>try { if (localStorage.getItem('objects') === 'cleaner') document.documentElement.classList.add('cleaner') } catch {}</script>
 </head>
 <body class="page">
 <nav class="top" aria-label="Site">
@@ -21,7 +22,7 @@
       <p class="when">India<br>From about the 5th century BCE</p>
       <p class="summary">Buddhist thinkers looked closely at why we suffer. They traced it to clinging to things, and to a self, that keep changing.</p>
     </div>
-    <div class="alcove"><img src="img/objects/buddhist-philosophy.webp" alt="" width="720" height="720"></div>
+    <div class="alcove"><img class="fuller" src="img/objects/buddhist-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/2.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
   </header>
 
   <div class="ideas">
@@ -87,9 +88,9 @@
   <section class="related">
     <h2>You might also like</h2>
     <ul>
-      <li><a href="zen.html"><img src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy">Zen</a></li>
-      <li><a href="jain-philosophy.html"><img src="img/objects/jain-philosophy.webp" alt="" width="720" height="720" loading="lazy">Jain philosophy</a></li>
-      <li><a href="advaita-vedanta.html"><img src="img/objects/advaita-vedanta.webp" alt="" width="720" height="720" loading="lazy">Advaita Vedanta</a></li>
+      <li><a href="zen.html"><img class="fuller" src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false">Zen</a></li>
+      <li><a href="jain-philosophy.html"><img class="fuller" src="img/objects/jain-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/6.webp" alt="" width="720" height="720" loading="lazy" draggable="false">Jain philosophy</a></li>
+      <li><a href="advaita-vedanta.html"><img class="fuller" src="img/objects/advaita-vedanta.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/4.webp" alt="" width="720" height="720" loading="lazy" draggable="false">Advaita Vedanta</a></li>
     </ul>
   </section>
 

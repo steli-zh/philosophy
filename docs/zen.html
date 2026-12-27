@@ -9,6 +9,7 @@
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/spectral-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
+<script>try { if (localStorage.getItem('objects') === 'cleaner') document.documentElement.classList.add('cleaner') } catch {}</script>
 </head>
 <body class="page">
 <nav class="top" aria-label="Site">
@@ -21,7 +22,7 @@
       <p class="when">China and Japan<br>From about the 6th century</p>
       <p class="summary">Zen distrusts big explanations and points back to this moment. Washing a bowl with full attention can teach as much as a book.</p>
     </div>
-    <div class="alcove"><img src="img/objects/zen.webp" alt="" width="720" height="720"></div>
+    <div class="alcove"><img class="fuller" src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
   </header>
 
   <div class="ideas">
@@ -88,9 +89,9 @@
   <section class="related">
     <h2>You might also like</h2>
     <ul>
-      <li><a href="buddhist-philosophy.html"><img src="img/objects/buddhist-philosophy.webp" alt="" width="720" height="720" loading="lazy">Buddhist philosophy</a></li>
-      <li><a href="daoism.html"><img src="img/objects/daoism.webp" alt="" width="720" height="720" loading="lazy">Daoism</a></li>
-      <li><a href="pyrrhonism.html"><img src="img/objects/pyrrhonism.webp" alt="" width="720" height="720" loading="lazy">Pyrrhonism</a></li>
+      <li><a href="buddhist-philosophy.html"><img class="fuller" src="img/objects/buddhist-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/2.webp" alt="" width="720" height="720" loading="lazy" draggable="false">Buddhist philosophy</a></li>
+      <li><a href="daoism.html"><img class="fuller" src="img/objects/daoism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/1.webp" alt="" width="720" height="720" loading="lazy" draggable="false">Daoism</a></li>
+      <li><a href="pyrrhonism.html"><img class="fuller" src="img/objects/pyrrhonism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/6.webp" alt="" width="720" height="720" loading="lazy" draggable="false">Pyrrhonism</a></li>
     </ul>
   </section>
 

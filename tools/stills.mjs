@@ -1,5 +1,5 @@
 // Renders a still image of each object into docs/img/objects. Needs Playwright with Chromium.
-// `npm run stills` makes all of them, `npm run stills -- zen` only one.
+// `npm run stills` makes all of them, `npm run stills -- zen` only one, `npm run stills -- plain` the plain shapes.
 import { createRequire } from 'node:module';
 import { readFile, writeFile } from 'node:fs/promises';
 import { serve } from './serve.mjs';
@@ -20,17 +20,22 @@ await page.evaluate(async () => {
   const canvas = document.createElement('canvas');
   const studio = createStudio(canvas, { shadow: 2048 });
   studio.size(720, 720, 1);
-  window.still = async (id, index) => {
-    studio.show(await buildObject(id, index, true));
+  window.still = async (id, index, plain) => {
+    studio.show(await buildObject(id, index, true, plain));
     studio.draw();
     return canvas.toDataURL('image/webp', 0.88);
   };
 });
+const save = async (file, ...args) => {
+  const data = await page.evaluate(a => window.still(...a), args);
+  await writeFile(url(`../docs/img/${file}.webp`), Buffer.from(data.split(',')[1], 'base64'));
+  console.log('made', file);
+};
 for (const [i, { id }] of all.entries()) {
-  if (only.length && !only.includes(id)) continue;
-  const data = await page.evaluate(([a, b]) => window.still(a, b), [id, i]);
-  await writeFile(url(`../docs/img/objects/${id}.webp`), Buffer.from(data.split(',')[1], 'base64'));
-  console.log('made', id);
+  if (!only.length || only.includes(id)) await save(`objects/${id}`, id, i, false);
+}
+if (!only.length || only.includes('plain')) {
+  for (let i = 0; i < 7; i++) await save(`plain/${i + 1}`, 'plain', i, true);
 }
 await browser.close();
 server.close();

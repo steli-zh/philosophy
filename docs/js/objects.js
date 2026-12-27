@@ -9,8 +9,9 @@ const finished = new Set([
   'zen', 'nahua-philosophy',
 ]);
 
-export async function buildObject(id, index = 0, full = true) {
-  if (finished.has(id)) return (await import(`./objects/${id}.js`)).default(full);
+// `plain` asks for the simple shape, for visitors who choose the cleaner version.
+export async function buildObject(id, index = 0, full = true, plain = false) {
+  if (finished.has(id) && !plain) return (await import(`./objects/${id}.js`)).default(full);
   return (await import('./objects/stand-in.js')).default(index);
 }
 

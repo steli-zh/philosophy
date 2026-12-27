@@ -1,5 +1,18 @@
 # Changelog
 
+## Step 3, batch 1: changes after the iPhone test
+
+**What changed**
+- The ring now glides from card to card with a soft start and stop, and a swipe keeps its speed.
+- On phones with Reduce Motion on, the ring used to swap cards with a quick fade. Now it also glides, but only when the visitor turns it. Nothing moves by itself, and cards fade instead of flipping.
+- A switch at the top of the home page: "Cleaner version" shows plain shapes, "Fuller version" shows the finished objects. The choice also applies to the philosophy pages, and is remembered only in the visitor's own browser.
+
+**Why:** the change between cards felt sudden on an iPhone, and both styles of object are worth keeping.
+
+**How to test**
+1. On a phone, use the arrows, then swipe slowly and quickly.
+2. Use the switch, then open a philosophy page and check that it shows the same style.
+
 ## Step 3, batch 1: seven objects
 
 **What changed**

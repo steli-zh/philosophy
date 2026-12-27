@@ -31,11 +31,20 @@ for (const q of questions) {
   for (const id of Object.keys(q.answers)) if (!byId.has(id)) throw new Error(`Unknown philosophy "${id}" in "${q.question}"`);
 }
 
+// Every object has two pictures: a plain shape (cleaner version) and its own object (fuller version).
+// The style sheet shows one of them, and the browser only downloads the one it shows.
+const shapes = 7;
+const picture = (id, lazy = true) => {
+  const n = philosophies.findIndex(p => p.id === id) % shapes + 1;
+  const img = (kind, src, wait) => `<img class="${kind}" src="img/${src}.webp" alt="" width="720" height="720"${wait ? ' loading="lazy"' : ''} draggable="false">`;
+  return img('fuller', `objects/${id}`, lazy) + img('cleaner', `plain/${n}`, true);
+};
+
 const card = (p, i) => `      <li class="card" data-id="${p.id}" data-name="${esc(p.name)}">
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/${p.id}.webp" alt="" width="720" height="720"${i > 3 ? ' loading="lazy"' : ''} draggable="false"></div>
+            <div class="art">${picture(p.id, i > 0)}</div>
             <div class="label">
               <h2>${esc(p.name)}</h2>
               <p>${esc(p.region)}</p>
@@ -61,7 +70,7 @@ const question = (q, i) => `    <article class="question"${i ? ' hidden' : ''}>
       <h2>${esc(q.question)}</h2>
       <div class="answers">
 ${Object.entries(q.answers).map(([id, text]) => `        <div>
-          <img src="img/objects/${id}.webp" alt="" width="720" height="720" loading="lazy">
+          <div class="mini">${picture(id)}</div>
           <h3><a href="${id}.html">${esc(byId.get(id).name)}</a></h3>
           <p>${esc(text)}</p>
         </div>`).join('\n')}
@@ -96,11 +105,12 @@ for (const [i, p] of philosophies.entries()) {
     title: `${text.name}, explained simply`,
     description: `${text.summary} See what it says about happiness, meaning and hard times.`,
     back: left,
+    picture: picture(p.id),
     thinkers: p.thinkers.map(t => `        <li><strong>${esc(t.name)}</strong> <span>(${esc(t.dates)})</span> ${esc(t.note)}.</li>`).join('\n'),
     psychology: esc(p.psychology.text),
     kind: kinds[p.psychology.kind],
     sources: p.sources.map(s => `          <li><a href="${esc(s.url)}">${esc(s.title)}</a></li>`).join('\n'),
-    related: p.related.map(id => `      <li><a href="${id}.html"><img src="img/objects/${id}.webp" alt="" width="720" height="720" loading="lazy">${esc(byId.get(id).name)}</a></li>`).join('\n'),
+    related: p.related.map(id => `      <li><a href="${id}.html">${picture(id)}${esc(byId.get(id).name)}</a></li>`).join('\n'),
     previous: `<a href="${before.id}.html" rel="prev">${left}<span><span class="visually-hidden">Previous: </span>${esc(before.name)}</span></a>`,
     next: `<a href="${after.id}.html" rel="next"><span><span class="visually-hidden">Next: </span>${esc(after.name)}</span>${right}</a>`,
   }));

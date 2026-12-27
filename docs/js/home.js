@@ -1,3 +1,4 @@
+const root = document.documentElement;
 const stage = document.getElementById('stage');
 const cards = [...stage.children];
 const count = cards.length;
@@ -10,6 +11,7 @@ const DWELL = 7000; // how long each card rests at the front, in milliseconds
 
 let position = 0;     // which card is at the front; fractions while turning
 let target = 0;
+let speed = 0;        // cards per second
 let frame = 0;
 let flipped = false;
 let playing = !calm.matches;
@@ -48,7 +50,7 @@ function place() {
     }
     const angle = d * spread;
     const scale = 1 / (1 + (1 - Math.cos(angle)) * depth);
-    const flip = flipped && i === front() ? 180 : 0;
+    const flip = flipped && i === front() && !calm.matches ? 180 : 0;
     card.style.visibility = 'visible';
     card.style.zIndex = 100 - Math.round(far * 10);
     card.style.opacity = Math.min(1, (reach + 0.6 - far) / 0.5);
@@ -64,6 +66,7 @@ function settle() {
   cards.forEach((card, i) => {
     const current = i === now;
     card.classList.toggle('current', current);
+    card.classList.toggle('flipped', current && flipped);
     card.setAttribute('aria-hidden', String(!current));
     card.querySelector('.front').inert = !current || flipped;
     card.querySelector('.back').inert = !current || !flipped;
@@ -72,13 +75,21 @@ function settle() {
   live.request();
 }
 
+// Moves like a soft spring: it starts gently, keeps the speed of a swipe, and comes to rest without bouncing.
 let last = 0;
 function animate(time) {
-  const dt = Math.min(0.05, (time - last) / 1000 || 0.016);
+  const dt = Math.max(0, Math.min(0.05, (time - last) / 1000));
   last = time;
-  position += (target - position) * (1 - Math.exp(-dt * (playing ? 3 : 7)));
-  if (!dragging && Math.abs(target - position) < 0.0008) {
+  if (dragging) position = target;
+  else {
+    const pull = playing ? 4 : 6.5;
+    const gap = position - target, push = (speed + pull * gap) * dt, fade = Math.exp(-pull * dt);
+    position = target + (gap + push) * fade;
+    speed = (speed - pull * push) * fade;
+  }
+  if (!dragging && Math.abs(target - position) < 0.0015 && Math.abs(speed) < 0.02) {
     position = target = wrap(target);
+    speed = 0;
     frame = 0;
     place();
     settle();
@@ -93,19 +104,13 @@ function moveTo(next) {
   setFlipped(false);
   target = next;
   live.hide();
-  if (calm.matches) {
-    stage.classList.add('fading');
-    clearTimeout(moveTo.timer);
-    moveTo.timer = setTimeout(() => {
-      position = target = wrap(Math.round(target));
-      place();
-      settle();
-      stage.classList.remove('fading');
-    }, 200);
-  } else if (!frame) {
-    last = performance.now();
-    frame = requestAnimationFrame(animate);
-  }
+  run();
+}
+
+function run() {
+  if (frame) return;
+  last = performance.now();
+  frame = requestAnimationFrame(animate);
 }
 
 /* ---------- flipping ---------- */
@@ -186,17 +191,16 @@ addEventListener('pointermove', e => {
     setPlaying(false);
     start.x = e.clientX;
     start.from = position;
-    if (calm.matches) return;
     moveTo(position);
-    if (!frame) { last = performance.now(); frame = requestAnimationFrame(animate); }
     live.hide();
+    run();
     return;
   }
   const dt = e.timeStamp - start.lastTime;
   if (dt > 0) start.speed = 0.6 * start.speed + 0.4 * (e.clientX - start.lastX) / dt;
   start.lastX = e.clientX;
   start.lastTime = e.timeStamp;
-  if (!calm.matches) target = start.from - dx / layout.step;
+  target = start.from - dx / layout.step;
 });
 
 function release(e) {
@@ -207,11 +211,9 @@ function release(e) {
     const throwBy = idle ? 0 : Math.max(-1.5, Math.min(1.5, start.speed * 0.9));
     dragging = false;
     stage.classList.remove('dragging');
-    if (calm.matches) { if (Math.abs(dx) > 30) turn(dx < 0 ? 1 : -1); }
-    else {
-      target = Math.round(start.from - dx / layout.step - throwBy);
-      status.textContent = `${cards[front()].dataset.name}, ${front() + 1} of ${count}`;
-    }
+    target = Math.round(start.from - dx / layout.step - throwBy);
+    speed = idle ? 0 : Math.max(-6, Math.min(6, -start.speed * 1000 / layout.step));
+    status.textContent = `${cards[front()].dataset.name}, ${front() + 1} of ${count}`;
   }
   start = null;
 }
@@ -283,18 +285,19 @@ const live = {
   async show() {
     const busy = () => this.off || frame || dragging || flipped || !onScreen || document.hidden || this.loop;
     if (busy()) return;
-    const i = front(), id = cards[i].dataset.id;
-    if (!this.objects.has(id)) {
+    const i = front(), id = cards[i].dataset.id, plain = root.classList.contains('cleaner');
+    const key = plain ? `plain ${id}` : id;
+    if (!this.objects.has(key)) {
       const strong = (navigator.hardwareConcurrency || 4) > 2 && innerWidth > 700;
-      const object = await this.kit.buildObject(id, i, strong).catch(() => null);
+      const object = await this.kit.buildObject(id, i, strong, plain).catch(() => null);
       if (!object) return; // the still image stays
-      this.objects.set(id, object);
-      if (busy() || front() !== i) return; // the visitor moved on while it loaded
+      this.objects.set(key, object);
+      if (busy() || front() !== i || plain !== root.classList.contains('cleaner')) return; // the visitor moved on while it loaded
     }
     const art = cards[i].querySelector('.art');
     if (this.canvas.parentNode !== art) art.append(this.canvas);
     this.fit();
-    this.studio.show(this.objects.get(id));
+    this.studio.show(this.objects.get(key));
     let before = performance.now();
     this.times = [];
     const draw = now => {
@@ -342,6 +345,18 @@ const live = {
     this.off = true;
   },
 };
+
+/* ---------- cleaner or fuller objects ---------- */
+
+for (const input of document.querySelectorAll('input[name="objects"]')) {
+  input.checked = (input.value === 'cleaner') === root.classList.contains('cleaner');
+  input.addEventListener('change', () => {
+    root.classList.toggle('cleaner', input.value === 'cleaner');
+    try { localStorage.setItem('objects', input.value); } catch { /* storage is blocked: the choice lasts for this visit */ }
+    live.hide();
+    live.request();
+  });
+}
 
 /* ---------- start ---------- */
 

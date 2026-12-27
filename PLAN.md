@@ -7,6 +7,7 @@
 - No quotes at launch. A question of the day replaces the daily quote as the reason to come back.
 - Pages are short: about 2 minutes to read.
 - Published from Bulgaria. About says nothing about who is behind the site.
+- Visitors can switch between plain shapes ("Cleaner version") and finished objects ("Fuller version"). Fuller is the default.
 
 ## Steps
 1. **Home page sample** (done, approved): ring, flip, question of the day, 3 finished objects, 21 stand-ins.
@@ -22,4 +23,4 @@
 ## Open
 - A knowledgeable reader for the pages on living traditions. Facts were checked against encyclopedias, but nobody from those traditions has read them yet.
 - Site name.
-- Testing on a real iPhone. Only Chromium with iPhone sizes was available for automatic tests.
+- Testing on a real iPhone. Automatic tests use Chromium at iPhone sizes, and WebKit on Linux, the engine family behind Safari.

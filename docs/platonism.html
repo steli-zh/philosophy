@@ -9,6 +9,7 @@
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/spectral-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
+<script>try { if (localStorage.getItem('objects') === 'cleaner') document.documentElement.classList.add('cleaner') } catch {}</script>
 </head>
 <body class="page">
 <nav class="top" aria-label="Site">
@@ -21,7 +22,7 @@
       <p class="when">Greece<br>From the 4th century BCE</p>
       <p class="summary">For Plato, the changing world we see points to something lasting behind it. Philosophy is the slow work of turning to look.</p>
     </div>
-    <div class="alcove"><img src="img/objects/platonism.webp" alt="" width="720" height="720"></div>
+    <div class="alcove"><img class="fuller" src="img/objects/platonism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/4.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
   </header>
 
   <div class="ideas">
@@ -87,9 +88,9 @@
   <section class="related">
     <h2>You might also like</h2>
     <ul>
-      <li><a href="aristotelianism.html"><img src="img/objects/aristotelianism.webp" alt="" width="720" height="720" loading="lazy">Aristotelianism</a></li>
-      <li><a href="rationalism.html"><img src="img/objects/rationalism.webp" alt="" width="720" height="720" loading="lazy">Rationalism</a></li>
-      <li><a href="advaita-vedanta.html"><img src="img/objects/advaita-vedanta.webp" alt="" width="720" height="720" loading="lazy">Advaita Vedanta</a></li>
+      <li><a href="aristotelianism.html"><img class="fuller" src="img/objects/aristotelianism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/5.webp" alt="" width="720" height="720" loading="lazy" draggable="false">Aristotelianism</a></li>
+      <li><a href="rationalism.html"><img class="fuller" src="img/objects/rationalism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/4.webp" alt="" width="720" height="720" loading="lazy" draggable="false">Rationalism</a></li>
+      <li><a href="advaita-vedanta.html"><img class="fuller" src="img/objects/advaita-vedanta.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/4.webp" alt="" width="720" height="720" loading="lazy" draggable="false">Advaita Vedanta</a></li>
     </ul>
   </section>
 
