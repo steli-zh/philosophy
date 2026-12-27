@@ -280,12 +280,16 @@ const live = {
     this.timer = setTimeout(() => this.show(), 150);
   },
 
-  show() {
-    if (this.off || frame || dragging || flipped || !onScreen || document.hidden || this.loop) return;
+  async show() {
+    const busy = () => this.off || frame || dragging || flipped || !onScreen || document.hidden || this.loop;
+    if (busy()) return;
     const i = front(), id = cards[i].dataset.id;
     if (!this.objects.has(id)) {
-      const strong = (navigator.hardwareConcurrency || 4) > 2;
-      this.objects.set(id, this.kit.buildObject(id, i, strong));
+      const strong = (navigator.hardwareConcurrency || 4) > 2 && innerWidth > 700;
+      const object = await this.kit.buildObject(id, i, strong).catch(() => null);
+      if (!object) return; // the still image stays
+      this.objects.set(id, object);
+      if (busy() || front() !== i) return; // the visitor moved on while it loaded
     }
     const art = cards[i].querySelector('.art');
     if (this.canvas.parentNode !== art) art.append(this.canvas);

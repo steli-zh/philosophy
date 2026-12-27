@@ -1,5 +1,19 @@
 # Changelog
 
+## Step 3, batch 1: seven objects
+
+**What changed**
+- Finished 3D objects for Epicureanism, Cynicism, Platonism, Aristotelianism, Pyrrhonism, Confucianism and Daoism, with new still images.
+- Each object now has its own file in `docs/js/objects/`, so a visitor only downloads the ones they look at.
+- Textures are painted several times faster, and phones get a lighter version of each object.
+
+**Why:** every philosophy should have an object that says something about it.
+
+**How to test**
+1. Run `npm run serve` and open http://localhost:8080/philosophy/
+2. Turn the ring from Stoicism to Daoism. Wait a second on each card, and the object starts to turn slowly.
+3. Open the pages for these seven and check their pictures.
+
 ## Step 2: philosophy pages
 
 **What changed**

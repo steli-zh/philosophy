@@ -20,8 +20,8 @@ await page.evaluate(async () => {
   const canvas = document.createElement('canvas');
   const studio = createStudio(canvas, { shadow: 2048 });
   studio.size(720, 720, 1);
-  window.still = (id, index) => {
-    studio.show(buildObject(id, index, true));
+  window.still = async (id, index) => {
+    studio.show(await buildObject(id, index, true));
     studio.draw();
     return canvas.toDataURL('image/webp', 0.88);
   };
