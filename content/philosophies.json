@@ -249,6 +249,36 @@
     ]
   },
   {
+    "id": "mohism",
+    "name": "Mohism",
+    "region": "China",
+    "era": "From the 5th century BCE",
+    "explore": { "region": ["east-asia"], "began": "ancient", "theme": ["care", "community"], "divine": ["reality", "many"] },
+    "summary": "Mohists asked people to care about everyone, not only their own family or country. They judged ideas by whether they help people live.",
+    "happiness": "Enough food, warm clothes, rest and peace, for everybody.",
+    "happinessMore": "Mohists talked less about feeling happy and more about what people need. Costly funerals and grand concerts could wait until all were fed.",
+    "meaning": "Bringing benefit to the world and removing harm from it.",
+    "meaningMore": "Mozi thought most harm starts when we care for our own side and not for the other. If I value your home as I value mine, I won't attack it.",
+    "hardship": "Don't call it fate. Ask what can be done, and help each other.",
+    "hardshipMore": "Mohists argued against believing in fate, because it makes people give up. Effort and cooperation can change how things turn out.",
+    "divine": "They saw Heaven as a fair judge that cares for everyone alike. They also spoke of ghosts and spirits who reward good and punish wrong.",
+    "practice": "Think of a group you see as \"them\". Name one thing they need that you need too.",
+    "myth": "Caring for everyone means neglecting your own family.",
+    "fact": "Mohists expected you to look after your parents and children. They added that other people's families matter just as much.",
+    "origin": "Mozi may have been a craftsman. His followers lived in disciplined groups and helped to defend towns under attack. The school faded after China was united in 221 BCE.",
+    "thinkers": [
+      { "name": "Mozi", "dates": "5th century BCE", "note": "founded the school and argued against wars of conquest" },
+      { "name": "Yi Zhi", "dates": "4th century BCE", "note": "said that care has no degrees, but starts with those close by" },
+      { "name": "The later Mohists", "dates": "about the 4th and 3rd centuries BCE", "note": "studied logic, light and geometry" }
+    ],
+    "psychology": { "kind": "similar", "text": "Psychologists measure how wide a person's \"moral circle\" is. In several studies, people with a wider circle were more willing to help others at a cost to themselves." },
+    "related": ["confucianism", "utilitarianism", "ethics-of-care"],
+    "sources": [
+      { "title": "Mohism, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/mohism/" },
+      { "title": "Moral Expansiveness, Crimston and others, 2016", "url": "https://pubmed.ncbi.nlm.nih.gov/26751743/" }
+    ]
+  },
+  {
     "id": "buddhist-philosophy",
     "name": "Buddhist philosophy",
     "region": "India",
@@ -398,6 +428,38 @@
     "sources": [
       { "title": "Jaina Philosophy, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/jaina-philosophy/" },
       { "title": "Predictors and Consequences of Intellectual Humility, Porter and others, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9244574" }
+    ]
+  },
+  {
+    "id": "charvaka",
+    "name": "Charvaka",
+    "region": "India",
+    "era": "From about the 6th century BCE",
+    "explore": { "region": ["south-asia"], "began": "ancient", "theme": ["freedom", "knowledge"], "divine": ["nocreator"] },
+    "summary": "Charvakas trusted what the senses show. They saw no sign of another life after this one, so they said this one is here to be enjoyed.",
+    "happiness": "Enjoying this life, here and now, while you have it.",
+    "happinessMore": "Every pleasure comes with some trouble. That is no reason to refuse it, just as you wouldn't give up fish because it has bones.",
+    "meaning": "Not set by gods or fate. This life is enough by itself.",
+    "meaningMore": "They thought fire is hot and water is cool by their own nature. No hidden plan is needed to explain the world, or to enjoy it.",
+    "hardship": "Don't see pain as a punishment. Look for what is still good.",
+    "hardshipMore": "They rejected the idea that suffering is payment for a past life. Pain is part of living, and so are food, warmth and company.",
+    "divine": "They accepted no gods, no soul that outlives the body and no life after death. They said that nobody has ever perceived such things.",
+    "practice": "Eat one thing today with your full attention. Notice its smell, its warmth and its taste, as if that were the whole point.",
+    "myth": "Charvakas cared only about pleasure.",
+    "fact": "Their own books are lost, and most reports come from their opponents. Historians doubt that the picture of careless pleasure-seekers is fair.",
+    "origin": "Sceptics who questioned the sacred texts appear early in India. Tradition names Brihaspati as the founder. The school seems to have faded after the 12th century.",
+    "thinkers": [
+      { "name": "Brihaspati", "dates": "legendary", "note": "is named as the founder, and his book is lost" },
+      { "name": "Ajita Kesakambali", "dates": "about the 6th century BCE", "note": "taught that a person is made of the elements and ends at death" },
+      { "name": "Jayarashi", "dates": "about 800 to 840", "note": "doubted almost every claim to knowledge, and is often linked to the school" }
+    ],
+    "psychology": { "kind": "similar", "text": "Psychologists study \"savouring\", which means noticing a good moment and staying with it. People who do this more tend to be happier." },
+    "related": ["epicureanism", "empiricism", "buddhist-philosophy"],
+    "sources": [
+      { "title": "Lokayata/Carvaka, Indian Materialism, Internet Encyclopedia of Philosophy", "url": "https://iep.utm.edu/indmat/" },
+      { "title": "Jayarāśi, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/jayaraasi/" },
+      { "title": "The Sarva-Darsana-Samgraha, chapter 1, a 14th-century summary by an opponent", "url": "https://gutenberg.org/files/34125/34125-h/34125-h.htm" },
+      { "title": "Current Progress and Future Directions for Theory and Research on Savoring, Bryant, 2021", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8712667" }
     ]
   },
   {
@@ -592,6 +654,37 @@
     ]
   },
   {
+    "id": "kantian-ethics",
+    "name": "Kantian ethics",
+    "region": "Germany",
+    "era": "From 1785",
+    "explore": { "region": ["europe"], "began": "early", "theme": ["character", "knowledge", "freedom"], "divine": ["open", "one"] },
+    "summary": "Kant asked one question of every action: could everyone live by this rule? Do what is right because it is right, not for what you get.",
+    "happiness": "A natural wish, but being a good person comes first.",
+    "happinessMore": "Everyone wants to be happy, and nobody can say exactly what would do it. So Kant asked how we can become worthy of happiness.",
+    "meaning": "Doing right freely, and respecting every person you meet.",
+    "meaningMore": "Things have a price, but people have dignity. Never use someone only as a tool for your own plans, and never treat yourself that way.",
+    "hardship": "You can't control how it ends. You can still act with respect.",
+    "hardshipMore": "A good intention keeps its worth even when everything goes wrong. And your own worth doesn't shrink when you fail or suffer.",
+    "divine": "Kant thought nobody can prove that God exists or doesn't. He believed that a moral life still gives us reason to hope that God is there.",
+    "practice": "Before a choice today, ask: what if everyone did this? If the answer worries you, choose again.",
+    "myth": "Kant thought feelings are bad and only cold duty counts.",
+    "fact": "He said feelings can't tell us what is right. But he also wanted us to grow in sympathy and to make other people's happiness our goal.",
+    "origin": "Immanuel Kant lived all his life in and around Königsberg, now Kaliningrad. His short book of 1785 looked for a moral law that reason gives to everyone alike.",
+    "thinkers": [
+      { "name": "Immanuel Kant", "dates": "1724 to 1804", "note": "looked for the basis of morality in reason and freedom" },
+      { "name": "Onora O'Neill", "dates": "born 1941", "note": "applies Kant to trust, justice and world poverty" },
+      { "name": "Christine Korsgaard", "dates": "born 1952", "note": "argues from Kant that we have duties to animals too" }
+    ],
+    "psychology": { "kind": "influence", "text": "Lawrence Kohlberg used Kant's ideas in his well-known stages of moral growth. Others, such as Carol Gilligan, answered that care matters as much as rules." },
+    "related": ["utilitarianism", "ethics-of-care", "stoicism"],
+    "sources": [
+      { "title": "Kant's Moral Philosophy, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/kant-moral/" },
+      { "title": "Kant's Theory of Human Dignity, Philosophy Now", "url": "https://philosophynow.org/issues/150/Kants_Theory_of_Human_Dignity" },
+      { "title": "Moral Development, Internet Encyclopedia of Philosophy", "url": "https://iep.utm.edu/moraldev/" }
+    ]
+  },
+  {
     "id": "utilitarianism",
     "name": "Utilitarianism",
     "region": "Britain",
@@ -615,10 +708,74 @@
       { "name": "Henry Sidgwick", "dates": "1838 to 1900", "note": "gave the theory its most careful form" }
     ],
     "psychology": { "kind": "influence", "text": "Psychologist Daniel Kahneman returned to Bentham when he studied how good moments feel. He found that our memories of an experience can mislead our next choice." },
-    "related": ["epicureanism", "empiricism", "pragmatism"],
+    "related": ["epicureanism", "empiricism", "kantian-ethics"],
     "sources": [
       { "title": "The History of Utilitarianism, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/utilitarianism-history/" },
       { "title": "Back to Bentham?, Kahneman, Wakker and Sarin, 1997", "url": "https://repub.eur.nl/pub/23011" }
+    ]
+  },
+  {
+    "id": "pessimism",
+    "name": "Pessimism",
+    "region": "Europe",
+    "era": "From the early 19th century",
+    "explore": { "region": ["europe"], "began": "modern", "theme": ["care", "calm"], "divine": ["nocreator"] },
+    "summary": "Pessimists say life brings more suffering than joy. If everyone you meet is carrying something, kindness matters more than winning.",
+    "happiness": "Mostly relief: the quiet moment when nothing hurts.",
+    "happinessMore": "We want something, get it, and soon want the next thing. Schopenhauer thought that wanting less brings more peace than getting more.",
+    "meaning": "Easing the pain of others, because it is like your own.",
+    "meaningMore": "Schopenhauer built his ethics on compassion: hurt nobody, and help everyone as much as you can. He included animals.",
+    "hardship": "You aren't failing at life. Hard times are part of it for everyone.",
+    "hardshipMore": "Music, art and kindness can give real rest from pain. And if the dark doesn't lift, let someone help you, such as a friend or a doctor.",
+    "divine": "Schopenhauer saw no creator behind the world, only blind striving. Yet he often read the Upanishads before bed, and felt close to Buddhism.",
+    "practice": "Look at a stranger today and think: \"You have hard days too.\" Then let it make you a little gentler.",
+    "myth": "Pessimists want you to give up.",
+    "fact": "It is a view about the world, not a low mood. Many pessimists used it as a reason to be patient, honest and kind.",
+    "origin": "Schopenhauer's main book came out in 1818 and was hardly noticed. From the 1860s, German thinkers argued about pessimism for decades.",
+    "thinkers": [
+      { "name": "Giacomo Leopardi", "dates": "1798 to 1837", "note": "wrote poems and dialogues about nature's indifference" },
+      { "name": "Arthur Schopenhauer", "dates": "1788 to 1860", "note": "made pessimism into a full philosophy" },
+      { "name": "Olga Plümacher", "dates": "1839 to 1895", "note": "wrote a history of pessimism in 1883" }
+    ],
+    "psychology": { "kind": "similar", "text": "Research supports part of this: we often get used to good things. But it also finds that people differ, and that wellbeing can improve for good." },
+    "related": ["buddhist-philosophy", "absurdism", "epicureanism"],
+    "sources": [
+      { "title": "Arthur Schopenhauer, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/schopenhauer/" },
+      { "title": "Arthur Schopenhauer, Internet Encyclopedia of Philosophy", "url": "https://iep.utm.edu/schopenh/" },
+      { "title": "Studies in Pessimism, Schopenhauer, Project Gutenberg", "url": "https://gutenberg.org/files/10732/10732-h/10732-h.htm" },
+      { "title": "Beyond the Hedonic Treadmill, Diener, Lucas and Scollon, 2006", "url": "https://pubmed.ncbi.nlm.nih.gov/16719675/" }
+    ]
+  },
+  {
+    "id": "nihilism",
+    "name": "Nihilism",
+    "region": "Europe and Japan",
+    "era": "From the 19th century",
+    "explore": { "region": ["europe", "east-asia"], "began": "modern", "theme": ["freedom"], "divine": ["nocreator", "open"] },
+    "summary": "Nihilists say life has no built-in meaning. That is a claim about the universe. It doesn't say that you are worth nothing.",
+    "happiness": "Something you can enjoy without a grand reason.",
+    "happinessMore": "A song doesn't need a purpose to be lovely. If no great plan exists, you also can't fail at it, and some people find that a relief.",
+    "meaning": "Not built in. But what you care about is still real to you.",
+    "meaningMore": "The philosopher James Tartaglia calls the lack of a cosmic purpose neither good nor bad. Friends, work and play carry on as before.",
+    "hardship": "Your pain isn't a punishment or a test. You are allowed to seek help.",
+    "hardshipMore": "If everything feels empty for weeks, that is not a truth you have to accept. It is a reason to talk to someone you trust, or to a doctor.",
+    "divine": "Most nihilists see no God who gives life a purpose. Nietzsche thought that Europe was losing this belief and hadn't yet seen what it would mean.",
+    "practice": "Do one small thing today only because you like it. It doesn't have to lead anywhere.",
+    "myth": "Nihilists believe that nothing matters, so anything goes.",
+    "fact": "Doubting a cosmic purpose is one idea, and doubting right and wrong is another. Nietzsche himself wanted to get beyond nihilism, not to stay there.",
+    "origin": "The word became famous through Ivan Turgenev's novel Fathers and Sons in 1862. Nietzsche then used it for the loss of old certainties.",
+    "thinkers": [
+      { "name": "Ivan Turgenev", "dates": "1818 to 1883", "note": "made the word famous in a novel" },
+      { "name": "Friedrich Nietzsche", "dates": "1844 to 1900", "note": "saw nihilism as a danger to be overcome" },
+      { "name": "Keiji Nishitani", "dates": "1900 to 1990", "note": "thought we get past nihilism by facing it, with help from Zen" }
+    ],
+    "psychology": { "kind": "similar", "text": "When psychologists ask people about their own lives, most say that they feel meaningful. Friends, good moods and simple routines all seem to help." },
+    "related": ["existentialism", "absurdism", "zen"],
+    "sources": [
+      { "title": "Nihilism, Internet Encyclopedia of Philosophy", "url": "https://iep.utm.edu/nihilism/" },
+      { "title": "The Kyoto School, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/kyoto-school/" },
+      { "title": "Neutral Nihilism, Tartaglia, Journal of Philosophy of Life, 2025", "url": "https://keele-repository.worktribe.com/output/978446" },
+      { "title": "Life Is Pretty Meaningful, Heintzelman and King, 2014", "url": "https://pubmed.ncbi.nlm.nih.gov/24490907/" }
     ]
   },
   {
@@ -646,9 +803,71 @@
       { "name": "Simone de Beauvoir", "dates": "1908 to 1986", "note": "wrote The Second Sex" }
     ],
     "psychology": { "kind": "influence", "text": "Viktor Frankl, Rollo May and Irvin Yalom built therapies on these ideas. They help people face freedom, loss and the search for meaning." },
-    "related": ["stoicism", "jewish-philosophy", "pragmatism"],
+    "related": ["stoicism", "jewish-philosophy", "absurdism"],
     "sources": [
       { "title": "Existentialism, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/existentialism/" }
+    ]
+  },
+  {
+    "id": "absurdism",
+    "name": "Absurdism",
+    "region": "France and Algeria",
+    "era": "From 1942",
+    "explore": { "region": ["europe", "mena"], "began": "modern", "theme": ["freedom", "nature"], "divine": ["open"] },
+    "summary": "We long for meaning, and the world stays silent. Camus called this clash the absurd, and said we can live fully and warmly anyway.",
+    "happiness": "Sun, sea and friends, loved for their own sake.",
+    "happinessMore": "Camus grew up poor beside the sea in Algeria. He wrote of happiness as something you feel on your skin, today, not as a reward for later.",
+    "meaning": "We get no final answer, and can live well without it.",
+    "meaningMore": "Sisyphus must push his rock uphill for ever. Camus pictures him happy, because the effort is his own and it is enough to fill his heart.",
+    "hardship": "Say yes to life and no to injustice, side by side with others.",
+    "hardshipMore": "In The Plague, ordinary people fight an epidemic together, simply because it is decent. Nobody has to push the rock alone, so ask for a hand.",
+    "divine": "Camus lived without God and didn't lean on hope for another life. But he didn't campaign against religion, and spoke with believers as equals.",
+    "practice": "Choose a chore you will have to do again tomorrow. Do it slowly today, as if it were yours by choice.",
+    "myth": "If life is absurd, there is no point in living it.",
+    "fact": "Camus argued the opposite. His whole book on the absurd is a case for living, with open eyes, freedom and passion.",
+    "origin": "Albert Camus published The Myth of Sisyphus in Paris in 1942, during the war. He is often called an existentialist, but he said that he wasn't one.",
+    "thinkers": [
+      { "name": "Søren Kierkegaard", "dates": "1813 to 1855", "note": "wrote about the absurd earlier, and answered it with faith" },
+      { "name": "Albert Camus", "dates": "1913 to 1960", "note": "gave the idea its best-known form" },
+      { "name": "Thomas Nagel", "dates": "born 1937", "note": "suggests meeting the absurd with a smile, not with defiance" }
+    ],
+    "psychology": { "kind": "similar", "text": "Acceptance and commitment therapy asks people to make room for hard thoughts and still act on what they value. Camus wasn't its source, but the spirit is close." },
+    "related": ["existentialism", "nihilism", "stoicism"],
+    "sources": [
+      { "title": "Albert Camus, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/camus/" },
+      { "title": "The Absurd, Thomas Nagel, 1971", "url": "https://philosophy.as.uky.edu/sites/default/files/The%20Absurd%20-%20Thomas%20Nagel.pdf" },
+      { "title": "Internet-Based Acceptance and Commitment Therapy, Han and Kim, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9472046" }
+    ]
+  },
+  {
+    "id": "phenomenology",
+    "name": "Phenomenology",
+    "region": "Germany and France",
+    "era": "From about 1900",
+    "explore": { "region": ["europe"], "began": "modern", "theme": ["knowledge"], "divine": ["open"] },
+    "summary": "Phenomenologists pay close attention to how life is actually lived and felt. Before you explain an experience, describe it.",
+    "happiness": "Not a thing to define first, but a way the world shows itself.",
+    "happinessMore": "On a happy day the street itself looks brighter. A phenomenologist would start by describing that, not by measuring it.",
+    "meaning": "Already there in how things matter to you every day.",
+    "meaningMore": "A chair invites you to sit, and a friend's face asks for an answer. We live among meanings long before we make theories about them.",
+    "hardship": "Notice what it is really like, without rushing to explain it.",
+    "hardshipMore": "Grief can slow time and empty a room. Putting that into words, for yourself or for someone who listens, can make it less lonely.",
+    "divine": "The method takes no side. Edmund Husserl was a Christian, Edith Stein became a nun, and Jean-Paul Sartre was an atheist.",
+    "practice": "Hold a cup for one minute. Describe only what you see and feel, with no opinions and no explanations.",
+    "myth": "It is just talking about your feelings.",
+    "fact": "It is careful work. It looks for patterns in experience that others can recognise too, such as how we feel time, space and our own body.",
+    "origin": "Edmund Husserl started it in Germany around 1900 with the call to go back to the things themselves. French thinkers later gave the body a central place.",
+    "thinkers": [
+      { "name": "Edmund Husserl", "dates": "1859 to 1938", "note": "founded the movement" },
+      { "name": "Edith Stein", "dates": "1891 to 1942", "note": "wrote about empathy, and was murdered at Auschwitz" },
+      { "name": "Maurice Merleau-Ponty", "dates": "1908 to 1961", "note": "showed how we know the world through the body" }
+    ],
+    "psychology": { "kind": "influence", "text": "In 1913, Karl Jaspers used Husserl's early ideas in psychiatry. He asked doctors to describe what patients live through, as closely as they can." },
+    "related": ["existentialism", "empiricism", "zen"],
+    "sources": [
+      { "title": "Phenomenology, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/phenomenology/" },
+      { "title": "Edith Stein, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/stein/" },
+      { "title": "Descriptive Psychopathology, Phenomenology, and the Legacy of Karl Jaspers, Häfner, 2015", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421897" }
     ]
   },
   {
@@ -681,6 +900,37 @@
       { "title": "Pragmatism, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/pragmatism/" },
       { "title": "William James, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/james/" },
       { "title": "Dewey's Moral Philosophy, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/dewey-moral/" }
+    ]
+  },
+  {
+    "id": "ethics-of-care",
+    "name": "Ethics of care",
+    "region": "United States",
+    "era": "From the 1980s",
+    "explore": { "region": ["americas"], "began": "modern", "theme": ["care", "community"], "divine": ["open"] },
+    "summary": "We all begin life in someone's arms, and we all need help again. This philosophy starts there: a good life is built on looking after each other.",
+    "happiness": "Being cared for, and having people to care for.",
+    "happinessMore": "Nobody does well entirely alone. Much of what makes a day good comes through someone's attention, often without being noticed.",
+    "meaning": "Keeping the bonds between people alive and healthy.",
+    "meaningMore": "Cooking, listening and sitting beside a bed can look small. Care ethics says that this work holds the world together.",
+    "hardship": "Let someone look after you. Needing help is part of being human.",
+    "hardshipMore": "Everyone depends on others as a child, in illness and in old age. Accepting care is not a weakness, and it is not a debt.",
+    "divine": "It is a secular philosophy and makes no claims about God. People of many faiths, and of none, find something of their own in it.",
+    "practice": "Ask someone: \"What would help you most right now?\" Then do what they say, not what you had guessed.",
+    "myth": "Care is a natural job for women.",
+    "fact": "Care ethicists question exactly that. They ask why care work falls mostly on women and is paid so little, and say that it belongs to everyone.",
+    "origin": "In 1982, psychologist Carol Gilligan described a moral voice that others had overlooked. It asks who needs care, not only which rule applies.",
+    "thinkers": [
+      { "name": "Carol Gilligan", "dates": "born 1936", "note": "wrote In a Different Voice" },
+      { "name": "Nel Noddings", "dates": "1929 to 2022", "note": "brought care into schools and teaching" },
+      { "name": "Joan Tronto", "dates": "born 1952", "note": "showed that care is a political question too" }
+    ],
+    "psychology": { "kind": "influence", "text": "This one began in psychology. Gilligan thought that studies of moral growth favoured rules over relationships. Later studies found smaller differences between women and men than she first suggested." },
+    "related": ["ubuntu", "confucianism", "kantian-ethics"],
+    "sources": [
+      { "title": "Care Ethics, Internet Encyclopedia of Philosophy", "url": "https://iep.utm.edu/care-eth/" },
+      { "title": "Moral Development, Internet Encyclopedia of Philosophy", "url": "https://iep.utm.edu/moraldev/" },
+      { "title": "Gender Differences in Moral Orientation, Jaffee and Hyde, 2000", "url": "https://socialsciencelibrary.org/?p=23318" }
     ]
   },
   {
