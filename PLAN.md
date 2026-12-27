@@ -21,7 +21,7 @@
 5. **Explore** (done, approved): grid with search and filters for region, when it began, theme and view of the divine.
 6. **Finish** (done, approved): About with sources and privacy, 404 page, link preview image, sitemap and full test. GitHub Pages already publishes `main`, so this step is online.
 7. **Check of the daily answers** (done, approved): all 720 read again, 15 corrected. The reasons are in `CHANGELOG.md`.
-8. **Check of the page facts** (waiting for approval): dates, names and claims on the 24 pages, the Explore labels and the less certain daily answers. The corrections are in `CHANGELOG.md`.
+8. **Check of the page facts** (done, approved): dates, names and claims on the 24 pages, the Explore labels and the less certain daily answers. The corrections are in `CHANGELOG.md`.
 
 ## Open
 - Site name.
