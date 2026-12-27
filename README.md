@@ -5,6 +5,9 @@ A website for exploring the world's philosophies. Plain HTML, CSS and JavaScript
 ## See it on your computer
 With [Node.js](https://nodejs.org) installed, run `npm run serve` and open http://localhost:8080/philosophy/
 
+## Publishing
+GitHub Pages publishes the `docs/` folder of the `main` branch at https://steli-zh.github.io/philosophy/, so merging into `main` updates the live site. If the address changes, change `site` at the top of `tools/build.mjs`, then run `npm run build`.
+
 ## Change the text
 1. Edit `content/philosophies.json` (cards and pages) or `content/questions.json` (question of the day).
 2. Run `npm run build`.

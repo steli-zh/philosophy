@@ -18,7 +18,7 @@
    - Batch 3 (done, approved): Scholasticism, Rationalism, Empiricism, Utilitarianism, Existentialism, Pragmatism, Ubuntu.
 4. **Question of the day** (done, approved): 30 questions, all answered by all 24 philosophies. Visitors choose which three answer. The choice stays in their own browser.
 5. **Explore** (done, approved): grid with search and filters for region, when it began, theme and view of the divine.
-6. **Finish**: About with sources and privacy, 404 page, link preview image, sitemap, full test, publishing on GitHub Pages.
+6. **Finish** (waiting for approval): About with sources and privacy, 404 page, link preview image, sitemap and full test. GitHub Pages already publishes `main`, so merging this step puts it online.
 
 ## Open
 - A knowledgeable reader for the pages on living traditions. Facts were checked against encyclopedias, but nobody from those traditions has read them yet.
