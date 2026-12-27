@@ -9,13 +9,18 @@
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/spectral-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
-<script>document.documentElement.classList.add('js')</script>
+<script>document.documentElement.classList.add('js'); try { if (localStorage.getItem('objects') === 'cleaner') document.documentElement.classList.add('cleaner') } catch {}</script>
 </head>
 <body>
 <main>
   <header class="intro">
     <h1>24 ways to think about life</h1>
     <p>Turn the ring, then tap a card to flip it.</p>
+    <fieldset class="switch">
+      <legend class="visually-hidden">Style of the objects</legend>
+      <label><input type="radio" name="objects" value="cleaner"><span>Cleaner version</span></label>
+      <label><input type="radio" name="objects" value="fuller" checked><span>Fuller version</span></label>
+    </fieldset>
   </header>
 
   <section class="ring" aria-label="Philosophies">
@@ -24,7 +29,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/stoicism.webp" alt="" width="720" height="720" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/stoicism.webp" alt="" width="720" height="720" draggable="false"><img class="cleaner" src="img/plain/1.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Stoicism</h2>
               <p>Greece and Rome</p>
@@ -49,7 +54,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/epicureanism.webp" alt="" width="720" height="720" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/epicureanism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/2.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Epicureanism</h2>
               <p>Greece and Rome</p>
@@ -74,7 +79,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/cynicism.webp" alt="" width="720" height="720" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/cynicism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Cynicism</h2>
               <p>Greece</p>
@@ -99,7 +104,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/platonism.webp" alt="" width="720" height="720" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/platonism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/4.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Platonism</h2>
               <p>Greece</p>
@@ -124,7 +129,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/aristotelianism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/aristotelianism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/5.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Aristotelianism</h2>
               <p>Greece</p>
@@ -149,7 +154,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/pyrrhonism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/pyrrhonism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/6.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Pyrrhonism</h2>
               <p>Greece</p>
@@ -174,7 +179,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/confucianism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/confucianism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/7.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Confucianism</h2>
               <p>China</p>
@@ -199,7 +204,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/daoism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/daoism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/1.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Daoism</h2>
               <p>China</p>
@@ -224,7 +229,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/buddhist-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/buddhist-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/2.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Buddhist philosophy</h2>
               <p>India</p>
@@ -249,7 +254,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Zen</h2>
               <p>China and Japan</p>
@@ -274,7 +279,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/advaita-vedanta.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/advaita-vedanta.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/4.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Advaita Vedanta</h2>
               <p>India</p>
@@ -299,7 +304,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/yoga.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/yoga.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/5.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Yoga</h2>
               <p>India</p>
@@ -324,7 +329,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/jain-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/jain-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/6.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Jain philosophy</h2>
               <p>India</p>
@@ -349,7 +354,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/islamic-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/islamic-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/7.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Islamic philosophy</h2>
               <p>Middle East, North Africa, Spain</p>
@@ -374,7 +379,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/sufism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/sufism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/1.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Sufism</h2>
               <p>Middle East, Asia, Africa</p>
@@ -399,7 +404,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/jewish-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/jewish-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/2.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Jewish philosophy</h2>
               <p>Middle East and Europe</p>
@@ -424,7 +429,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/scholasticism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/scholasticism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Scholasticism</h2>
               <p>Europe</p>
@@ -449,7 +454,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/rationalism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/rationalism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/4.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Rationalism</h2>
               <p>Europe</p>
@@ -474,7 +479,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/empiricism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/empiricism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/5.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Empiricism</h2>
               <p>Britain</p>
@@ -499,7 +504,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/utilitarianism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/utilitarianism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/6.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Utilitarianism</h2>
               <p>Britain</p>
@@ -524,7 +529,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/existentialism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/existentialism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/7.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Existentialism</h2>
               <p>Europe</p>
@@ -549,7 +554,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/pragmatism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/pragmatism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/1.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Pragmatism</h2>
               <p>United States</p>
@@ -574,7 +579,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/ubuntu.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/ubuntu.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/2.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Ubuntu</h2>
               <p>Southern Africa</p>
@@ -599,7 +604,7 @@
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
-            <div class="art"><img src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
+            <div class="art"><img class="fuller" src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
             <div class="label">
               <h2>Nahua philosophy</h2>
               <p>Mexico</p>
@@ -634,17 +639,17 @@
       <h2>What is happiness?</h2>
       <div class="answers">
         <div>
-          <img src="img/objects/stoicism.webp" alt="" width="720" height="720" loading="lazy">
+          <div class="mini"><img class="fuller" src="img/objects/stoicism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/1.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
           <h3><a href="stoicism.html">Stoicism</a></h3>
           <p>Good character. If you act well, luck can’t give you happiness or take it away.</p>
         </div>
         <div>
-          <img src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy">
+          <div class="mini"><img class="fuller" src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
           <h3><a href="zen.html">Zen</a></h3>
           <p>Look for it and it moves away. Drink your tea, and there it may be.</p>
         </div>
         <div>
-          <img src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy">
+          <div class="mini"><img class="fuller" src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
           <h3><a href="nahua-philosophy.html">Nahua philosophy</a></h3>
           <p>A poor goal for life on a slippery earth. Aim for a life that is worthwhile.</p>
         </div>
@@ -654,17 +659,17 @@
       <h2>What makes a life meaningful?</h2>
       <div class="answers">
         <div>
-          <img src="img/objects/stoicism.webp" alt="" width="720" height="720" loading="lazy">
+          <div class="mini"><img class="fuller" src="img/objects/stoicism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/1.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
           <h3><a href="stoicism.html">Stoicism</a></h3>
           <p>Playing your part well, as one citizen of a shared world.</p>
         </div>
         <div>
-          <img src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy">
+          <div class="mini"><img class="fuller" src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
           <h3><a href="zen.html">Zen</a></h3>
           <p>Nothing extra is needed. This moment, fully lived, isn’t missing a meaning.</p>
         </div>
         <div>
-          <img src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy">
+          <div class="mini"><img class="fuller" src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
           <h3><a href="nahua-philosophy.html">Nahua philosophy</a></h3>
           <p>Being rooted, like a tree, in your body, your heart and your community.</p>
         </div>
@@ -674,17 +679,17 @@
       <h2>What should I do with anger?</h2>
       <div class="answers">
         <div>
-          <img src="img/objects/stoicism.webp" alt="" width="720" height="720" loading="lazy">
+          <div class="mini"><img class="fuller" src="img/objects/stoicism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/1.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
           <h3><a href="stoicism.html">Stoicism</a></h3>
           <p>Wait. Anger rests on a judgement, and a judgement can be checked.</p>
         </div>
         <div>
-          <img src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy">
+          <div class="mini"><img class="fuller" src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
           <h3><a href="zen.html">Zen</a></h3>
           <p>Feel it rise and pass. You don’t have to follow it or fight it.</p>
         </div>
         <div>
-          <img src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy">
+          <div class="mini"><img class="fuller" src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
           <h3><a href="nahua-philosophy.html">Nahua philosophy</a></h3>
           <p>Treat it as a loss of balance, and steer back to the middle.</p>
         </div>
@@ -694,17 +699,17 @@
       <h2>How do I live with loss?</h2>
       <div class="answers">
         <div>
-          <img src="img/objects/stoicism.webp" alt="" width="720" height="720" loading="lazy">
+          <div class="mini"><img class="fuller" src="img/objects/stoicism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/1.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
           <h3><a href="stoicism.html">Stoicism</a></h3>
           <p>Grieve, and be grateful. What you loved was on loan from the start.</p>
         </div>
         <div>
-          <img src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy">
+          <div class="mini"><img class="fuller" src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
           <h3><a href="zen.html">Zen</a></h3>
           <p>Everything changes, and this is part of why it is precious.</p>
         </div>
         <div>
-          <img src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy">
+          <div class="mini"><img class="fuller" src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
           <h3><a href="nahua-philosophy.html">Nahua philosophy</a></h3>
           <p>Even jade breaks. We are here briefly, so make something beautiful and share it.</p>
         </div>
@@ -714,17 +719,17 @@
       <h2>How much is enough?</h2>
       <div class="answers">
         <div>
-          <img src="img/objects/stoicism.webp" alt="" width="720" height="720" loading="lazy">
+          <div class="mini"><img class="fuller" src="img/objects/stoicism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/1.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
           <h3><a href="stoicism.html">Stoicism</a></h3>
           <p>Money and comfort are fine to have, but you can be whole without them.</p>
         </div>
         <div>
-          <img src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy">
+          <div class="mini"><img class="fuller" src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
           <h3><a href="zen.html">Zen</a></h3>
           <p>When you let go of wanting more, what is here is already plenty.</p>
         </div>
         <div>
-          <img src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy">
+          <div class="mini"><img class="fuller" src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
           <h3><a href="nahua-philosophy.html">Nahua philosophy</a></h3>
           <p>The middle amount. Too much and too little both make you slip.</p>
         </div>
@@ -734,17 +739,17 @@
       <h2>What do I owe other people?</h2>
       <div class="answers">
         <div>
-          <img src="img/objects/stoicism.webp" alt="" width="720" height="720" loading="lazy">
+          <div class="mini"><img class="fuller" src="img/objects/stoicism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/1.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
           <h3><a href="stoicism.html">Stoicism</a></h3>
           <p>Fairness and goodwill. We are made to work together, like two hands.</p>
         </div>
         <div>
-          <img src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy">
+          <div class="mini"><img class="fuller" src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
           <h3><a href="zen.html">Zen</a></h3>
           <p>Care, because the line between you and them is thinner than it looks.</p>
         </div>
         <div>
-          <img src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy">
+          <div class="mini"><img class="fuller" src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
           <h3><a href="nahua-philosophy.html">Nahua philosophy</a></h3>
           <p>A great deal. Nobody becomes a full person alone.</p>
         </div>
@@ -754,17 +759,17 @@
       <h2>What if I fail?</h2>
       <div class="answers">
         <div>
-          <img src="img/objects/stoicism.webp" alt="" width="720" height="720" loading="lazy">
+          <div class="mini"><img class="fuller" src="img/objects/stoicism.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/1.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
           <h3><a href="stoicism.html">Stoicism</a></h3>
           <p>The effort was yours and the result never fully was. Begin again.</p>
         </div>
         <div>
-          <img src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy">
+          <div class="mini"><img class="fuller" src="img/objects/zen.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
           <h3><a href="zen.html">Zen</a></h3>
           <p>Come back to this breath. Starting over is the practice.</p>
         </div>
         <div>
-          <img src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy">
+          <div class="mini"><img class="fuller" src="img/objects/nahua-philosophy.webp" alt="" width="720" height="720" loading="lazy" draggable="false"><img class="cleaner" src="img/plain/3.webp" alt="" width="720" height="720" loading="lazy" draggable="false"></div>
           <h3><a href="nahua-philosophy.html">Nahua philosophy</a></h3>
           <p>Of course you will. The earth is slippery, so let others help you up.</p>
         </div>

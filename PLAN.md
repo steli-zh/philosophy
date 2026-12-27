@@ -7,11 +7,15 @@
 - No quotes at launch. A question of the day replaces the daily quote as the reason to come back.
 - Pages are short: about 2 minutes to read.
 - Published from Bulgaria. About says nothing about who is behind the site.
+- Visitors can switch between plain shapes ("Cleaner version") and finished objects ("Fuller version"). Fuller is the default.
 
 ## Steps
 1. **Home page sample** (done, approved): ring, flip, question of the day, 3 finished objects, 21 stand-ins.
-2. **Philosophy pages** (waiting for approval): a generated page for each of the 24, with a "Read more" link on the cards. Each has a short overview, answers to the big questions, view of the divine, link to psychology, one thing to try today, a common misconception, related philosophies and sources.
+2. **Philosophy pages** (done, approved): a generated page for each of the 24, with a "Read more" link on the cards. Each has a short overview, answers to the big questions, view of the divine, link to psychology, one thing to try today, a common misconception, related philosophies and sources.
 3. **Objects**: the other 21, in batches of 7.
+   - Batch 1 (waiting for approval): Epicureanism, Cynicism, Platonism, Aristotelianism, Pyrrhonism, Confucianism, Daoism.
+   - Batch 2: Buddhist philosophy, Advaita Vedanta, Yoga, Jain philosophy, Islamic philosophy, Sufism, Jewish philosophy. No sacred symbols.
+   - Batch 3: Scholasticism, Rationalism, Empiricism, Utilitarianism, Existentialism, Pragmatism, Ubuntu.
 4. **Question of the day**: at least 30 questions, and visitors choose which philosophies answer. The choice stays in their own browser.
 5. **Explore**: grid with search and filters for region, era, theme and view of the divine.
 6. **Finish**: About with sources and privacy, 404 page, link preview image, sitemap, full test, publishing on GitHub Pages.
@@ -19,4 +23,4 @@
 ## Open
 - A knowledgeable reader for the pages on living traditions. Facts were checked against encyclopedias, but nobody from those traditions has read them yet.
 - Site name.
-- Testing on a real iPhone. Only Chromium with iPhone sizes was available for automatic tests.
+- Testing on a real iPhone. Automatic tests use Chromium at iPhone sizes, and WebKit on Linux, the engine family behind Safari.

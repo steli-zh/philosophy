@@ -14,7 +14,7 @@ With [Node.js](https://nodejs.org) installed, run `npm run serve` and open http:
 2. Run `npm run stills -- its-id` to make its image. This needs Playwright.
 3. Run `npm run build`.
 
-A new philosophy gets a stand-in shape until you write its object in `docs/js/objects.js`.
+A new philosophy gets a stand-in shape until you write its object in `docs/js/objects/`. The top of `docs/js/objects.js` explains how.
 
 ## Folders
 - `content/`: all the text
