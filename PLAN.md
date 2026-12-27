@@ -14,8 +14,8 @@
 2. **Philosophy pages** (done, approved): a generated page for each of the 24, with a "Read more" link on the cards. Each has a short overview, answers to the big questions, view of the divine, link to psychology, one thing to try today, a common misconception, related philosophies and sources.
 3. **Objects**: the other 21, in batches of 7.
    - Batch 1 (done, approved): Epicureanism, Cynicism, Platonism, Aristotelianism, Pyrrhonism, Confucianism, Daoism.
-   - Batch 2 (waiting for approval): Buddhist philosophy, Advaita Vedanta, Yoga, Jain philosophy, Islamic philosophy, Sufism, Jewish philosophy. No sacred symbols.
-   - Batch 3: Scholasticism, Rationalism, Empiricism, Utilitarianism, Existentialism, Pragmatism, Ubuntu.
+   - Batch 2 (done, approved): Buddhist philosophy, Advaita Vedanta, Yoga, Jain philosophy, Islamic philosophy, Sufism, Jewish philosophy. No sacred symbols.
+   - Batch 3 (waiting for approval): Scholasticism, Rationalism, Empiricism, Utilitarianism, Existentialism, Pragmatism, Ubuntu.
 4. **Question of the day**: at least 30 questions, and visitors choose which philosophies answer. The choice stays in their own browser.
 5. **Explore**: grid with search and filters for region, era, theme and view of the divine.
 6. **Finish**: About with sources and privacy, 404 page, link preview image, sitemap, full test, publishing on GitHub Pages.
