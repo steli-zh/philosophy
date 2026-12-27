@@ -7,6 +7,7 @@
 - No quotes at launch. A question of the day replaces the daily quote as the reason to come back.
 - Pages are short: about 2 minutes to read.
 - Published from Bulgaria. About says nothing about who is behind the site.
+- No outside readers for the living traditions. Facts are checked against encyclopedias, and About says so.
 - Visitors can switch between plain shapes ("Cleaner version") and finished objects ("Fuller version"). Fuller is the default.
 
 ## Steps
@@ -20,8 +21,8 @@
 5. **Explore** (done, approved): grid with search and filters for region, when it began, theme and view of the divine.
 6. **Finish** (done, approved): About with sources and privacy, 404 page, link preview image, sitemap and full test. GitHub Pages already publishes `main`, so this step is online.
 7. **Check of the daily answers** (done, approved): all 720 read again, 15 corrected. The reasons are in `CHANGELOG.md`.
+8. **Check of the page facts** (done, approved): dates, names and claims on the 24 pages, the Explore labels and the less certain daily answers. The corrections are in `CHANGELOG.md`.
 
 ## Open
-- A knowledgeable reader for the pages on living traditions. Facts were checked against encyclopedias, but nobody from those traditions has read them yet.
 - Site name.
 - Testing on a real iPhone. Automatic tests use Chromium at iPhone sizes, and WebKit on Linux, the engine family behind Safari.
