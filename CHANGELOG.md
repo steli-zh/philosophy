@@ -1,5 +1,21 @@
 # Changelog
 
+## Step 5: Explore
+
+**What changed**
+- A new Explore page with all 24 philosophies in a grid.
+- Search, and filters for region, when it began, theme and view of the divine. A philosophy can have more than one theme, region or view.
+- "Clear filters" appears as soon as anything is chosen. The back button returns to the same results.
+- Links to Explore from the home page and from every philosophy page.
+
+**Why:** to find a philosophy without turning through the ring.
+
+**How to test**
+1. Run `npm run serve` and open http://localhost:8080/philosophy/explore.html
+2. Try each filter, then two together.
+3. Search for "friends", then for "zzzz", and choose "Clear filters".
+4. Open a result and go back. Your search should still be there.
+
 ## Step 4: question of the day
 
 **What changed**

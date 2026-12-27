@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore {{count}} world philosophies</title>
+<meta name="description" content="Search {{count}} of the world's philosophies, or filter them by region, time, theme and view of the divine.">
+<meta name="theme-color" content="#0B0910">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/spectral-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js'); try { if (localStorage.getItem('objects') === 'cleaner') document.documentElement.classList.add('cleaner') } catch {}</script>
+</head>
+<body class="page">
+<nav class="top" aria-label="Site">
+  <a href="index.html">{{back}}Home</a>
+</nav>
+<main class="explore">
+  <h1>Explore</h1>
+
+  <form id="filters" role="search">
+    <input type="search" name="q" placeholder="Search, for example “friends”" aria-label="Search" autocomplete="off">
+{{filters}}
+  </form>
+
+  <p class="found"><span id="found" aria-live="polite">{{count}} philosophies</span><button type="button" id="clear" hidden>Clear filters</button></p>
+  <p class="none" id="none" hidden>Nothing matches. Try another word or clear the filters.</p>
+
+  <ul class="grid" id="grid">
+{{tiles}}
+  </ul>
+</main>
+
+<footer>
+  <p>These are ideas to think with. They don’t replace mental health care, so please reach out to a professional if you’re struggling.</p>
+</footer>
+<script type="module" src="js/explore.js"></script>
+</body>
+</html>

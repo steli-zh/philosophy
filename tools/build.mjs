@@ -14,7 +14,7 @@ const byId = new Map(philosophies.map(p => [p.id, p]));
 
 // Stop early with a clear message instead of publishing a gap.
 const fields = [
-  'id', 'name', 'region', 'era', 'summary', 'happiness', 'happinessMore', 'meaning', 'meaningMore', 'hardship', 'hardshipMore',
+  'id', 'name', 'region', 'era', 'explore', 'summary', 'happiness', 'happinessMore', 'meaning', 'meaningMore', 'hardship', 'hardshipMore',
   'divine', 'practice', 'myth', 'fact', 'origin', 'thinkers', 'psychology', 'related', 'sources',
 ];
 const kinds = {
@@ -34,6 +34,31 @@ for (const q of questions) {
 
 // Every object has two pictures: a plain shape (cleaner version) and its own object (fuller version).
 // The style sheet shows one of them, and the browser only downloads the one it shows.
+// The choices in the Explore filters. Each philosophy lists its own under "explore" in the content file.
+const filters = {
+  region: ['Region', {
+    europe: 'Europe', mena: 'Middle East and North Africa', africa: 'Africa south of the Sahara',
+    'south-asia': 'South Asia', 'east-asia': 'East Asia', americas: 'The Americas',
+  }],
+  began: ['When it began', {
+    ancient: 'Before 500 CE', middle: '500 to 1500', early: '1500 to 1800', modern: 'After 1800', oral: 'Oral tradition, no start date',
+  }],
+  theme: ['Theme', {
+    calm: 'A calm mind', character: 'Good character', community: 'Community', care: 'Love and care',
+    freedom: 'Freedom', knowledge: 'Knowledge and reason', nature: 'Living with nature',
+  }],
+  divine: ['View of the divine', {
+    one: 'One God or first cause', many: 'Many gods or deities', reality: 'A sacred order or reality',
+    nocreator: 'No creator god', open: 'Views differ or left open',
+  }],
+};
+const chosen = (p, key) => [p.explore[key]].flat();
+for (const p of philosophies) {
+  for (const [key, [, options]] of Object.entries(filters)) {
+    for (const v of chosen(p, key)) if (!options[v]) throw new Error(`"${p.name}" needs a known "${key}" under explore, not "${v}"`);
+  }
+}
+
 const shapes = 7;
 const picture = (id, lazy = true) => {
   const n = philosophies.findIndex(p => p.id === id) % shapes + 1;
@@ -96,11 +121,29 @@ const fill = (template, values) => template.replace(/{{(\w+)}}/g, (_, k) => {
 });
 await writeFile(url('docs/index.html'), fill(await readFile(url('templates/home.html'), 'utf8'), parts));
 
-/* ---------- one page per philosophy ---------- */
-
 const arrow = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
 const left = arrow('M14.5 5.5 8 12l6.5 6.5');
 const right = arrow('M9.5 5.5 16 12l-6.5 6.5');
+
+/* ---------- explore: a grid with search and filters ---------- */
+
+const select = ([key, [label, options]]) => `    <label>${label}<select name="${key}" autocomplete="off"><option value="">Any</option>${Object.entries(options).map(([v, t]) => `<option value="${v}">${t}</option>`).join('')}</select></label>`;
+const tile = (p, i) => {
+  const data = Object.keys(filters).map(key => `data-${key}="${chosen(p, key).join(' ')}"`).join(' ');
+  // Words the search also finds, beyond the ones on the tile.
+  const words = [p.summary, p.happiness, p.meaning, p.hardship, p.divine, ...p.thinkers.map(t => t.name), ...chosen(p, 'theme').map(v => filters.theme[1][v])].join(' ');
+  return `    <li ${data} data-search="${esc(words)}">
+      <a href="${p.id}.html"><span class="shelf">${picture(p.id, i > 3)}</span><h2>${esc(p.name)}</h2><p>${esc(p.region)}<br>${esc(p.era)}</p></a>
+    </li>`;
+};
+await writeFile(url('docs/explore.html'), fill(await readFile(url('templates/explore.html'), 'utf8'), {
+  count: philosophies.length,
+  back: left,
+  filters: Object.entries(filters).map(select).join('\n'),
+  tiles: philosophies.map(tile).join('\n'),
+}));
+
+/* ---------- one page per philosophy ---------- */
 
 const pageTemplate = await readFile(url('templates/philosophy.html'), 'utf8');
 for (const [i, p] of philosophies.entries()) {
@@ -123,4 +166,4 @@ for (const [i, p] of philosophies.entries()) {
     next: `<a href="${after.id}.html" rel="next"><span><span class="visually-hidden">Next: </span>${esc(after.name)}</span>${right}</a>`,
   }));
 }
-console.log(`Built the home page, ${philosophies.length} philosophy pages and ${questions.length} questions.`);
+console.log(`Built the home page, Explore, ${philosophies.length} philosophy pages and ${questions.length} questions.`);
