@@ -6,7 +6,8 @@ import * as T from '../vendor/three.min.js';
 
 const finished = new Set([
   'stoicism', 'epicureanism', 'cynicism', 'platonism', 'aristotelianism', 'pyrrhonism', 'confucianism', 'daoism',
-  'zen', 'nahua-philosophy',
+  'buddhist-philosophy', 'zen', 'advaita-vedanta', 'yoga', 'jain-philosophy', 'islamic-philosophy', 'sufism', 'jewish-philosophy',
+  'nahua-philosophy',
 ]);
 
 // `plain` asks for the simple shape, for visitors who choose the cleaner version.

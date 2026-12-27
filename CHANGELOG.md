@@ -1,5 +1,25 @@
 # Changelog
 
+## Step 3, batch 2: seven more objects
+
+**What changed**
+- Finished 3D objects, with new still images:
+  - Buddhist philosophy: two sheaves of reeds that stand only by leaning together, an image from an early Buddhist text.
+  - Advaita Vedanta: a coil of rope that looks like a snake at first glance.
+  - Yoga: a clear jewel that takes on the colour of the silk below it, an image from the Yoga Sutras.
+  - Jain philosophy: one stone with many different sides.
+  - Islamic philosophy: an astrolabe, a brass model of the sky.
+  - Sufism: a moth drawn to a candle, an image from Sufi poetry.
+  - Jewish philosophy: a table with two chairs and open books, for learning in pairs.
+- `kit.js` has two new helpers: `merge` and `block`.
+
+**Why:** every philosophy should have an object that says something about it. These are everyday things and images from stories, not sacred objects or symbols.
+
+**How to test**
+1. Run `npm run serve` and open http://localhost:8080/philosophy/
+2. Turn the ring from Buddhist philosophy to Jewish philosophy. Wait a second on each card, and the object starts to turn slowly.
+3. Open the pages for these seven and check their pictures.
+
 ## Step 3, batch 1: changes after the iPhone test
 
 **What changed**

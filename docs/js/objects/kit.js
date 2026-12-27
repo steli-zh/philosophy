@@ -210,3 +210,25 @@ export function arcBlock(r1, r2, from, to, height, curveSegments = 12, bevel = 0
   s.absarc(0, 0, r1, b, a, true);
   return new T.ExtrudeGeometry(s, { depth: height, bevelEnabled: true, bevelSize: bevel, bevelThickness: bevel, bevelSegments: 2, curveSegments }).rotateX(-Math.PI / 2);
 }
+
+// Joins many small geometries into one, so that a bundle or a braid is drawn in a single go.
+export function merge(geometries) {
+  const parts = geometries.map(g => (g.index ? g.toNonIndexed() : g));
+  const joined = new T.BufferGeometry();
+  for (const [name, width] of [['position', 3], ['normal', 3], ['uv', 2]]) {
+    const values = new Float32Array(parts.reduce((n, g) => n + g.attributes.position.count * width, 0));
+    let at = 0;
+    for (const g of parts) { values.set(g.attributes[name].array, at); at += g.attributes[name].array.length; }
+    joined.setAttribute(name, new T.BufferAttribute(values, width));
+  }
+  return joined;
+}
+
+// A box with softly rounded edges, standing on y = 0.
+export function block(width, height, depth, bevel = 0.012) {
+  const w = width / 2 - bevel, d = depth / 2 - bevel;
+  const s = new T.Shape();
+  s.moveTo(-w, -d); s.lineTo(w, -d); s.lineTo(w, d); s.lineTo(-w, d); s.lineTo(-w, -d);
+  return new T.ExtrudeGeometry(s, { depth: height - bevel * 2, bevelEnabled: true, bevelSize: bevel, bevelThickness: bevel, bevelSegments: 3 })
+    .rotateX(-Math.PI / 2).translate(0, bevel, 0);
+}
