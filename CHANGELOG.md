@@ -1,5 +1,34 @@
 # Changelog
 
+## Step 9: eight more philosophies
+
+**What changed**
+- Eight new philosophies, for 32 in total: Mohism, Charvaka, Kantian ethics, Pessimism, Nihilism, Absurdism, Phenomenology and Ethics of care. Each has a card, a page, Explore labels and answers to all 30 daily questions.
+- A 3D object for each, with still images:
+  - Mohism: a town wall with an open gate, because Mohists helped to defend towns under attack.
+  - Charvaka: ripe mangoes, one cut open. Joy is worth having even with a stone inside.
+  - Kantian ethics: a plumb line, which hangs straight for everyone.
+  - Pessimism: two porcupines looking for the right distance on a cold day, a story told by Schopenhauer.
+  - Nihilism: an empty picture frame that you can still look through.
+  - Absurdism: a rock partway up a hill, with flowers beside the path.
+  - Phenomenology: a cup of coffee. You only see one side, yet you meet a whole cup.
+  - Ethics of care: a watering can and a young plant.
+- The number of philosophies on the home page description and the link preview picture now says 32.
+- Utilitarianism now lists Kantian ethics as related, and Existentialism lists Absurdism. Both replace Pragmatism.
+
+**Why:** the site had no page for the darker philosophies, and some important ones were missing.
+
+**Wording**
+- Pessimism, Nihilism and Absurdism are worded with care, because some readers may be struggling. Pessimism and Nihilism say plainly when to talk to someone or see a doctor, and Absurdism invites readers to ask for a hand.
+- Charvaka's own books are lost, and most reports come from its opponents. The page says so.
+
+**How to test**
+1. Run `npm run serve` and open http://localhost:8080/philosophy/
+2. Turn the ring to each new card, wait for the object to move, and flip the card.
+3. Open the eight pages. Read Pessimism, Nihilism and Absurdism most closely.
+4. Under the question of the day, choose the new philosophies.
+5. In Explore, check that it says 32 philosophies and search for "care".
+
 ## Check of the page facts
 
 **What changed**
