@@ -1,26 +1,37 @@
-// Builds docs/index.html from the content files and the template: `npm run build`
+// Builds the home page and one page per philosophy from content/ and templates/: `npm run build`
 import { existsSync } from 'node:fs';
 import { readFile, writeFile } from 'node:fs/promises';
 
 const url = p => new URL(`../${p}`, import.meta.url);
 const json = async p => JSON.parse(await readFile(url(p), 'utf8'));
-const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+// Straight quotes become curly ones, then HTML characters are made safe.
+const curl = s => s.replace(/(^|[\s(])"/g, '$1“').replace(/"/g, '”').replace(/'/g, '’');
+const esc = s => curl(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
 const philosophies = await json('content/philosophies.json');
 const questions = await json('content/questions.json');
 const byId = new Map(philosophies.map(p => [p.id, p]));
 
 // Stop early with a clear message instead of publishing a gap.
-const fields = ['id', 'name', 'region', 'era', 'summary', 'happiness', 'meaning', 'hardship'];
+const fields = [
+  'id', 'name', 'region', 'era', 'summary', 'happiness', 'happinessMore', 'meaning', 'meaningMore', 'hardship', 'hardshipMore',
+  'divine', 'practice', 'myth', 'fact', 'origin', 'thinkers', 'psychology', 'related', 'sources',
+];
+const kinds = {
+  influence: 'This is a real historical link.',
+  similar: 'This is a similar idea, not a direct link.',
+};
 for (const p of philosophies) {
   for (const f of fields) if (!p[f]) throw new Error(`"${p.name || p.id}" is missing "${f}"`);
   if (!existsSync(url(`docs/img/objects/${p.id}.webp`))) throw new Error(`No still image for "${p.id}". Run: npm run stills -- ${p.id}`);
+  if (!kinds[p.psychology.kind]) throw new Error(`"${p.name}" needs a psychology kind: ${Object.keys(kinds).join(' or ')}`);
+  for (const id of p.related) if (!byId.has(id)) throw new Error(`Unknown related philosophy "${id}" in "${p.name}"`);
 }
 for (const q of questions) {
   for (const id of Object.keys(q.answers)) if (!byId.has(id)) throw new Error(`Unknown philosophy "${id}" in "${q.question}"`);
 }
 
-const card = (p, i) => `      <li class="card" id="${p.id}" data-name="${esc(p.name)}">
+const card = (p, i) => `      <li class="card" data-id="${p.id}" data-name="${esc(p.name)}">
         <div class="turner">
           <div class="face front">
             <div class="niche"></div>
@@ -40,6 +51,7 @@ const card = (p, i) => `      <li class="card" id="${p.id}" data-name="${esc(p.n
               <dt>Meaning</dt><dd>${esc(p.meaning)}</dd>
               <dt>When life hurts</dt><dd>${esc(p.hardship)}</dd>
             </dl>
+            <a class="more" href="${p.id}.html" draggable="false">Read more<span class="visually-hidden"> about ${esc(p.name)}</span></a>
             <button type="button" class="flip" aria-label="${esc(p.name)}: turn the card back"></button>
           </div>
         </div>
@@ -50,7 +62,7 @@ const question = (q, i) => `    <article class="question"${i ? ' hidden' : ''}>
       <div class="answers">
 ${Object.entries(q.answers).map(([id, text]) => `        <div>
           <img src="img/objects/${id}.webp" alt="" width="720" height="720" loading="lazy">
-          <h3><a href="#${id}">${esc(byId.get(id).name)}</a></h3>
+          <h3><a href="${id}.html">${esc(byId.get(id).name)}</a></h3>
           <p>${esc(text)}</p>
         </div>`).join('\n')}
       </div>
@@ -61,6 +73,36 @@ const parts = {
   cards: philosophies.map(card).join('\n'),
   questions: questions.map(question).join('\n'),
 };
-const template = await readFile(url('templates/home.html'), 'utf8');
-await writeFile(url('docs/index.html'), template.replace(/{{(\w+)}}/g, (_, k) => parts[k]));
-console.log(`Built docs/index.html with ${philosophies.length} philosophies and ${questions.length} questions.`);
+const fill = (template, values) => template.replace(/{{(\w+)}}/g, (_, k) => {
+  if (values[k] === undefined) throw new Error(`The template asks for "${k}", which doesn't exist`);
+  return values[k];
+});
+await writeFile(url('docs/index.html'), fill(await readFile(url('templates/home.html'), 'utf8'), parts));
+
+/* ---------- one page per philosophy ---------- */
+
+const arrow = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+const left = arrow('M14.5 5.5 8 12l6.5 6.5');
+const right = arrow('M9.5 5.5 16 12l-6.5 6.5');
+
+const pageTemplate = await readFile(url('templates/philosophy.html'), 'utf8');
+for (const [i, p] of philosophies.entries()) {
+  const before = philosophies.at(i - 1), after = philosophies[(i + 1) % philosophies.length];
+  const text = Object.fromEntries(Object.entries(p).filter(([, v]) => typeof v === 'string').map(([k, v]) => [k, esc(v)]));
+  await writeFile(url(`docs/${p.id}.html`), fill(pageTemplate, {
+    ...text,
+    divine: text.divine.replace(/^(.+?\.) (.+)$/, '$1</p>\n      <p>$2'), // the first sentence is the short answer
+    myth: text.myth.replace(/\.$/, ''),
+    title: `${text.name}, explained simply`,
+    description: `${text.summary} See what it says about happiness, meaning and hard times.`,
+    back: left,
+    thinkers: p.thinkers.map(t => `        <li><strong>${esc(t.name)}</strong> <span>(${esc(t.dates)})</span> ${esc(t.note)}.</li>`).join('\n'),
+    psychology: esc(p.psychology.text),
+    kind: kinds[p.psychology.kind],
+    sources: p.sources.map(s => `          <li><a href="${esc(s.url)}">${esc(s.title)}</a></li>`).join('\n'),
+    related: p.related.map(id => `      <li><a href="${id}.html"><img src="img/objects/${id}.webp" alt="" width="720" height="720" loading="lazy">${esc(byId.get(id).name)}</a></li>`).join('\n'),
+    previous: `<a href="${before.id}.html" rel="prev">${left}<span><span class="visually-hidden">Previous: </span>${esc(before.name)}</span></a>`,
+    next: `<a href="${after.id}.html" rel="next"><span><span class="visually-hidden">Next: </span>${esc(after.name)}</span>${right}</a>`,
+  }));
+}
+console.log(`Built the home page and ${philosophies.length} philosophy pages.`);

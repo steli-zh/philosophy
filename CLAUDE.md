@@ -22,7 +22,7 @@ Version control:
 
 # The site
 
-- `docs/` is the published site. `docs/index.html` is generated, so edit `templates/` and `content/`, then run `npm run build`.
+- `docs/` is the published site. Its HTML files are generated, so edit `templates/` and `content/`, then run `npm run build`.
 - All links are relative, because the site lives in a GitHub Pages subfolder.
 - Plain HTML, CSS and JavaScript. No accounts, analytics or cookies.
 

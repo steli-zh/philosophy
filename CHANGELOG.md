@@ -1,5 +1,22 @@
 # Changelog
 
+## Step 2: philosophy pages
+
+**What changed**
+- A short page for each of the 24 philosophies, about 260 words of text each.
+- A "Read more" link on the back of every card. The names under the question of the day also open the pages.
+- "All philosophies" on a page returns to the ring with the same card at the front.
+- Facts were checked against the Stanford and Internet Encyclopedias of Philosophy and other sources, listed on each page. Two cards were corrected: the date for Yoga, and happiness for Advaita Vedanta.
+- Each psychology link says whether it is a real historical link or only a similar idea.
+
+**Why:** visitors can understand a philosophy in 2 minutes, and Google can index each one.
+
+**How to test**
+1. Run `npm run serve` and open http://localhost:8080/philosophy/
+2. Flip a card and choose "Read more".
+3. On the page, open "Sources", then try the related philosophies and the links to the previous and next ones.
+4. Choose "All philosophies" and check that the same card is at the front.
+
 ## Step 1: home page sample
 
 **What changed**

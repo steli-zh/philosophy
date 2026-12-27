@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="theme-color" content="#0B0910">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/spectral-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page">
+<nav class="top" aria-label="Site">
+  <a href="index.html#{{id}}">{{back}}All philosophies</a>
+</nav>
+<main>
+  <header class="hero">
+    <div>
+      <h1>{{name}}</h1>
+      <p class="when">{{region}}<br>{{era}}</p>
+      <p class="summary">{{summary}}</p>
+    </div>
+    <div class="alcove"><img src="img/objects/{{id}}.webp" alt="" width="720" height="720"></div>
+  </header>
+
+  <div class="ideas">
+    <section>
+      <h2>What is happiness?</h2>
+      <p class="lead">{{happiness}}</p>
+      <p>{{happinessMore}}</p>
+    </section>
+    <section>
+      <h2>What gives life meaning?</h2>
+      <p class="lead">{{meaning}}</p>
+      <p>{{meaningMore}}</p>
+    </section>
+    <section>
+      <h2>What helps when life hurts?</h2>
+      <p class="lead">{{hardship}}</p>
+      <p>{{hardshipMore}}</p>
+    </section>
+    <section>
+      <h2>What about God or the divine?</h2>
+      <p class="lead">{{divine}}</p>
+    </section>
+  </div>
+
+  <section class="today">
+    <h2>Try this today</h2>
+    <p>{{practice}}</p>
+  </section>
+
+  <div class="story">
+    <section>
+      <h2>Where it comes from</h2>
+      <p>{{origin}}</p>
+      <ul>
+{{thinkers}}
+      </ul>
+    </section>
+    <div>
+      <section>
+        <h2>A common mix-up</h2>
+        <p class="myth">“{{myth}}”</p>
+        <p>{{fact}}</p>
+      </section>
+      <section>
+        <h2>In modern psychology</h2>
+        <p>{{psychology}}</p>
+        <p class="kind">{{kind}}</p>
+      </section>
+      <details>
+        <summary>Sources</summary>
+        <ul>
+{{sources}}
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <section class="related">
+    <h2>You might also like</h2>
+    <ul>
+{{related}}
+    </ul>
+  </section>
+
+  <nav class="turn" aria-label="Previous and next philosophy">
+    {{previous}}
+    {{next}}
+  </nav>
+</main>
+
+<footer>
+  <p>These are ideas to think with. They don’t replace mental health care, so please reach out to a professional if you’re struggling.</p>
+</footer>
+</body>
+</html>

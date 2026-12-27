@@ -6,7 +6,7 @@ A website for exploring the world's philosophies. Plain HTML, CSS and JavaScript
 With [Node.js](https://nodejs.org) installed, run `npm run serve` and open http://localhost:8080/philosophy/
 
 ## Change the text
-1. Edit `content/philosophies.json` (cards) or `content/questions.json` (question of the day).
+1. Edit `content/philosophies.json` (cards and pages) or `content/questions.json` (question of the day).
 2. Run `npm run build`.
 
 ## Add a philosophy

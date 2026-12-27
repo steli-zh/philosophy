@@ -1,170 +1,723 @@
 [
   {
-    "id": "stoicism", "name": "Stoicism", "region": "Greece and Rome", "era": "From about 300 BCE",
+    "id": "stoicism",
+    "name": "Stoicism",
+    "region": "Greece and Rome",
+    "era": "From about 300 BCE",
     "summary": "Stoicism separates what is up to you from what isn't. Your choices are yours, and almost everything else is weather.",
     "happiness": "A steady life lived with good character, whatever luck brings.",
+    "happinessMore": "Health and money are nice to have, but they can't make a life good. Your character can, and nobody else controls it.",
     "meaning": "Being wise, fair, brave and moderate in the role you have.",
-    "hardship": "Question the judgement behind the pain, then do the next right thing."
+    "meaningMore": "You are a citizen of one shared world. A meaningful day is one where you treated people fairly and used your reason well.",
+    "hardship": "Question the judgement behind the pain, then do the next right thing.",
+    "hardshipMore": "Events don't upset us by themselves. We add a judgement, such as \"this is a disaster\", and a judgement can be checked.",
+    "divine": "Ancient Stoics saw God as the reason running through nature itself. You can use Stoic ethics without sharing that belief.",
+    "practice": "Pick one thing that is bothering you. Write two lists: what is up to you, and what isn't. Spend your energy on the first list.",
+    "myth": "Stoics hide their feelings.",
+    "fact": "They wanted to be free of feelings built on false judgements, like panic. They welcomed healthy ones, like joy and goodwill.",
+    "origin": "Zeno of Citium began teaching in Athens around 300 BCE. He met his students at a painted porch, the Stoa, which gave the school its name.",
+    "thinkers": [
+      { "name": "Zeno of Citium", "dates": "about 300 BCE", "note": "founded the school" },
+      { "name": "Seneca", "dates": "1st century", "note": "wrote letters full of practical advice" },
+      { "name": "Epictetus", "dates": "1st and 2nd centuries", "note": "was born into slavery and became a teacher" },
+      { "name": "Marcus Aurelius", "dates": "2nd century", "note": "was a Roman emperor who kept a private notebook" }
+    ],
+    "psychology": { "kind": "influence", "text": "Albert Ellis credited the Stoics with the central idea of his therapy: our thoughts about events shape our distress. Aaron Beck also cited them in his early work on cognitive therapy." },
+    "related": ["cynicism", "epicureanism", "rationalism"],
+    "sources": [
+      { "title": "Stoicism, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/stoicism/" },
+      { "title": "Stoicism, Internet Encyclopedia of Philosophy", "url": "https://iep.utm.edu/stoicism/" },
+      { "title": "How Stoicism Inspired Modern Psychotherapy, Dickinson, 2024", "url": "https://link.springer.com/article/10.1007/s44202-024-00121-w" }
+    ]
   },
   {
-    "id": "epicureanism", "name": "Epicureanism", "region": "Greece and Rome", "era": "From about 307 BCE",
+    "id": "epicureanism",
+    "name": "Epicureanism",
+    "region": "Greece and Rome",
+    "era": "From about 307 BCE",
     "summary": "Epicurus thought pleasure is the goal, but the best kind is quiet. Good friends, simple food and a calm mind are nearly enough.",
     "happiness": "Freedom from bodily pain and from worry.",
+    "happinessMore": "The peak of pleasure isn't a party. It is the calm you feel when nothing hurts and nothing worries you.",
     "meaning": "Enjoying a simple life among friends you trust.",
-    "hardship": "Drop desires that have no limit, and remember good days."
+    "meaningMore": "Epicurus lived with his friends in a house with a garden, and was content with bread and water. He valued friendship extremely highly.",
+    "hardship": "Drop desires that have no limit, and remember good days.",
+    "hardshipMore": "Wanting endless wealth or fame can never be satisfied. On his painful last day, Epicurus wrote that remembering talks with a friend brought him joy.",
+    "divine": "The gods exist and are perfectly content, so they don't punish us or meddle in our lives. There is no reason to fear them.",
+    "practice": "Before you buy something today, ask: will my life be worse without this in a month? If not, call a friend instead.",
+    "myth": "Epicureans live for luxury and fine food.",
+    "fact": "They ate simply and avoided excess. They thought luxury costs more peace than it gives.",
+    "origin": "Epicurus bought a house with a garden in Athens around 306 BCE and started a school there. Women and enslaved people were among its members.",
+    "thinkers": [
+      { "name": "Epicurus", "dates": "341 to 270 BCE", "note": "founded the Garden" },
+      { "name": "Philodemus", "dates": "1st century BCE", "note": "took the ideas to Italy" },
+      { "name": "Lucretius", "dates": "1st century BCE", "note": "turned them into a great Latin poem" }
+    ],
+    "psychology": { "kind": "similar", "text": "A review of 148 studies found that people with stronger social ties tend to live longer. Epicurus also put friends near the top of what we need." },
+    "related": ["stoicism", "utilitarianism", "cynicism"],
+    "sources": [
+      { "title": "Epicurus, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/epicurus/" },
+      { "title": "Life of Epicurus, by Diogenes Laertius", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/10/Epicurus*.html" },
+      { "title": "Social Relationships and Mortality Risk, Holt-Lunstad and others, 2010", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2910600" }
+    ]
   },
   {
-    "id": "cynicism", "name": "Cynicism", "region": "Greece", "era": "From the 4th century BCE",
+    "id": "cynicism",
+    "name": "Cynicism",
+    "region": "Greece",
+    "era": "From the 4th century BCE",
     "summary": "The Cynics lived with almost nothing to show how little we need. They mocked status, money and good manners in public.",
     "happiness": "Needing very little, so that nobody can own you.",
+    "happinessMore": "If you can be happy with a cloak and a walking stick, there is very little anyone can take from you.",
     "meaning": "Living honestly by nature and not by reputation.",
-    "hardship": "Train for it: practise discomfort until it loses its grip."
+    "meaningMore": "Many rules are only habits of a time and place. The Cynics asked which ones help us live well, and dropped the rest.",
+    "hardship": "Train for it: practise discomfort until it loses its grip.",
+    "hardshipMore": "They trained like athletes, on purpose. Diogenes was known for walking barefoot in the snow.",
+    "divine": "The Cynics left no clear teaching on the gods. Diogenes did tease people for praying for things that only seem good.",
+    "practice": "Give up one small comfort for today, such as sugar in your coffee or the lift. Notice how little you miss it.",
+    "myth": "A Cynic is someone who thinks the worst of people.",
+    "fact": "That is the modern word. Ancient Cynics believed people could be free and good, and they lived in public to prove it.",
+    "origin": "Cynicism grew in Greece among people inspired by Socrates. The name means \"dog-like\", perhaps because they ate, slept and argued in the street.",
+    "thinkers": [
+      { "name": "Antisthenes", "dates": "about 445 to 365 BCE", "note": "was a companion of Socrates" },
+      { "name": "Diogenes of Sinope", "dates": "about 412 to 323 BCE", "note": "became the most famous Cynic" },
+      { "name": "Crates and Hipparchia", "dates": "4th century BCE", "note": "were a married couple who chose this life together" }
+    ],
+    "psychology": { "kind": "similar", "text": "A large review found that people who focus strongly on money and possessions tend to report lower wellbeing. The link is modest, but it points the same way as the Cynics did." },
+    "related": ["stoicism", "epicureanism", "daoism"],
+    "sources": [
+      { "title": "Cynics, Internet Encyclopedia of Philosophy", "url": "https://iep.utm.edu/cynics/" },
+      { "title": "Cynicism (philosophy), Wikipedia, used for dates", "url": "https://en.wikipedia.org/wiki/Cynicism_(philosophy)" },
+      { "title": "Materialism and Personal Well-Being, 2014", "url": "https://pubmed.ncbi.nlm.nih.gov/25347131/" }
+    ]
   },
   {
-    "id": "platonism", "name": "Platonism", "region": "Greece", "era": "From the 4th century BCE",
+    "id": "platonism",
+    "name": "Platonism",
+    "region": "Greece",
+    "era": "From the 4th century BCE",
     "summary": "For Plato, the changing world we see points to something lasting behind it. Philosophy is the slow work of turning to look.",
     "happiness": "A soul in harmony, with reason leading desire and spirit.",
+    "happinessMore": "Plato saw three parts in us: reason, spirit and appetite. A just person is like a healthy body, with each part doing its own job.",
     "meaning": "Moving closer to what is truly good and beautiful.",
-    "hardship": "Remember that the things we lose were never the whole picture."
+    "meaningMore": "We start by loving one beautiful person or thing. If we keep going, love leads us towards beauty and goodness themselves.",
+    "hardship": "Remember that the things we lose were never the whole picture.",
+    "hardshipMore": "What we can touch is always changing. Plato pointed to what doesn't change, such as truth and goodness, as steadier ground.",
+    "divine": "Plato placed the Good above everything else that exists. He wrote that we should try to become as much like god as we can.",
+    "practice": "Notice something beautiful today. Then ask what makes it beautiful, and where else you have seen the same quality.",
+    "myth": "Plato despised the body and pleasure.",
+    "fact": "Some dialogues are strict, but others are not. He described physical beauty as a first step upward, and a good life as a mix of pleasure and thought.",
+    "origin": "Plato was a student of Socrates in Athens. He wrote dialogues, where people talk a question through, and founded a school called the Academy.",
+    "thinkers": [
+      { "name": "Socrates", "dates": "about 470 to 399 BCE", "note": "taught by asking questions" },
+      { "name": "Plato", "dates": "about 429 to 347 BCE", "note": "wrote the Republic and the Symposium" },
+      { "name": "Plotinus", "dates": "3rd century", "note": "built a new Platonism in Rome" }
+    ],
+    "psychology": { "kind": "similar", "text": "Plato's three-part soul looks a lot like Freud's id, ego and superego. Freud mentioned Plato, but he never said that his model came from him." },
+    "related": ["aristotelianism", "rationalism", "advaita-vedanta"],
+    "sources": [
+      { "title": "Plato, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/plato/" },
+      { "title": "Plato's Ethics, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/plato-ethics/" },
+      { "title": "Did Plato Lay the Groundwork for Freud's Psychoanalysis?, Psychology Today", "url": "https://psychologytoday.com/sg/blog/what-would-aristotle-do/201912/did-plato-lay-the-groundwork-freud-s-psychoanalysis" }
+    ]
   },
   {
-    "id": "aristotelianism", "name": "Aristotelianism", "region": "Greece", "era": "From the 4th century BCE",
+    "id": "aristotelianism",
+    "name": "Aristotelianism",
+    "region": "Greece",
+    "era": "From the 4th century BCE",
     "summary": "Aristotle asked what a human life looks like when it goes well. His answer is good habits, practised until they become who you are.",
     "happiness": "Flourishing: using your abilities well over a whole life.",
+    "happinessMore": "Happiness is something you do, not a mood you wait for. It also takes some luck: friends, health and enough to live on.",
     "meaning": "Growing into the best version of what a human can be.",
-    "hardship": "Bear it with character, and lean on good friends."
+    "meaningMore": "We become brave by doing brave things, and fair by doing fair things. Good judgement tells you what each moment needs.",
+    "hardship": "Bear it with character, and lean on good friends.",
+    "hardshipMore": "Aristotle was honest that great misfortune can damage a happy life. Good character doesn't prevent that, but it helps you carry it.",
+    "divine": "Aristotle argued for a first cause that moves everything and is itself unmoved. He pictured god as endless thinking, not as someone who answers prayers.",
+    "practice": "Choose one quality you want, such as patience. Do one small patient thing today, and again tomorrow.",
+    "myth": "The \"golden mean\" says to do everything in moderation.",
+    "fact": "It means the right amount for the situation. Sometimes a little anger is right, sometimes a lot, and some acts are always wrong.",
+    "origin": "Aristotle studied at Plato's Academy, then opened his own school in Athens, the Lyceum, in 335 BCE. He wrote on nearly everything, from animals to politics.",
+    "thinkers": [
+      { "name": "Aristotle", "dates": "384 to 322 BCE", "note": "wrote the Nicomachean Ethics" },
+      { "name": "Ibn Rushd", "dates": "1126 to 1198", "note": "was so known for explaining Aristotle that Europe called him \"the Commentator\"" },
+      { "name": "Thomas Aquinas", "dates": "about 1225 to 1274", "note": "joined his ideas with Christian thought" }
+    ],
+    "psychology": { "kind": "influence", "text": "Psychologist Carol Ryff built her well-known model of wellbeing partly on Aristotle. It looks at growth and purpose, not only at feeling good." },
+    "related": ["platonism", "scholasticism", "confucianism"],
+    "sources": [
+      { "title": "Aristotle, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/aristotle/" },
+      { "title": "Aristotle's Ethics, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/aristotle-ethics/" },
+      { "title": "Psychological Well-Being Revisited, Ryff, 2013", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4241300" }
+    ]
   },
   {
-    "id": "pyrrhonism", "name": "Pyrrhonism", "region": "Greece", "era": "From the 4th century BCE",
+    "id": "pyrrhonism",
+    "name": "Pyrrhonism",
+    "region": "Greece",
+    "era": "From the 4th century BCE",
     "summary": "Pyrrhonists noticed that for every argument there is an equal one against it. So they stopped insisting, and found that calm followed.",
     "happiness": "The peace that arrives when you stop forcing an answer.",
+    "happinessMore": "They tell of a painter who gave up and threw his sponge at the canvas, and it made the perfect mark. Calm can come the same way.",
     "meaning": "Left open: they keep looking without claiming to know.",
-    "hardship": "Feel the pain, but don't add the belief that it is terrible."
+    "meaningMore": "They don't say that nothing is true. They say they haven't settled it yet, and go on asking.",
+    "hardship": "Feel the pain, but don't add the belief that it is terrible.",
+    "hardshipMore": "Hunger and pain are real. But the thought \"this is a terrible evil\" is an extra weight, and you can put that part down.",
+    "divine": "They argued neither for nor against the gods as a matter of proof. In daily life, they followed the customs around them, including worship.",
+    "practice": "Take an opinion you feel sure about. Write the best argument against it, as if you believed it.",
+    "myth": "Sceptics deny everything.",
+    "fact": "Denying is also a claim. Pyrrhonists hold back from both yes and no, and live by how things appear.",
+    "origin": "Pyrrho travelled to India with Alexander the Great's expedition and was remembered for his calm. Later thinkers built a school of thought around his name.",
+    "thinkers": [
+      { "name": "Pyrrho", "dates": "about 365 to 270 BCE", "note": "inspired the movement" },
+      { "name": "Aenesidemus", "dates": "1st century BCE", "note": "revived it" },
+      { "name": "Sextus Empiricus", "dates": "2nd or 3rd century", "note": "wrote the books that survive" }
+    ],
+    "psychology": { "kind": "similar", "text": "Researchers study \"intellectual humility\", which means knowing that you might be wrong. It is linked to more tolerance and better decisions, though most of the evidence only shows a connection." },
+    "related": ["empiricism", "zen", "jain-philosophy"],
+    "sources": [
+      { "title": "Pyrrho, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/pyrrho/" },
+      { "title": "Sextus Empiricus, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/sextus-empiricus/" },
+      { "title": "Predictors and Consequences of Intellectual Humility, Porter and others, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9244574" }
+    ]
   },
   {
-    "id": "confucianism", "name": "Confucianism", "region": "China", "era": "From about 500 BCE",
+    "id": "confucianism",
+    "name": "Confucianism",
+    "region": "China",
+    "era": "From about 500 BCE",
     "summary": "Confucius believed we become good through other people. Everyday respect, done with care, holds a family and a country together.",
     "happiness": "The quiet joy of learning, friendship and doing right.",
+    "happinessMore": "The Analects, a collection of his sayings, opens with simple joys: learning something and practising it, and a friend arriving from far away.",
     "meaning": "Becoming humane through your relationships.",
-    "hardship": "Look at your own conduct first, then keep improving it."
+    "meaningMore": "The key word is ren, or humaneness: caring for others. It starts in the family and spreads outward.",
+    "hardship": "Look at your own conduct first, then keep improving it.",
+    "hardshipMore": "When you meet someone good, try to be like them. When you meet someone who isn't, check yourself for the same fault.",
+    "divine": "Confucius spoke of Heaven as a moral power behind the world. He advised respecting the spirits, and keeping some distance from them.",
+    "practice": "Do one everyday courtesy with full care today, such as a proper greeting or a real thank you.",
+    "myth": "Confucianism means blind obedience.",
+    "fact": "The Analects says children may respectfully point out when a parent is wrong. Respect goes with honest care.",
+    "origin": "Confucius taught in the Chinese state of Lu during a time of conflict. His students and their followers collected his sayings in the Analects.",
+    "thinkers": [
+      { "name": "Confucius", "dates": "about 551 to 479 BCE", "note": "was the first teacher" },
+      { "name": "Mencius", "dates": "about 372 to 289 BCE", "note": "said goodness grows from natural compassion" },
+      { "name": "Xunzi", "dates": "3rd century BCE", "note": "said goodness has to be learned" }
+    ],
+    "psychology": { "kind": "influence", "text": "When psychologists searched for strengths that many cultures share, the Analects was one of the texts they studied. The result helped shape positive psychology." },
+    "related": ["daoism", "ubuntu", "aristotelianism"],
+    "sources": [
+      { "title": "Confucius, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/confucius/" },
+      { "title": "The Analects, Project Gutenberg", "url": "https://gutenberg.org/cache/epub/3330/pg3330-images.html" },
+      { "title": "Shared Virtue, Dahlsgaard, Peterson and Seligman, 2005", "url": "https://scispace.com/pdf/shared-virtue-the-convergence-of-valued-human-strengths-1wg50hd9kk.pdf" }
+    ]
   },
   {
-    "id": "daoism", "name": "Daoism", "region": "China", "era": "From about the 4th century BCE",
+    "id": "daoism",
+    "name": "Daoism",
+    "region": "China",
+    "era": "From about the 4th century BCE",
     "summary": "Daoism says life has its own current, called the Dao. Much of our trouble comes from swimming against it.",
     "happiness": "Ease: wanting less and moving with things as they are.",
+    "happinessMore": "Money and status create wants that never end. With fewer wants, a simple life already feels full.",
     "meaning": "Living naturally, without forcing or showing off.",
-    "hardship": "Yield like water, because what bends rarely breaks."
+    "meaningMore": "The Daoist word is wuwei, often translated as \"non-action\". It means acting without strain or selfish grasping.",
+    "hardship": "Yield like water, because what bends rarely breaks.",
+    "hardshipMore": "Water is soft, yet it finds its way around everything. Daoists see that kind of softness as strength.",
+    "divine": "In the classic texts, the Dao is the source and way of all things, not a person or a creator god. Religious Daoism also honours many deities.",
+    "practice": "Find one thing you are forcing today, such as a talk or a plan. Leave it alone for an hour and see what changes.",
+    "myth": "Wuwei means doing nothing.",
+    "fact": "It means not forcing. A skilled cook or dancer works hard, yet it looks and feels easy.",
+    "origin": "Tradition names Laozi as the author of the Daodejing. Scholars think it grew over time and was mostly complete in the 4th century BCE.",
+    "thinkers": [
+      { "name": "Laozi", "dates": "perhaps legendary", "note": "is the traditional author of the Daodejing" },
+      { "name": "Zhuangzi", "dates": "4th century BCE", "note": "taught with funny, strange stories" },
+      { "name": "Wang Bi", "dates": "226 to 249", "note": "wrote a famous commentary as a young man" }
+    ],
+    "psychology": { "kind": "similar", "text": "Wuwei resembles \"flow\", the state where you forget yourself in what you are doing. One difference is that flow needs a rising challenge, while wuwei is more about belonging and fitting in with the world." },
+    "related": ["zen", "confucianism", "cynicism"],
+    "sources": [
+      { "title": "Laozi, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/laozi/" },
+      { "title": "Daoism, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/daoism/" },
+      { "title": "Wu-wei: Doing Less and Wanting More, The Psychologist", "url": "https://bps.org.uk/psychologist/wu-wei-doing-less-and-wanting-more" }
+    ]
   },
   {
-    "id": "buddhist-philosophy", "name": "Buddhist philosophy", "region": "India", "era": "From about the 5th century BCE",
+    "id": "buddhist-philosophy",
+    "name": "Buddhist philosophy",
+    "region": "India",
+    "era": "From about the 5th century BCE",
     "summary": "Buddhist thinkers looked closely at why we suffer. They traced it to clinging to things, and to a self, that keep changing.",
     "happiness": "The freedom that comes when craving lets go.",
+    "happinessMore": "Pleasures are real, but they pass. Buddhists describe the deepest happiness as nirvana, the end of craving and confusion.",
     "meaning": "Waking up to how things are, and easing suffering.",
-    "hardship": "See its causes clearly, and practise the path that ends them."
+    "meaningMore": "Everything changes, including what you call \"me\". Seeing this clearly makes it easier to be kind.",
+    "hardship": "See its causes clearly, and practise the path that ends them.",
+    "hardshipMore": "The path has eight parts, covering wisdom, how you act, and how you train your mind.",
+    "divine": "The Buddha did not teach a creator god. He accepted that gods exist, but they are mortal too, and they can't free you.",
+    "practice": "When you feel a strong \"I want\" today, pause for three breaths. Watch it rise, change and fade before you decide.",
+    "myth": "Buddhism says life is nothing but suffering.",
+    "fact": "It says that suffering is part of life, that it has causes, and that it can end. That makes it a hopeful teaching.",
+    "origin": "Siddhartha Gautama, the Buddha, taught in northern India around the 5th century BCE. His ideas spread across Asia and are a living tradition today.",
+    "thinkers": [
+      { "name": "The Buddha", "dates": "around the 5th century BCE", "note": "taught the four noble truths" },
+      { "name": "Nagarjuna", "dates": "about the 2nd century", "note": "argued that nothing exists independently" },
+      { "name": "Vasubandhu", "dates": "about the 4th century", "note": "studied how the mind shapes experience" }
+    ],
+    "psychology": { "kind": "influence", "text": "In 1979, Jon Kabat-Zinn adapted Buddhist and yogic practices into an eight-week course for stress. It helped bring mindfulness into modern health care." },
+    "related": ["zen", "jain-philosophy", "advaita-vedanta"],
+    "sources": [
+      { "title": "Buddha, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/buddha/" },
+      { "title": "The Buddha, Internet Encyclopedia of Philosophy", "url": "https://iep.utm.edu/buddha/" },
+      { "title": "West Meets East, Psychotherapy Networker, 2011", "url": "https://www.psychotherapynetworker.org/article/west-meets-east/" }
+    ]
   },
   {
-    "id": "zen", "name": "Zen", "region": "China and Japan", "era": "From about the 6th century",
+    "id": "zen",
+    "name": "Zen",
+    "region": "China and Japan",
+    "era": "From about the 6th century",
     "summary": "Zen distrusts big explanations and points back to this moment. Washing a bowl with full attention can teach as much as a book.",
     "happiness": "Not something to chase. It shows when the chasing stops.",
+    "happinessMore": "Holding on to things, even to calm, is like tying yourself up without a rope. Let go, and you can move freely.",
     "meaning": "Found in ordinary things, done with your whole attention.",
-    "hardship": "Meet it directly, without the story you tell about it."
+    "meaningMore": "Zen teachers say that the ordinary, everyday mind is already the Buddha. Making tea or opening a door is enough.",
+    "hardship": "Meet it directly, without the story you tell about it.",
+    "hardshipMore": "We split life into me and you, good and bad. Zen practice loosens those splits so you can respond to what is here.",
+    "divine": "Zen belongs to Buddhism and has no creator god. It points to waking up here and now, more than to asking for help from above.",
+    "practice": "Wash one cup today and do nothing else while you wash it. When your mind wanders, come back to the water.",
+    "myth": "Zen rejects books and thinking.",
+    "fact": "It warns against getting stuck in words, yet it has a huge literature. Many teachers knew the scriptures well.",
+    "origin": "It began in China as Chan, from around the 6th century. It spread to Korea, Vietnam and Japan, where it became known as Zen.",
+    "thinkers": [
+      { "name": "Huineng", "dates": "638 to 713", "note": "is honoured as the sixth Chan ancestor in China" },
+      { "name": "Linji", "dates": "died 866", "note": "used shocks and humour to wake people up" },
+      { "name": "Dogen", "dates": "1200 to 1254", "note": "founded the Soto school in Japan" },
+      { "name": "Hakuin", "dates": "1685 to 1768", "note": "organised the study of koans, or Zen riddles" }
+    ],
+    "psychology": { "kind": "influence", "text": "Two therapies were shaped by Zen: dialectical behaviour therapy, and Morita therapy from Japan. Both teach people to accept reality as it is while they act." },
+    "related": ["buddhist-philosophy", "daoism", "pyrrhonism"],
+    "sources": [
+      { "title": "Japanese Zen Buddhist Philosophy, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/japanese-zen/" },
+      { "title": "Chan Buddhism, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/buddhism-chan/" },
+      { "title": "Two Psychotherapies Inspired by Zen, 2023", "url": "https://pubmed.ncbi.nlm.nih.gov/37145166/" }
+    ]
   },
   {
-    "id": "advaita-vedanta", "name": "Advaita Vedanta", "region": "India", "era": "From about the 8th century",
+    "id": "advaita-vedanta",
+    "name": "Advaita Vedanta",
+    "region": "India",
+    "era": "From about the 8th century",
     "summary": "Advaita means \"not two\". It teaches that your deepest self and the ground of all reality are one and the same.",
-    "happiness": "Your own nature, once confusion about who you are clears.",
+    "happiness": "A deep fullness, found when confusion about who you are clears.",
+    "happinessMore": "We search outside because we feel incomplete. Advaita says the fullness we look for was never missing.",
     "meaning": "Knowing the self that was never separate.",
-    "hardship": "Notice the awareness that stays while troubles come and go."
+    "meaningMore": "Your deepest self (atman) and the ground of everything (brahman) are one. Knowing this directly is freedom.",
+    "hardship": "Notice the awareness that stays while troubles come and go.",
+    "hardshipMore": "Thoughts and moods change all day, yet something is aware of each one. Advaita invites you to rest as that quiet witness.",
+    "divine": "Brahman is the one reality behind everything. People can also relate to it as a personal God, called Ishvara.",
+    "practice": "Sit for two minutes. As each thought comes, ask quietly: who is aware of this?",
+    "myth": "Advaita says the world is just an illusion.",
+    "fact": "It says the world is real in daily life, but not the final reality. It depends on brahman.",
+    "origin": "It grows from the Upanishads, ancient Indian texts about the self. Shankara gave it its classic form around the 8th century, and it is a living tradition within Hinduism.",
+    "thinkers": [
+      { "name": "Gaudapada", "dates": "about the 6th century", "note": "wrote the first major Advaita text" },
+      { "name": "Shankara", "dates": "about the 8th century", "note": "wrote its most influential commentaries" }
+    ],
+    "psychology": { "kind": "similar", "text": "Therapists teach \"decentering\": stepping back to watch a thought instead of being carried off by it. The goal is different, but the inner move is alike." },
+    "related": ["yoga", "buddhist-philosophy", "sufism"],
+    "sources": [
+      { "title": "Śaṅkara, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/shankara/" },
+      { "title": "Decentering in Psychological Treatment, Bennett and others, 2021", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8121888" }
+    ]
   },
   {
-    "id": "yoga", "name": "Yoga", "region": "India", "era": "Yoga Sutras, about 400 CE",
+    "id": "yoga",
+    "name": "Yoga",
+    "region": "India",
+    "era": "Yoga Sutras, by about 400 CE",
     "summary": "Classical yoga is a training of the mind, with posture as one small part. Its aim is a mind still enough to see clearly.",
     "happiness": "A deep contentment that doesn't depend on getting things.",
+    "happinessMore": "Contentment is one of yoga's daily disciplines. It means not piling up more than you need.",
     "meaning": "Freeing awareness from the noise of the mind.",
-    "hardship": "Steady practice, and a looser hold on results."
+    "meaningMore": "Yoga separates the one who sees from what is seen. Freedom is awareness resting as itself.",
+    "hardship": "Steady practice, and a looser hold on results.",
+    "hardshipMore": "The two basic tools are practice and letting go. You keep showing up, and you stop gripping the outcome.",
+    "divine": "The Yoga Sutras include Ishvara, a special, all-knowing being. Devotion to Ishvara is one path among several.",
+    "practice": "Set a timer for three minutes and follow your breath. Each time you drift, come back. Coming back is the exercise.",
+    "myth": "Yoga is a kind of stretching.",
+    "fact": "Posture is one of eight parts. The others include ethics, breathing, focus and meditation.",
+    "origin": "Yoga has ancient roots in India. Its classic philosophical text, the Yoga Sutras, is credited to Patanjali. Scholars disagree about its date.",
+    "thinkers": [
+      { "name": "Patanjali", "dates": "between about 100 and 400 CE", "note": "is the traditional author of the Yoga Sutras" },
+      { "name": "Vyasa", "dates": "around the same period", "note": "is the name given to its first commentator" }
+    ],
+    "psychology": { "kind": "influence", "text": "Yoga is now studied as a way to ease stress. Reviews of small studies in healthy adults are encouraging, though styles vary too much for firm conclusions." },
+    "related": ["advaita-vedanta", "buddhist-philosophy", "jain-philosophy"],
+    "sources": [
+      { "title": "Yoga, Internet Encyclopedia of Philosophy", "url": "https://iep.utm.edu/yoga/" },
+      { "title": "Yoga Sutras of Patanjali, Wikipedia, used for the range of dates", "url": "https://en.wikipedia.org/wiki/Yoga_Sutras_of_Patanjali" },
+      { "title": "Yoga: Effectiveness and Safety, US National Center for Complementary and Integrative Health", "url": "https://www.nccih.nih.gov/health/yoga-effectiveness-and-safety" }
+    ]
   },
   {
-    "id": "jain-philosophy", "name": "Jain philosophy", "region": "India", "era": "From about the 6th century BCE",
+    "id": "jain-philosophy",
+    "name": "Jain philosophy",
+    "region": "India",
+    "era": "From about the 6th century BCE",
     "summary": "Jain thinkers put non-harm at the centre of everything. They also hold that every viewpoint catches only part of the truth.",
     "happiness": "The soul's own bliss, uncovered as attachments fall away.",
+    "happinessMore": "Jains see every soul as naturally knowing and blissful. Harmful actions and strong passions cover that up, like dust on a mirror.",
     "meaning": "Living so gently that no being is hurt.",
-    "hardship": "Meet it with restraint, patience and care for all life."
+    "meaningMore": "Every living being has a self, down to the smallest. So care reaches into food, work, speech and thought.",
+    "hardship": "Meet it with restraint, patience and care for all life.",
+    "hardshipMore": "Holding on less makes loss lighter. Jain practice trains this through restraint and simple living.",
+    "divine": "Jains don't believe in a creator God. They honour the Jinas, souls who freed themselves and showed the way.",
+    "practice": "In your next disagreement, say: \"From one side, you're right that...\" and finish the sentence honestly.",
+    "myth": "Many-sidedness means that every opinion is equally true.",
+    "fact": "Jain thinkers are realists. They say things truly have many sides, and that one view rarely captures them all.",
+    "origin": "Jains honour Mahavira, who taught in eastern India around the 6th century BCE, as the latest in a long line of teachers. It is a living tradition today.",
+    "thinkers": [
+      { "name": "Mahavira", "dates": "traditionally 599 to 527 BCE", "note": "is the most recent of the great teachers" },
+      { "name": "Umasvati", "dates": "between about 150 and 450 CE", "note": "summed up Jain thought in short verses" },
+      { "name": "Haribhadra", "dates": "about the 8th century", "note": "wrote on many-sidedness" }
+    ],
+    "psychology": { "kind": "similar", "text": "Research on intellectual humility looks at how people treat views they don't share. Knowing your own limits is linked to more tolerance and cooperation, which is close to the Jain ideal." },
+    "related": ["buddhist-philosophy", "yoga", "pyrrhonism"],
+    "sources": [
+      { "title": "Jaina Philosophy, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/jaina-philosophy/" },
+      { "title": "Predictors and Consequences of Intellectual Humility, Porter and others, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9244574" }
+    ]
   },
   {
-    "id": "islamic-philosophy", "name": "Islamic philosophy", "region": "Middle East, North Africa, Spain", "era": "From the 9th century",
+    "id": "islamic-philosophy",
+    "name": "Islamic philosophy",
+    "region": "Middle East, North Africa, Spain",
+    "era": "From the 9th century",
     "summary": "Thinkers such as al-Farabi, Ibn Sina and Ibn Rushd joined Greek reasoning with Islamic thought. They asked how reason and revelation fit together.",
     "happiness": "For many of them, the perfecting of mind and character.",
+    "happinessMore": "For al-Farabi, good habits prepare the soul, and understanding completes it. The fullest happiness comes after this life.",
     "meaning": "Understanding the world and its source, and living justly.",
-    "hardship": "Use reason to see which losses touch what matters most."
+    "meaningMore": "Al-Farabi imagined an excellent city, where people help one another reach happiness. Learning and good government belong together.",
+    "hardship": "Use reason to see which losses touch what matters most.",
+    "hardshipMore": "Al-Kindi wrote a whole work on sadness. Possessions can always be taken, so he advised loving what can't be lost.",
+    "divine": "These thinkers believed in one God, the first cause of everything. They debated how far reason can describe God.",
+    "practice": "Think of something you are afraid to lose. Then name one thing about you or your life that nobody can take.",
+    "myth": "Philosophy and faith were always at war in Islam.",
+    "fact": "There were sharp debates, but Ibn Rushd argued that truth can't contradict truth, so careful reasoning and scripture must agree.",
+    "origin": "From the 9th century, scholars in Baghdad and beyond studied Greek works in Arabic and built on them. Their books later shaped philosophy in Europe.",
+    "thinkers": [
+      { "name": "Al-Kindi", "dates": "about 800 to 870", "note": "is often called the first Islamic philosopher" },
+      { "name": "Al-Farabi", "dates": "about 870 to 950", "note": "wrote about the excellent city" },
+      { "name": "Ibn Sina", "dates": "about 980 to 1037", "note": "was a philosopher and a famous doctor" },
+      { "name": "Ibn Rushd", "dates": "1126 to 1198", "note": "defended philosophy in Muslim Spain" }
+    ],
+    "psychology": { "kind": "similar", "text": "In the 9th century, the scholar Abu Zayd al-Balkhi wrote a book on caring for the soul. He described obsessive thoughts and ways to ease them that modern psychiatrists still find striking." },
+    "related": ["sufism", "aristotelianism", "jewish-philosophy"],
+    "sources": [
+      { "title": "Al-Farabi's Philosophy of Society and Religion, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/al-farabi-soc-rel/" },
+      { "title": "Al-Kindi, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/al-kindi/" },
+      { "title": "Ibn Rushd, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/ibn-rushd/" },
+      { "title": "Medieval Wisdom and Modern Diagnosis, BJPsych Open", "url": "https://www.cambridge.org/core/journals/bjpsych-open/article/medieval-wisdom-and-modern-diagnosis-a-9thcentury-physicians-ocd-description-vs-icd11/561E5CE48B12F96D2837BD4BA106ADFE" }
+    ]
   },
   {
-    "id": "sufism", "name": "Sufism", "region": "Middle East, Asia, Africa", "era": "From about the 8th century",
+    "id": "sufism",
+    "name": "Sufism",
+    "region": "Middle East, Asia, Africa",
+    "era": "From about the 8th century",
     "summary": "Sufism is the inward, mystical side of Islam. Its poets and teachers describe a heart being polished until it reflects the divine.",
     "happiness": "Closeness to God, often described as love.",
+    "happinessMore": "Sufis often describe love as higher than fear. Loving God for God's own sake is the test of sincerity.",
     "meaning": "Moving from self-importance toward love.",
-    "hardship": "Let longing and loss soften the heart, not close it."
+    "meaningMore": "The lower self, or nafs, wants to be the centre. Sufi practice slowly loosens its grip and opens the heart.",
+    "hardship": "Let longing and loss soften the heart, not close it.",
+    "hardshipMore": "Sufi poems are full of longing, like a lover far from home. The ache itself can turn a person towards God.",
+    "divine": "Sufis believe in the one God of Islam, and seek to know God closely in the heart as well as through rules and study.",
+    "practice": "Do one kind thing today that nobody will ever know about. Notice the wish to be seen, and let it pass.",
+    "myth": "Sufism is a separate religion from Islam.",
+    "fact": "Sufis see it as the inner side of Islam, rooted in the Quran and the Prophet's teaching. Many followed Islamic law closely.",
+    "origin": "It grew from early Muslims who lived simply and prayed deeply. By the 9th century, people in Baghdad were known as Sufis. It is a living tradition today.",
+    "thinkers": [
+      { "name": "Rabia al-Adawiyya", "dates": "died 801", "note": "is remembered for teaching the love of God" },
+      { "name": "Al-Ghazali", "dates": "1058 to 1111", "note": "left a top teaching post to seek God" },
+      { "name": "Ibn Arabi", "dates": "1165 to 1240", "note": "wrote about the unity of being" },
+      { "name": "Rumi", "dates": "1207 to 1273", "note": "wrote some of the world's best-loved poetry" }
+    ],
+    "psychology": { "kind": "similar", "text": "In a set of experiments, feeling awe made people feel smaller in a good way, and more generous. Sufis also link a smaller ego with a bigger heart." },
+    "related": ["islamic-philosophy", "advaita-vedanta", "jewish-philosophy"],
+    "sources": [
+      { "title": "Sufism, St Andrews Encyclopaedia of Theology", "url": "https://www.saet.ac.uk/Islam/Sufism" },
+      { "title": "Mysticism in Arabic and Islamic Philosophy, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/arabic-islamic-mysticism/" },
+      { "title": "Awe May Promote Altruistic Behavior, American Psychological Association, 2015", "url": "https://www.apa.org/news/press/releases/2015/05/altruistic-behavior" }
+    ]
   },
   {
-    "id": "jewish-philosophy", "name": "Jewish philosophy", "region": "Middle East and Europe", "era": "From the 1st century",
+    "id": "jewish-philosophy",
+    "name": "Jewish philosophy",
+    "region": "Middle East and Europe",
+    "era": "From the 1st century",
     "summary": "From Philo to Maimonides to Buber, Jewish thinkers have brought tradition and reason into conversation. Arguing well is part of the practice.",
     "happiness": "Often found in a life of learning, duty and community.",
+    "happinessMore": "For Maimonides, good character is a step on the way. The highest goal is to know God as far as a person can.",
     "meaning": "Answering what others, and God, ask of you.",
-    "hardship": "Keep asking hard questions, and don't face them alone."
+    "meaningMore": "Martin Buber said we can treat others as things to use, or truly meet them. Real life happens in the meeting.",
+    "hardship": "Keep asking hard questions, and don't face them alone.",
+    "hardshipMore": "Jewish thought has room for argument, even with God. A question shared with others is easier to carry.",
+    "divine": "There is one God. Maimonides thought our words fall short, so it is safer to say what God is not.",
+    "practice": "In one conversation today, put your phone away and just listen. Try to meet the person, not solve them.",
+    "myth": "It is only about explaining religious law.",
+    "fact": "It also asks what we can know, how to live and what a person is. Its thinkers talked with Greek, Islamic and modern philosophy.",
+    "origin": "Philo of Alexandria joined Greek thought with the Hebrew Bible in the 1st century. The conversation has moved through many lands since, and it continues today.",
+    "thinkers": [
+      { "name": "Philo of Alexandria", "dates": "1st century", "note": "read the Bible with Greek philosophy in mind" },
+      { "name": "Maimonides", "dates": "1138 to 1204", "note": "wrote the Guide of the Perplexed" },
+      { "name": "Martin Buber", "dates": "1878 to 1965", "note": "wrote I and Thou" }
+    ],
+    "psychology": { "kind": "influence", "text": "Buber's idea of real meeting shaped a \"dialogical\" style of therapy. In 1957 he discussed it in public with Carl Rogers, a founder of person-centred therapy." },
+    "related": ["islamic-philosophy", "existentialism", "scholasticism"],
+    "sources": [
+      { "title": "Philo of Alexandria, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/philo/" },
+      { "title": "Maimonides, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/maimonides/" },
+      { "title": "Martin Buber, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/buber/" }
+    ]
   },
   {
-    "id": "scholasticism", "name": "Scholasticism", "region": "Europe", "era": "About 1100 to 1600",
+    "id": "scholasticism",
+    "name": "Scholasticism",
+    "region": "Europe",
+    "era": "About 1100 to 1600",
     "summary": "Medieval scholars tested ideas by stating the best objections first. Aquinas used this method to bring Aristotle and Christian faith together.",
     "happiness": "Partial in this life, and complete in knowing God.",
+    "happinessMore": "Aquinas thought we can be truly, but not completely, happy here. Complete happiness is seeing God after this life.",
     "meaning": "Using reason and virtue to move toward the highest good.",
-    "hardship": "Practise courage and hope, with reason and faith as guides."
+    "meaningMore": "We are drawn to what is good, and reason helps us find it. Virtues such as justice and courage keep us on course.",
+    "hardship": "Practise courage and hope, with reason and faith as guides.",
+    "hardshipMore": "Aquinas described hope as steady confidence in reaching a good that is hard to get. It is a strength, not wishful thinking.",
+    "divine": "Its thinkers were mostly Christian and believed in one God. They thought reason could show some things about God, and faith others.",
+    "practice": "Before you argue your side today, state the other side so well that they would say \"yes, exactly\".",
+    "myth": "Medieval thinkers just repeated the Church.",
+    "fact": "They argued constantly. Students learned to collect objections, answer them one by one, and disagree with their teachers.",
+    "origin": "It grew up in the schools and first universities of Europe, such as Paris and Oxford. New translations of Aristotle and of Islamic and Jewish thinkers gave it fresh energy.",
+    "thinkers": [
+      { "name": "Anselm", "dates": "1033 to 1109", "note": "tried to prove God by reason alone" },
+      { "name": "Peter Abelard", "dates": "1079 to 1142", "note": "was a brilliant and stubborn debater" },
+      { "name": "Thomas Aquinas", "dates": "about 1225 to 1274", "note": "wrote the Summa Theologiae" },
+      { "name": "William of Ockham", "dates": "about 1287 to 1347", "note": "liked explanations with fewer parts" }
+    ],
+    "psychology": { "kind": "influence", "text": "When psychologists listed strengths that many cultures share, Aquinas was one of the thinkers they studied. Courage, justice and wisdom all made the final list." },
+    "related": ["aristotelianism", "islamic-philosophy", "jewish-philosophy"],
+    "sources": [
+      { "title": "Medieval Philosophy, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/medieval-philosophy/" },
+      { "title": "Thomas Aquinas, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/aquinas/" },
+      { "title": "Shared Virtue, Dahlsgaard, Peterson and Seligman, 2005", "url": "https://scispace.com/pdf/shared-virtue-the-convergence-of-valued-human-strengths-1wg50hd9kk.pdf" }
+    ]
   },
   {
-    "id": "rationalism", "name": "Rationalism", "region": "Europe", "era": "17th and 18th centuries",
+    "id": "rationalism",
+    "name": "Rationalism",
+    "region": "Europe",
+    "era": "17th and 18th centuries",
     "summary": "Descartes, Spinoza and Leibniz trusted reason to reach truths the senses can't. They wanted knowledge as solid as geometry.",
     "happiness": "For Spinoza, the joy of understanding things clearly.",
+    "happinessMore": "Spinoza described joy as growing in power and understanding. The more you understand, the freer and gladder you become.",
     "meaning": "Seeing how your life fits into an ordered whole.",
-    "hardship": "Understand a feeling clearly and it loses some of its power."
+    "meaningMore": "For Spinoza, everything follows from one reality. Seeing yourself as part of it brings peace.",
+    "hardship": "Understand a feeling clearly and it loses some of its power.",
+    "hardshipMore": "Spinoza studied feelings like shapes in geometry. When you see where a feeling came from, it pushes you around less.",
+    "divine": "They disagreed. Descartes and Leibniz argued for a creator God, while Spinoza spoke of \"God, or Nature\" as one and the same.",
+    "practice": "When a strong feeling comes today, name it and write down what caused it. One sentence is enough.",
+    "myth": "Rationalists ignored experience.",
+    "fact": "They used it, and Descartes also did experiments. They only denied that the senses can explain everything we know.",
+    "origin": "It took shape in Europe during the rise of modern science. Later writers grouped these thinkers together, and they never formed one team.",
+    "thinkers": [
+      { "name": "René Descartes", "dates": "1596 to 1650", "note": "began by doubting everything he could" },
+      { "name": "Baruch Spinoza", "dates": "1632 to 1677", "note": "wrote the Ethics in the style of geometry" },
+      { "name": "G. W. Leibniz", "dates": "1646 to 1716", "note": "was a philosopher who also helped invent calculus" }
+    ],
+    "psychology": { "kind": "similar", "text": "Putting a feeling into words tends to make it less intense. Psychologists call this \"affect labelling\". Spinoza noticed something close to it in the 1600s." },
+    "related": ["empiricism", "platonism", "stoicism"],
+    "sources": [
+      { "title": "Baruch Spinoza, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/spinoza/" },
+      { "title": "Rationalism vs. Empiricism, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/rationalism-empiricism/" },
+      { "title": "Putting Feelings Into Words, Torre and Lieberman, 2018", "url": "https://journals.sagepub.com/doi/10.1177/1754073917742706" }
+    ]
   },
   {
-    "id": "empiricism", "name": "Empiricism", "region": "Britain", "era": "17th and 18th centuries",
+    "id": "empiricism",
+    "name": "Empiricism",
+    "region": "Britain",
+    "era": "17th and 18th centuries",
     "summary": "Locke, Berkeley and Hume argued that knowledge begins with experience. If you want to know, go and look.",
     "happiness": "For Hume, a mix of action, pleasure and rest.",
+    "happinessMore": "Hume thought we need all three, in different amounts for each person. Too much rest is as bad as too little.",
     "meaning": "Built from experience, habit and feeling for others.",
-    "hardship": "When thinking makes it worse, go back to daily life."
+    "meaningMore": "Hume said we catch each other's feelings, almost like an echo. That sympathy is where our sense of right and wrong begins.",
+    "hardship": "When thinking makes it worse, go back to daily life.",
+    "hardshipMore": "When his own doubts made him miserable, Hume had dinner, played backgammon and laughed with friends. The gloom lifted.",
+    "divine": "They disagreed. Locke and Berkeley believed in God, while Hume questioned the usual arguments for God's existence.",
+    "practice": "Take one thing you \"just know\" about a person or place. Go and check it today, as if you had never heard it.",
+    "myth": "Empiricists trust only their five senses.",
+    "fact": "They also counted inner experience, such as noticing your own thoughts. Reason still had plenty of work to do.",
+    "origin": "It grew in Britain alongside new experimental science. Locke, Berkeley and Hume are the best-known names, though they often disagreed.",
+    "thinkers": [
+      { "name": "John Locke", "dates": "1632 to 1704", "note": "compared the newborn mind to blank paper" },
+      { "name": "George Berkeley", "dates": "1685 to 1753", "note": "said that to exist is to be perceived" },
+      { "name": "David Hume", "dates": "1711 to 1776", "note": "showed how much we rely on habit" }
+    ],
+    "psychology": { "kind": "influence", "text": "Hume explained how one idea leads to another by association. That line of thought runs on to Pavlov, Thorndike and Skinner, and to the science of learning." },
+    "related": ["rationalism", "pragmatism", "pyrrhonism"],
+    "sources": [
+      { "title": "David Hume, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/hume/" },
+      { "title": "Of Refinement in the Arts, David Hume", "url": "https://davidhume.org/texts/pld/ra" },
+      { "title": "A Treatise of Human Nature 1.4.7, David Hume", "url": "https://davidhume.org/texts/t/1/4/7" },
+      { "title": "Associationist Theories of Thought, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/associationist-thought/" }
+    ]
   },
   {
-    "id": "utilitarianism", "name": "Utilitarianism", "region": "Britain", "era": "From the late 18th century",
+    "id": "utilitarianism",
+    "name": "Utilitarianism",
+    "region": "Britain",
+    "era": "From the late 18th century",
     "summary": "Utilitarians judge an action by what it does to everyone's wellbeing. Your own happiness counts, but no more than anyone else's.",
     "happiness": "Pleasure and the absence of pain, for as many as possible.",
+    "happinessMore": "Bentham counted all pleasures alike. Mill thought some are better in kind, such as learning, friendship and art.",
     "meaning": "Leaving others better off than you found them.",
-    "hardship": "Ask what would reduce the most suffering now, then do it."
+    "meaningMore": "Everybody counts the same, including people you will never meet. Your choices are measured by what they do for all of them.",
+    "hardship": "Ask what would reduce the most suffering now, then do it.",
+    "hardshipMore": "This is a very practical question. It can turn a heavy feeling into one useful next step, for you or for someone else.",
+    "divine": "It works without religion, and Bentham and Mill kept it secular. Some early supporters based it on God's wish for us to be happy.",
+    "practice": "Ask who could be helped most by ten minutes of your time today. Give them those ten minutes.",
+    "myth": "It is a selfish philosophy of pleasure.",
+    "fact": "It asks a lot of you. Your own pleasure weighs no more than a stranger's.",
+    "origin": "It grew in Britain, where Jeremy Bentham wanted laws that made life better for everyone. It shaped debates on prisons, votes for women and animals.",
+    "thinkers": [
+      { "name": "Jeremy Bentham", "dates": "1748 to 1832", "note": "judged laws by the happiness they cause" },
+      { "name": "John Stuart Mill", "dates": "1806 to 1873", "note": "wrote Utilitarianism and argued for women's rights" },
+      { "name": "Henry Sidgwick", "dates": "1838 to 1900", "note": "gave the theory its most careful form" }
+    ],
+    "psychology": { "kind": "influence", "text": "Psychologist Daniel Kahneman returned to Bentham when he studied how good moments feel. He found that our memories of an experience can mislead our next choice." },
+    "related": ["epicureanism", "empiricism", "pragmatism"],
+    "sources": [
+      { "title": "The History of Utilitarianism, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/utilitarianism-history/" },
+      { "title": "Back to Bentham?, Kahneman, Wakker and Sarin, 1997", "url": "https://repub.eur.nl/pub/23011" }
+    ]
   },
   {
-    "id": "existentialism", "name": "Existentialism", "region": "Europe", "era": "19th and 20th centuries",
+    "id": "existentialism",
+    "name": "Existentialism",
+    "region": "Europe",
+    "era": "19th and 20th centuries",
     "summary": "Existentialists say nobody hands you a ready-made purpose. You make one through what you choose, and you answer for it.",
     "happiness": "Less the goal than living honestly and by choice.",
+    "happinessMore": "Hiding in the crowd can feel comfortable. Existentialists would choose an honest life over a comfortable one.",
     "meaning": "Not found but made, through what you commit to.",
-    "hardship": "Don't hide from anxiety. It shows that you are free."
+    "meaningMore": "Sartre said existence comes before essence: first you are here, then you become someone through what you do.",
+    "hardship": "Don't hide from anxiety. It shows that you are free.",
+    "hardshipMore": "Anxiety shows up when nothing decides for you. You can't choose everything that happens, but you can choose your answer to it.",
+    "divine": "They were divided. Kierkegaard and Marcel were Christians, while Sartre, Beauvoir and Camus wrote without God.",
+    "practice": "Finish this sentence: \"I keep saying I have to, but really I choose to...\" See how it changes the way you feel.",
+    "myth": "Existentialists think life is pointless, so nothing matters.",
+    "fact": "They say meaning isn't handed to us, so what we do matters a great deal. Freedom also means helping others to be free.",
+    "origin": "Its roots are in the 1800s, with Kierkegaard and Nietzsche. It became famous in Paris in the 1940s, during and after the war.",
+    "thinkers": [
+      { "name": "Søren Kierkegaard", "dates": "1813 to 1855", "note": "wrote about faith and choice" },
+      { "name": "Friedrich Nietzsche", "dates": "1844 to 1900", "note": "asked how to live after old certainties fall" },
+      { "name": "Jean-Paul Sartre", "dates": "1905 to 1980", "note": "made freedom the centre" },
+      { "name": "Simone de Beauvoir", "dates": "1908 to 1986", "note": "wrote The Second Sex" }
+    ],
+    "psychology": { "kind": "influence", "text": "Viktor Frankl, Rollo May and Irvin Yalom built therapies on these ideas. They help people face freedom, loss and the search for meaning." },
+    "related": ["stoicism", "jewish-philosophy", "pragmatism"],
+    "sources": [
+      { "title": "Existentialism, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/existentialism/" }
+    ]
   },
   {
-    "id": "pragmatism", "name": "Pragmatism", "region": "United States", "era": "From the 1870s",
+    "id": "pragmatism",
+    "name": "Pragmatism",
+    "region": "United States",
+    "era": "From the 1870s",
     "summary": "Pragmatists ask what difference an idea makes in practice. A belief is a tool, so test it and keep what works.",
     "happiness": "Growth: solving real problems and learning as you go.",
+    "happinessMore": "For John Dewey, pleasure isn't a prize at the end. Learning your way through real problems is part of the good life.",
     "meaning": "Made in action, by improving life with others.",
-    "hardship": "Treat it as a problem to explore. Try something, then adjust."
+    "meaningMore": "Jane Addams helped found Hull House in Chicago, where neighbours of all backgrounds learned and worked together. That was philosophy in action.",
+    "hardship": "Treat it as a problem to explore. Try something, then adjust.",
+    "hardshipMore": "Dewey treated our values like experiments. Try one out, see what happens, and be ready to change your mind.",
+    "divine": "There is no single view. William James argued that faith can be reasonable when a big choice can't wait for proof.",
+    "practice": "Pick a problem you keep thinking about. Try one small experiment on it today, and note what happened.",
+    "myth": "Pragmatists say anything that works for me is true.",
+    "fact": "They ask what a belief leads to when it is tested, over time and with other people. Wishing doesn't make it so.",
+    "origin": "It began around 1870 in a discussion group near Harvard, called the Metaphysical Club. William James made it famous.",
+    "thinkers": [
+      { "name": "Charles Sanders Peirce", "dates": "1839 to 1914", "note": "first defined it" },
+      { "name": "William James", "dates": "1842 to 1910", "note": "made it popular" },
+      { "name": "John Dewey", "dates": "1859 to 1952", "note": "applied it to schools and democracy" },
+      { "name": "Jane Addams", "dates": "1860 to 1935", "note": "won the Nobel Peace Prize" }
+    ],
+    "psychology": { "kind": "influence", "text": "William James was also a founder of modern psychology. His 1890 book, The Principles of Psychology, has a famous chapter on habit." },
+    "related": ["empiricism", "utilitarianism", "existentialism"],
+    "sources": [
+      { "title": "Pragmatism, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/pragmatism/" },
+      { "title": "William James, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/james/" },
+      { "title": "Dewey's Moral Philosophy, Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu/entries/dewey-moral/" }
+    ]
   },
   {
-    "id": "ubuntu", "name": "Ubuntu", "region": "Southern Africa", "era": "Long oral tradition",
+    "id": "ubuntu",
+    "name": "Ubuntu",
+    "region": "Southern Africa",
+    "era": "Long oral tradition",
     "summary": "Ubuntu holds that a person is a person through other people. Your humanity grows as you honour the humanity of others.",
     "happiness": "Shared: it is hard to be well while your neighbour isn't.",
+    "happinessMore": "Your wellbeing and mine are tied together. A good day for the community is a good day for you.",
     "meaning": "Becoming more fully human through community.",
-    "hardship": "Carry it together, and repair what has been broken."
+    "meaningMore": "Being human is something you grow into. You do it by being generous, fair and welcoming to others.",
+    "hardship": "Carry it together, and repair what has been broken.",
+    "hardshipMore": "After apartheid, Desmond Tutu linked ubuntu with telling the truth and forgiving. The aim was to heal relationships as well as to judge.",
+    "divine": "Many communities where ubuntu lives also honour a Supreme Being and their ancestors, who stay part of the family.",
+    "practice": "Greet someone you usually walk past today, and ask how they are. Wait for the real answer.",
+    "myth": "Ubuntu means the individual doesn't matter.",
+    "fact": "Thinkers debate this. Many say that person and community need each other, and that neither simply comes first.",
+    "origin": "The idea lives in the proverbs of southern Africa, in languages such as Zulu, Xhosa and Shona, where it is called hunhu. Written philosophy about it grew mostly from the late 20th century.",
+    "thinkers": [
+      { "name": "Stanlake Samkange", "dates": "1922 to 1988", "note": "co-wrote an early book on hunhu" },
+      { "name": "Desmond Tutu", "dates": "1931 to 2021", "note": "brought ubuntu to the world" },
+      { "name": "Mogobe Ramose", "dates": "born 1945", "note": "explored it as a full philosophy" }
+    ],
+    "psychology": { "kind": "similar", "text": "Psychologists describe a basic human need to belong. When close bonds are missing, both mind and body can suffer. Ubuntu starts from the same insight." },
+    "related": ["confucianism", "nahua-philosophy", "jewish-philosophy"],
+    "sources": [
+      { "title": "Hunhu/Ubuntu in Southern African Thought, Internet Encyclopedia of Philosophy", "url": "https://iep.utm.edu/hunhu-ubuntu-southern-african-thought/" },
+      { "title": "The Need to Belong, Allen and others, 2021", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8405711" }
+    ]
   },
   {
-    "id": "nahua-philosophy", "name": "Nahua philosophy", "region": "Mexico", "era": "Before 1521",
+    "id": "nahua-philosophy",
+    "name": "Nahua philosophy",
+    "region": "Mexico",
+    "era": "Before 1521",
     "summary": "Nahua thinkers, often called Aztec, saw the earth as a slippery place where everyone stumbles. So they asked how to stay balanced.",
     "happiness": "Pleasure comes and goes. A rooted, worthwhile life matters more.",
+    "happinessMore": "On earth, joy always comes mixed with pain. So they aimed for a life that is worth living, even on hard days.",
     "meaning": "Taking root in your body, your heart, your people and the world.",
-    "hardship": "Expect to slip. Return to the middle, with help from others."
+    "meaningMore": "Their word for truth, neltiliztli, is about being well rooted, like a tree. Poetry, called \"flower and song\", was one of the best ways to get there.",
+    "hardship": "Expect to slip. Return to the middle, with help from others.",
+    "hardshipMore": "Nobody was expected to be perfect. Balance is something you lose and find again, and other people help you find it.",
+    "divine": "Teotl is a sacred energy that moves through everything and is always changing. The many gods can be seen as its different faces.",
+    "practice": "Notice one place where you are overdoing it, such as work, screens or worry. Balance it with a little of its opposite.",
+    "myth": "The Aztecs were only warriors.",
+    "fact": "They also had poets, teachers and thinkers who asked what is true and how to live well.",
+    "origin": "It comes from Nahuatl-speaking people in central Mexico before the Spanish conquest of 1521. Much of what we know was written down afterwards. Nahua communities still live in Mexico today.",
+    "thinkers": [
+      { "name": "Nezahualcoyotl", "dates": "1402 to 1472", "note": "was a ruler remembered as a poet" },
+      { "name": "Aquiauhtzin", "dates": "about 1430 to 1500", "note": "was a poet and noble" },
+      { "name": "The tlamatinime", "dates": "before 1521", "note": "were the wise people who taught others" }
+    ],
+    "psychology": { "kind": "similar", "text": "A study of about 400 adults found that a happy life and a meaningful life are not the same. Meaning went with giving to others, even when life was more stressful." },
+    "related": ["ubuntu", "stoicism", "daoism"],
+    "sources": [
+      { "title": "Aztec Philosophy, Internet Encyclopedia of Philosophy", "url": "https://iep.utm.edu/aztec-philosophy/" },
+      { "title": "Aztecs on Happiness, Blog of the American Philosophical Association", "url": "https://blog.apaonline.org/2017/02/22/aztecs-on-happiness/" },
+      { "title": "How a Happy Life Differs from a Meaningful One, Greater Good Magazine", "url": "https://greatergood.berkeley.edu/article/item/happy_life_different_from_meaningful_life" }
+    ]
   }
 ]

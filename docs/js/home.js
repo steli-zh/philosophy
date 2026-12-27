@@ -219,7 +219,8 @@ addEventListener('pointerup', release);
 addEventListener('pointercancel', release);
 
 stage.addEventListener('click', e => {
-  if (moved && e.detail) { moved = false; return; } // the end of a drag, not a tap
+  if (moved && e.detail) { moved = false; e.preventDefault(); return; } // the end of a drag, not a tap
+  if (e.target.closest('.more')) return;
   const card = e.target.closest('.card');
   if (!card) return;
   const i = cards.indexOf(card);
@@ -229,24 +230,15 @@ stage.addEventListener('click', e => {
   else { setPlaying(false); setFlipped(!flipped); }
 });
 
-/* ---------- links such as #zen bring that card to the front ---------- */
+/* ---------- an address such as index.html#zen opens with that card at the front ---------- */
 
-function followHash() {
-  const i = cards.findIndex(c => c.id === location.hash.slice(1));
-  if (i < 0) return;
-  let d = wrap(i - front());
-  if (d > count / 2) d -= count;
-  setPlaying(false);
-  if (d) turn(d);
-  document.querySelector('.intro').scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth' });
-}
-addEventListener('hashchange', followHash);
-document.querySelector('.daily').addEventListener('click', e => {
-  const link = e.target.closest('a[href^="#"]');
-  if (!link) return;
-  e.preventDefault();
-  history.replaceState(null, '', link.hash);
-  followHash();
+const linked = cards.findIndex(c => c.dataset.id === location.hash.slice(1));
+if (linked > 0) position = target = linked;
+if (linked >= 0) playing = false;
+
+// So that the browser's back button returns to the card the visitor was reading.
+stage.addEventListener('click', e => {
+  if (e.target.closest('.more')) history.replaceState(null, '', `#${cards[front()].dataset.id}`);
 });
 
 /* ---------- question of the day, changing at the visitor's own midnight ---------- */
@@ -290,7 +282,7 @@ const live = {
 
   show() {
     if (this.off || frame || dragging || flipped || !onScreen || document.hidden || this.loop) return;
-    const i = front(), id = cards[i].id;
+    const i = front(), id = cards[i].dataset.id;
     if (!this.objects.has(id)) {
       const strong = (navigator.hardwareConcurrency || 4) > 2;
       this.objects.set(id, this.kit.buildObject(id, i, strong));
@@ -366,7 +358,6 @@ measure();
 setPlaying(playing);
 place();
 settle();
-if (location.hash) followHash();
 
 const later = window.requestIdleCallback || (fn => setTimeout(fn, 200));
 const start3D = () => later(() => live.load());
