@@ -22,6 +22,8 @@
 6. **Finish** (done, approved): About with sources and privacy, 404 page, link preview image, sitemap and full test. GitHub Pages already publishes `main`, so this step is online.
 7. **Check of the daily answers** (done, approved): all 720 read again, 15 corrected. The reasons are in `CHANGELOG.md`.
 8. **Check of the page facts** (done, approved): dates, names and claims on the 24 pages, the Explore labels and the less certain daily answers. The corrections are in `CHANGELOG.md`.
+9. **Eight more philosophies** (done, approved): Pessimism, Nihilism, Absurdism, Kantian ethics, Ethics of care, Phenomenology, Charvaka and Mohism, for 32 in total. Each has a card, a page, an object, Explore labels and 30 daily answers.
+10. **Check of the whole site** (done, approved): every page, card, filter, daily question and answer. Seven problems fixed, listed in `CHANGELOG.md`. It builds on step 9.
 
 ## Open
 - Site name.

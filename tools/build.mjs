@@ -140,8 +140,8 @@ const right = arrow('M9.5 5.5 16 12l-6.5 6.5');
 const select = ([key, [label, options]]) => `    <label>${label}<select name="${key}" autocomplete="off"><option value="">Any</option>${Object.entries(options).map(([v, t]) => `<option value="${v}">${t}</option>`).join('')}</select></label>`;
 const tile = (p, i) => {
   const data = Object.keys(filters).map(key => `data-${key}="${chosen(p, key).join(' ')}"`).join(' ');
-  // Words the search also finds, beyond the ones on the tile.
-  const words = [p.summary, p.happiness, p.meaning, p.hardship, p.divine, ...p.thinkers.map(t => t.name), ...chosen(p, 'theme').map(v => filters.theme[1][v])].join(' ');
+  // Words the search also finds, beyond the ones on the tile. "also" in the content file holds other common names, such as Taoism.
+  const words = [p.also || '', p.summary, p.happiness, p.meaning, p.hardship, p.divine, ...p.thinkers.map(t => t.name), ...chosen(p, 'theme').map(v => filters.theme[1][v])].join(' ');
   return `    <li ${data} data-search="${esc(words)}">
       <a href="${p.id}.html"><span class="shelf">${picture(p.id, i > 3)}</span><h2>${esc(p.name)}</h2><p>${esc(p.region)}<br>${esc(p.era)}</p></a>
     </li>`;
