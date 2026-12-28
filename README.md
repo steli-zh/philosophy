@@ -13,7 +13,7 @@ GitHub Pages publishes the `docs/` folder of the `main` branch at https://steli-
 2. Run `npm run build`.
 
 ## Add a philosophy
-1. Add an entry to `content/philosophies.json`. Its `explore` line places it in the Explore filters, whose choices are listed in `tools/build.mjs`.
+1. Add an entry to `content/philosophies.json`. Its `explore` line places it in the Explore filters, whose choices are listed in `tools/build.mjs`. An optional `also` line holds other names people may search for, such as Taoism.
 2. Run `npm run stills -- its-id` to make its image. This needs Playwright.
 3. Run `npm run build`.
 

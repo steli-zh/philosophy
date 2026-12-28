@@ -63,6 +63,7 @@ function place() {
 // Only the card at the front can be reached by keyboard and screen reader.
 function settle() {
   const now = front();
+  const hadFocus = stage.contains(document.activeElement);
   cards.forEach((card, i) => {
     const current = i === now;
     card.classList.toggle('current', current);
@@ -71,6 +72,8 @@ function settle() {
     card.querySelector('.front').inert = !current || flipped;
     card.querySelector('.back').inert = !current || !flipped;
   });
+  // The card that had the keyboard focus has moved away, so the focus follows to the new front card.
+  if (hadFocus && !cards[now].contains(document.activeElement)) cards[now].querySelector('.front .flip').focus({ preventScroll: true });
   restedAt = performance.now();
   live.request();
 }

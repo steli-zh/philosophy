@@ -158,6 +158,7 @@
   {
     "id": "pyrrhonism",
     "name": "Pyrrhonism",
+    "also": "Scepticism, Skepticism",
     "region": "Greece",
     "era": "From the 4th century BCE",
     "explore": { "region": ["europe"], "began": "ancient", "theme": ["calm", "knowledge"], "divine": ["open"] },
@@ -189,6 +190,7 @@
   {
     "id": "confucianism",
     "name": "Confucianism",
+    "also": "Confucian",
     "region": "China",
     "era": "From about 500 BCE",
     "explore": { "region": ["east-asia"], "began": "ancient", "theme": ["character", "community"], "divine": ["reality", "many"] },
@@ -220,6 +222,7 @@
   {
     "id": "daoism",
     "name": "Daoism",
+    "also": "Taoism, Tao",
     "region": "China",
     "era": "From about the 4th century BCE",
     "explore": { "region": ["east-asia"], "began": "ancient", "theme": ["nature", "calm"], "divine": ["reality", "many"] },
@@ -251,6 +254,7 @@
   {
     "id": "mohism",
     "name": "Mohism",
+    "also": "Mohist, Moism",
     "region": "China",
     "era": "From the 5th century BCE",
     "explore": { "region": ["east-asia"], "began": "ancient", "theme": ["care", "community"], "divine": ["reality", "many"] },
@@ -281,6 +285,7 @@
   {
     "id": "buddhist-philosophy",
     "name": "Buddhist philosophy",
+    "also": "Buddhism",
     "region": "India",
     "era": "From about the 5th century BCE",
     "explore": { "region": ["south-asia"], "began": "ancient", "theme": ["calm", "freedom", "care"], "divine": ["nocreator", "many"] },
@@ -312,6 +317,7 @@
   {
     "id": "zen",
     "name": "Zen",
+    "also": "Zen Buddhism",
     "region": "China and Japan",
     "era": "From about the 6th century",
     "explore": { "region": ["east-asia"], "began": "middle", "theme": ["calm"], "divine": ["nocreator"] },
@@ -344,6 +350,7 @@
   {
     "id": "advaita-vedanta",
     "name": "Advaita Vedanta",
+    "also": "Hinduism, Hindu",
     "region": "India",
     "era": "From about the 8th century",
     "explore": { "region": ["south-asia"], "began": "middle", "theme": ["knowledge", "freedom"], "divine": ["reality", "one"] },
@@ -373,6 +380,7 @@
   {
     "id": "yoga",
     "name": "Yoga",
+    "also": "Hinduism, Hindu",
     "region": "India",
     "era": "Yoga Sutras, by about 400 CE",
     "explore": { "region": ["south-asia"], "began": "ancient", "theme": ["calm", "freedom"], "divine": ["one"] },
@@ -403,6 +411,7 @@
   {
     "id": "jain-philosophy",
     "name": "Jain philosophy",
+    "also": "Jainism",
     "region": "India",
     "era": "From about the 6th century BCE",
     "explore": { "region": ["south-asia"], "began": "ancient", "theme": ["care", "freedom"], "divine": ["nocreator"] },
@@ -433,6 +442,7 @@
   {
     "id": "charvaka",
     "name": "Charvaka",
+    "also": "Carvaka, Lokayata, materialism, atheism",
     "region": "India",
     "era": "From about the 6th century BCE",
     "explore": { "region": ["south-asia"], "began": "ancient", "theme": ["freedom", "knowledge"], "divine": ["nocreator"] },
@@ -465,6 +475,7 @@
   {
     "id": "islamic-philosophy",
     "name": "Islamic philosophy",
+    "also": "Islam, Muslim, Avicenna, Averroes",
     "region": "Middle East, North Africa, Spain",
     "era": "From the 9th century",
     "explore": { "region": ["mena", "europe"], "began": "middle", "theme": ["knowledge", "character"], "divine": ["one"] },
@@ -498,6 +509,7 @@
   {
     "id": "sufism",
     "name": "Sufism",
+    "also": "Muslim, Islamic mysticism",
     "region": "Middle East, Asia, Africa",
     "era": "From about the 8th century",
     "explore": { "region": ["mena", "south-asia", "africa"], "began": "middle", "theme": ["care"], "divine": ["one"] },
@@ -530,6 +542,7 @@
   {
     "id": "jewish-philosophy",
     "name": "Jewish philosophy",
+    "also": "Judaism",
     "region": "Middle East and Europe",
     "era": "From the 1st century",
     "explore": { "region": ["mena", "europe"], "began": "ancient", "theme": ["community", "knowledge"], "divine": ["one"] },
@@ -561,6 +574,7 @@
   {
     "id": "scholasticism",
     "name": "Scholasticism",
+    "also": "Christianity, Catholic",
     "region": "Europe",
     "era": "About 1100 to 1700",
     "explore": { "region": ["europe"], "began": "middle", "theme": ["knowledge", "character"], "divine": ["one"] },
@@ -656,6 +670,7 @@
   {
     "id": "kantian-ethics",
     "name": "Kantian ethics",
+    "also": "Deontology, duty",
     "region": "Germany",
     "era": "From 1785",
     "explore": { "region": ["europe"], "began": "early", "theme": ["character", "knowledge", "freedom"], "divine": ["open", "one"] },
@@ -687,6 +702,7 @@
   {
     "id": "utilitarianism",
     "name": "Utilitarianism",
+    "also": "Consequentialism",
     "region": "Britain",
     "era": "From the late 18th century",
     "explore": { "region": ["europe"], "began": "early", "theme": ["care", "community"], "divine": ["open"] },
@@ -701,7 +717,7 @@
     "practice": "Ask who could be helped most by ten minutes of your time today. Give them those ten minutes.",
     "myth": "It is a selfish philosophy of pleasure.",
     "fact": "It asks a lot of you. Your own pleasure weighs no more than a stranger's.",
-    "origin": "It grew in Britain, where Jeremy Bentham wanted laws that made life better for everyone. It shaped debates on prisons, votes for women and animals.",
+    "origin": "It grew in Britain, where Jeremy Bentham wanted laws that made life better for everyone. It shaped debates on prisons, the treatment of animals and votes for women.",
     "thinkers": [
       { "name": "Jeremy Bentham", "dates": "1748 to 1832", "note": "judged laws by the happiness they cause" },
       { "name": "John Stuart Mill", "dates": "1806 to 1873", "note": "wrote Utilitarianism and argued for women's rights" },
@@ -905,6 +921,7 @@
   {
     "id": "ethics-of-care",
     "name": "Ethics of care",
+    "also": "Care ethics, feminism, women",
     "region": "United States",
     "era": "From the 1980s",
     "explore": { "region": ["americas"], "began": "modern", "theme": ["care", "community"], "divine": ["open"] },
@@ -936,6 +953,7 @@
   {
     "id": "ubuntu",
     "name": "Ubuntu",
+    "also": "Hunhu, African",
     "region": "Southern Africa",
     "era": "Long oral tradition",
     "explore": { "region": ["africa"], "began": "oral", "theme": ["community", "care"], "divine": ["one"] },
@@ -950,7 +968,7 @@
     "practice": "Greet someone you usually walk past today, and ask how they are. Wait for the real answer.",
     "myth": "Ubuntu means the individual doesn't matter.",
     "fact": "Thinkers debate this. Many say that person and community need each other, and that neither simply comes first.",
-    "origin": "The idea lives in the proverbs of southern Africa, in languages such as Zulu, Xhosa and Shona, where it is called hunhu. Written philosophy about it grew mostly from the late 20th century.",
+    "origin": "The idea lives in the proverbs of southern Africa, in languages such as Zulu and Xhosa, and in Shona, where it is called hunhu. Written philosophy about it grew mostly from the late 20th century.",
     "thinkers": [
       { "name": "Stanlake Samkange", "dates": "1922 to 1988", "note": "co-wrote an early book on hunhu" },
       { "name": "Desmond Tutu", "dates": "1931 to 2021", "note": "brought ubuntu to the world" },
@@ -966,6 +984,7 @@
   {
     "id": "nahua-philosophy",
     "name": "Nahua philosophy",
+    "also": "Aztec, Mexica",
     "region": "Mexico",
     "era": "Before 1521",
     "explore": { "region": ["americas"], "began": "middle", "theme": ["community", "nature", "character"], "divine": ["reality", "many"] },

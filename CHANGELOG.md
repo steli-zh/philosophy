@@ -1,5 +1,24 @@
 # Changelog
 
+## Step 10: check of the whole site
+
+**What changed**
+- Keyboard: after turning the ring with the arrow keys from a card, the focus was lost and the keys stopped working. The focus now follows to the new front card.
+- Small screens (320 px wide): text ran past the edge of six cards, two pages were slightly too wide, and the longest names were cut off. All of it fits now.
+- Phones: Aristotelianism and other long names no longer split in two under "You might also like".
+- Small tablets: the names Phenomenology and Aristotelianism ran out of their column.
+- Explore: other common names now work in the search, such as Taoism, Judaism, Hinduism and Lokayata. They are in the optional `also` line of each philosophy.
+- Utilitarianism: "votes for women and animals" could be read as votes for animals. Ubuntu: it is now clear that "hunhu" is the Shona word.
+- Daily answers: two philosophies gave the same sentence on fear (Ethics of care and Ubuntu) and on beauty (Charvaka and Epicureanism). Ethics of care and Charvaka have new ones.
+
+**Why:** a check of everything before sharing the site.
+
+**How to test**
+1. Run `npm run serve` and open http://localhost:8080/philosophy/
+2. Press Tab until a card is selected, then press the right arrow several times. The ring keeps turning.
+3. On Explore, search for "taoism".
+4. In a 320 px wide window, flip Islamic philosophy and open Phenomenology.
+
 ## Step 9: eight more philosophies
 
 **What changed**
